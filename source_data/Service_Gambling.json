@@ -2,7 +2,7 @@
 	"Metadata": {
 		"#": "Gambling Service",
 		"StoryKey": "AhabSyndication_Gambling",
-		"StartingId": 781042201
+		"StartingId": 781042101
 	},
 	"ContactService": [
 		{
@@ -95,7 +95,7 @@
 					"Actor": "PCP_Knight",
 					"PreConditionGroup": "Pre_AhabSyndication_Gambling_Stake100",
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Stake100",
-					"PostState1": "SET_100_Temp_AhabSyndication_Gambling_Stake",
+					"PostState1": "SET_100_TEMP_AhabSyndication_Gambling_Stake",
 					"Dialog": "D_AhabSyndication_Gambling_Choices",
 					"EventId": "B_AhabSyndication_Gambling_GameStart",
 					"EventType": "TalkOn",
@@ -105,7 +105,7 @@
 					"Actor": "PCP_Knight",
 					"PreConditionGroup": "Pre_AhabSyndication_Gambling_Stake200",
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Stake200",
-					"PostState1": "SET_200_Temp_AhabSyndication_Gambling_Stake",
+					"PostState1": "SET_200_TEMP_AhabSyndication_Gambling_Stake",
 					"Dialog": "D_AhabSyndication_Gambling_Choices",
 					"EventId": "B_AhabSyndication_Gambling_GameStart",
 					"EventType": "TalkOn",
@@ -115,7 +115,7 @@
 					"Actor": "PCP_Knight",
 					"PreConditionGroup": "Pre_AhabSyndication_Gambling_Stake400",
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Stake400",
-					"PostState1": "SET_800_Temp_AhabSyndication_Gambling_Stake",
+					"PostState1": "SET_400_TEMP_AhabSyndication_Gambling_Stake",
 					"Dialog": "D_AhabSyndication_Gambling_Choices",
 					"EventId": "B_AhabSyndication_Gambling_GameStart",
 					"EventType": "TalkOn",
@@ -125,7 +125,7 @@
 					"Actor": "PCP_Knight",
 					"PreConditionGroup": "Pre_AhabSyndication_Gambling_Stake800",
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Stake800",
-					"PostState1": "SET_800_Temp_AhabSyndication_Gambling_Stake",
+					"PostState1": "SET_800_TEMP_AhabSyndication_Gambling_Stake",
 					"Dialog": "D_AhabSyndication_Gambling_Choices",
 					"EventId": "B_AhabSyndication_Gambling_GameStart",
 					"EventType": "TalkOn",
@@ -191,251 +191,251 @@
 			"Items": [
 				{
 					"Weight": 10,
-					"PreState1": "EQL_100_Temp_AhabSyndication_Gambling_Stake",
+					"PreState1": "EQL_100_TEMP_AhabSyndication_Gambling_Stake",
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win0",
-					"PostState1": "SET_0_Temp_AhabSyndication_Gambling_Win",
-					"PostState2": "SET_1_Temp_AhabSyndication_Gambling_WinState",
+					"PostState1": "SET_0_TEMP_AhabSyndication_Gambling_Win",
+					"PostState2": "SET_1_TEMP_AhabSyndication_Gambling_WinState",
 					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
 					"EventType": "Group"
 				},
 				{
 					"Weight": 25,
-					"PreState1": "EQL_100_Temp_AhabSyndication_Gambling_Stake",
+					"PreState1": "EQL_100_TEMP_AhabSyndication_Gambling_Stake",
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win50",
-					"PostState1": "SET_50_Temp_AhabSyndication_Gambling_Win",
-					"PostState2": "SET_2_Temp_AhabSyndication_Gambling_WinState",
+					"PostState1": "SET_50_TEMP_AhabSyndication_Gambling_Win",
+					"PostState2": "SET_2_TEMP_AhabSyndication_Gambling_WinState",
 					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
 					"EventType": "Group"
 				},
 				{
 					"Weight": 50,
-					"PreState1": "EQL_100_Temp_AhabSyndication_Gambling_Stake",
+					"PreState1": "EQL_100_TEMP_AhabSyndication_Gambling_Stake",
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win75",
-					"PostState1": "SET_75_Temp_AhabSyndication_Gambling_Win",
-					"PostState2": "SET_3_Temp_AhabSyndication_Gambling_WinState",
+					"PostState1": "SET_75_TEMP_AhabSyndication_Gambling_Win",
+					"PostState2": "SET_3_TEMP_AhabSyndication_Gambling_WinState",
 					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
 					"EventType": "Group"
 				},
 				{
 					"Weight": 75,
-					"PreState1": "EQL_100_Temp_AhabSyndication_Gambling_Stake",
+					"PreState1": "EQL_100_TEMP_AhabSyndication_Gambling_Stake",
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win100",
-					"PostState1": "SET_100_Temp_AhabSyndication_Gambling_Win",
-					"PostState2": "SET_4_Temp_AhabSyndication_Gambling_WinState",
+					"PostState1": "SET_100_TEMP_AhabSyndication_Gambling_Win",
+					"PostState2": "SET_4_TEMP_AhabSyndication_Gambling_WinState",
 					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
 					"EventType": "Group"
 				},
 				{
 					"Weight": 20,
-					"PreState1": "EQL_100_Temp_AhabSyndication_Gambling_Stake",
+					"PreState1": "EQL_100_TEMP_AhabSyndication_Gambling_Stake",
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win150",
-					"PostState1": "SET_150_Temp_AhabSyndication_Gambling_Win",
-					"PostState2": "SET_5_Temp_AhabSyndication_Gambling_WinState",
+					"PostState1": "SET_150_TEMP_AhabSyndication_Gambling_Win",
+					"PostState2": "SET_5_TEMP_AhabSyndication_Gambling_WinState",
 					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
 					"EventType": "Group"
 				},
 				{
 					"Weight": 10,
-					"PreState1": "EQL_100_Temp_AhabSyndication_Gambling_Stake",
+					"PreState1": "EQL_100_TEMP_AhabSyndication_Gambling_Stake",
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win200",
-					"PostState1": "SET_200_Temp_AhabSyndication_Gambling_Win",
-					"PostState2": "SET_6_Temp_AhabSyndication_Gambling_WinState",
+					"PostState1": "SET_200_TEMP_AhabSyndication_Gambling_Win",
+					"PostState2": "SET_6_TEMP_AhabSyndication_Gambling_WinState",
 					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
 					"EventType": "Group"
 				},
 				{
 					"Weight": 5,
-					"PreState1": "EQL_100_Temp_AhabSyndication_Gambling_Stake",
+					"PreState1": "EQL_100_TEMP_AhabSyndication_Gambling_Stake",
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win400",
-					"PostState1": "SET_400_Temp_AhabSyndication_Gambling_Win",
-					"PostState2": "SET_7_Temp_AhabSyndication_Gambling_WinState",
+					"PostState1": "SET_400_TEMP_AhabSyndication_Gambling_Win",
+					"PostState2": "SET_7_TEMP_AhabSyndication_Gambling_WinState",
 					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
 					"EventType": "Group"
 				},
 				{
 					"Weight": 10,
-					"PreState1": "EQL_200_Temp_AhabSyndication_Gambling_Stake",
+					"PreState1": "EQL_200_TEMP_AhabSyndication_Gambling_Stake",
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win0",
-					"PostState1": "SET_0_Temp_AhabSyndication_Gambling_Win",
-					"PostState2": "SET_1_Temp_AhabSyndication_Gambling_WinState",
+					"PostState1": "SET_0_TEMP_AhabSyndication_Gambling_Win",
+					"PostState2": "SET_1_TEMP_AhabSyndication_Gambling_WinState",
 					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
 					"EventType": "Group"
 				},
 				{
 					"Weight": 25,
-					"PreState1": "EQL_200_Temp_AhabSyndication_Gambling_Stake",
+					"PreState1": "EQL_200_TEMP_AhabSyndication_Gambling_Stake",
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win100",
-					"PostState1": "SET_100_Temp_AhabSyndication_Gambling_Win",
-					"PostState2": "SET_2_Temp_AhabSyndication_Gambling_WinState",
+					"PostState1": "SET_100_TEMP_AhabSyndication_Gambling_Win",
+					"PostState2": "SET_2_TEMP_AhabSyndication_Gambling_WinState",
 					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
 					"EventType": "Group"
 				},
 				{
 					"Weight": 50,
-					"PreState1": "EQL_200_Temp_AhabSyndication_Gambling_Stake",
+					"PreState1": "EQL_200_TEMP_AhabSyndication_Gambling_Stake",
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win150",
-					"PostState1": "SET_150_Temp_AhabSyndication_Gambling_Win",
-					"PostState2": "SET_3_Temp_AhabSyndication_Gambling_WinState",
+					"PostState1": "SET_150_TEMP_AhabSyndication_Gambling_Win",
+					"PostState2": "SET_3_TEMP_AhabSyndication_Gambling_WinState",
 					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
 					"EventType": "Group"
 				},
 				{
 					"Weight": 75,
-					"PreState1": "EQL_200_Temp_AhabSyndication_Gambling_Stake",
+					"PreState1": "EQL_200_TEMP_AhabSyndication_Gambling_Stake",
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win200",
-					"PostState1": "SET_200_Temp_AhabSyndication_Gambling_Win",
-					"PostState2": "SET_4_Temp_AhabSyndication_Gambling_WinState",
+					"PostState1": "SET_200_TEMP_AhabSyndication_Gambling_Win",
+					"PostState2": "SET_4_TEMP_AhabSyndication_Gambling_WinState",
 					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
 					"EventType": "Group"
 				},
 				{
 					"Weight": 20,
-					"PreState1": "EQL_200_Temp_AhabSyndication_Gambling_Stake",
+					"PreState1": "EQL_200_TEMP_AhabSyndication_Gambling_Stake",
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win300",
-					"PostState1": "SET_300_Temp_AhabSyndication_Gambling_Win",
-					"PostState2": "SET_5_Temp_AhabSyndication_Gambling_WinState",
+					"PostState1": "SET_300_TEMP_AhabSyndication_Gambling_Win",
+					"PostState2": "SET_5_TEMP_AhabSyndication_Gambling_WinState",
 					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
 					"EventType": "Group"
 				},
 				{
 					"Weight": 10,
-					"PreState1": "EQL_200_Temp_AhabSyndication_Gambling_Stake",
+					"PreState1": "EQL_200_TEMP_AhabSyndication_Gambling_Stake",
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win400",
-					"PostState1": "SET_400_Temp_AhabSyndication_Gambling_Win",
-					"PostState2": "SET_6_Temp_AhabSyndication_Gambling_WinState",
+					"PostState1": "SET_400_TEMP_AhabSyndication_Gambling_Win",
+					"PostState2": "SET_6_TEMP_AhabSyndication_Gambling_WinState",
 					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
 					"EventType": "Group"
 				},
 				{
 					"Weight": 5,
-					"PreState1": "EQL_200_Temp_AhabSyndication_Gambling_Stake",
+					"PreState1": "EQL_200_TEMP_AhabSyndication_Gambling_Stake",
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win800",
-					"PostState1": "SET_800_Temp_AhabSyndication_Gambling_Win",
-					"PostState2": "SET_7_Temp_AhabSyndication_Gambling_WinState",
+					"PostState1": "SET_800_TEMP_AhabSyndication_Gambling_Win",
+					"PostState2": "SET_7_TEMP_AhabSyndication_Gambling_WinState",
 					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
 					"EventType": "Group"
 				},
 				{
 					"Weight": 10,
-					"PreState1": "EQL_400_Temp_AhabSyndication_Gambling_Stake",
-					"PostState1": "SET_0_Temp_AhabSyndication_Gambling_Win",
-					"PostState2": "SET_1_Temp_AhabSyndication_Gambling_WinState",
+					"PreState1": "EQL_400_TEMP_AhabSyndication_Gambling_Stake",
+					"PostState1": "SET_0_TEMP_AhabSyndication_Gambling_Win",
+					"PostState2": "SET_1_TEMP_AhabSyndication_Gambling_WinState",
 					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
 					"EventType": "Group"
 				},
 				{
 					"Weight": 25,
-					"PreState1": "EQL_400_Temp_AhabSyndication_Gambling_Stake",
+					"PreState1": "EQL_400_TEMP_AhabSyndication_Gambling_Stake",
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win200",
-					"PostState1": "SET_200_Temp_AhabSyndication_Gambling_Win",
-					"PostState2": "SET_2_Temp_AhabSyndication_Gambling_WinState",
+					"PostState1": "SET_200_TEMP_AhabSyndication_Gambling_Win",
+					"PostState2": "SET_2_TEMP_AhabSyndication_Gambling_WinState",
 					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
 					"EventType": "Group"
 				},
 				{
 					"Weight": 50,
-					"PreState1": "EQL_400_Temp_AhabSyndication_Gambling_Stake",
+					"PreState1": "EQL_400_TEMP_AhabSyndication_Gambling_Stake",
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win300",
-					"PostState1": "SET_300_Temp_AhabSyndication_Gambling_Win",
-					"PostState2": "SET_3_Temp_AhabSyndication_Gambling_WinState",
+					"PostState1": "SET_300_TEMP_AhabSyndication_Gambling_Win",
+					"PostState2": "SET_3_TEMP_AhabSyndication_Gambling_WinState",
 					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
 					"EventType": "Group"
 				},
 				{
 					"Weight": 75,
-					"PreState1": "EQL_400_Temp_AhabSyndication_Gambling_Stake",
+					"PreState1": "EQL_400_TEMP_AhabSyndication_Gambling_Stake",
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win400",
-					"PostState1": "SET_400_Temp_AhabSyndication_Gambling_Win",
-					"PostState2": "SET_4_Temp_AhabSyndication_Gambling_WinState",
+					"PostState1": "SET_400_TEMP_AhabSyndication_Gambling_Win",
+					"PostState2": "SET_4_TEMP_AhabSyndication_Gambling_WinState",
 					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
 					"EventType": "Group"
 				},
 				{
 					"Weight": 20,
-					"PreState1": "EQL_400_Temp_AhabSyndication_Gambling_Stake",
+					"PreState1": "EQL_400_TEMP_AhabSyndication_Gambling_Stake",
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win600",
-					"PostState1": "SET_600_Temp_AhabSyndication_Gambling_Win",
-					"PostState2": "SET_5_Temp_AhabSyndication_Gambling_WinState",
+					"PostState1": "SET_600_TEMP_AhabSyndication_Gambling_Win",
+					"PostState2": "SET_5_TEMP_AhabSyndication_Gambling_WinState",
 					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
 					"EventType": "Group"
 				},
 				{
 					"Weight": 10,
-					"PreState1": "EQL_400_Temp_AhabSyndication_Gambling_Stake",
+					"PreState1": "EQL_400_TEMP_AhabSyndication_Gambling_Stake",
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win800",
-					"PostState1": "SET_800_Temp_AhabSyndication_Gambling_Win",
-					"PostState2": "SET_6_Temp_AhabSyndication_Gambling_WinState",
+					"PostState1": "SET_800_TEMP_AhabSyndication_Gambling_Win",
+					"PostState2": "SET_6_TEMP_AhabSyndication_Gambling_WinState",
 					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
 					"EventType": "Group"
 				},
 				{
 					"Weight": 5,
-					"PreState1": "EQL_400_Temp_AhabSyndication_Gambling_Stake",
+					"PreState1": "EQL_400_TEMP_AhabSyndication_Gambling_Stake",
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win1600",
-					"PostState1": "SET_1600_Temp_AhabSyndication_Gambling_Win",
-					"PostState2": "SET_7_Temp_AhabSyndication_Gambling_WinState",
+					"PostState1": "SET_1600_TEMP_AhabSyndication_Gambling_Win",
+					"PostState2": "SET_7_TEMP_AhabSyndication_Gambling_WinState",
 					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
 					"EventType": "Group"
 				},
 				{
 					"Weight": 10,
-					"PreState1": "EQL_800_Temp_AhabSyndication_Gambling_Stake",
-					"PostState1": "SET_0_Temp_AhabSyndication_Gambling_Win",
-					"PostState2": "SET_1_Temp_AhabSyndication_Gambling_WinState",
+					"PreState1": "EQL_800_TEMP_AhabSyndication_Gambling_Stake",
+					"PostState1": "SET_0_TEMP_AhabSyndication_Gambling_Win",
+					"PostState2": "SET_1_TEMP_AhabSyndication_Gambling_WinState",
 					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
 					"EventType": "Group"
 				},
 				{
 					"Weight": 25,
-					"PreState1": "EQL_800_Temp_AhabSyndication_Gambling_Stake",
+					"PreState1": "EQL_800_TEMP_AhabSyndication_Gambling_Stake",
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win400",
-					"PostState1": "SET_400_Temp_AhabSyndication_Gambling_Win",
-					"PostState2": "SET_2_Temp_AhabSyndication_Gambling_WinState",
+					"PostState1": "SET_400_TEMP_AhabSyndication_Gambling_Win",
+					"PostState2": "SET_2_TEMP_AhabSyndication_Gambling_WinState",
 					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
 					"EventType": "Group"
 				},
 				{
 					"Weight": 50,
-					"PreState1": "EQL_800_Temp_AhabSyndication_Gambling_Stake",
+					"PreState1": "EQL_800_TEMP_AhabSyndication_Gambling_Stake",
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win600",
-					"PostState1": "SET_75_Temp_AhabSyndication_Gambling_Win",
-					"PostState2": "SET_3_Temp_AhabSyndication_Gambling_WinState",
+					"PostState1": "SET_75_TEMP_AhabSyndication_Gambling_Win",
+					"PostState2": "SET_3_TEMP_AhabSyndication_Gambling_WinState",
 					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
 					"EventType": "Group"
 				},
 				{
 					"Weight": 75,
-					"PreState1": "EQL_800_Temp_AhabSyndication_Gambling_Stake",
+					"PreState1": "EQL_800_TEMP_AhabSyndication_Gambling_Stake",
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win800",
-					"PostState1": "SET_800_Temp_AhabSyndication_Gambling_Win",
-					"PostState2": "SET_4_Temp_AhabSyndication_Gambling_WinState",
+					"PostState1": "SET_800_TEMP_AhabSyndication_Gambling_Win",
+					"PostState2": "SET_4_TEMP_AhabSyndication_Gambling_WinState",
 					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
 					"EventType": "Group"
 				},
 				{
 					"Weight": 20,
-					"PreState1": "EQL_800_Temp_AhabSyndication_Gambling_Stake",
+					"PreState1": "EQL_800_TEMP_AhabSyndication_Gambling_Stake",
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win1200",
-					"PostState1": "SET_1200_Temp_AhabSyndication_Gambling_Win",
-					"PostState2": "SET_5_Temp_AhabSyndication_Gambling_WinState",
+					"PostState1": "SET_1200_TEMP_AhabSyndication_Gambling_Win",
+					"PostState2": "SET_5_TEMP_AhabSyndication_Gambling_WinState",
 					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
 					"EventType": "Group"
 				},
 				{
 					"Weight": 10,
-					"PreState1": "EQL_800_Temp_AhabSyndication_Gambling_Stake",
+					"PreState1": "EQL_800_TEMP_AhabSyndication_Gambling_Stake",
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win1600",
-					"PostState1": "SET_1600_Temp_AhabSyndication_Gambling_Win",
-					"PostState2": "SET_6_Temp_AhabSyndication_Gambling_WinState",
+					"PostState1": "SET_1600_TEMP_AhabSyndication_Gambling_Win",
+					"PostState2": "SET_6_TEMP_AhabSyndication_Gambling_WinState",
 					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
 					"EventType": "Group"
 				},
 				{
 					"Weight": 5,
-					"PreState1": "EQL_800_Temp_AhabSyndication_Gambling_Stake",
+					"PreState1": "EQL_800_TEMP_AhabSyndication_Gambling_Stake",
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win3200",
-					"PostState1": "SET_3200_Temp_AhabSyndication_Gambling_Win",
-					"PostState2": "SET_7_Temp_AhabSyndication_Gambling_WinState",
+					"PostState1": "SET_3200_TEMP_AhabSyndication_Gambling_Win",
+					"PostState2": "SET_7_TEMP_AhabSyndication_Gambling_WinState",
 					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
 					"EventType": "Group"
 				}
@@ -686,12 +686,12 @@
 				},
 				{
 					"Type": "GameState",
-					"GameState1": "DEL_Temp_AhabSyndication_Gambling_Stake"
+					"GameState1": "DEL_TEMP_AhabSyndication_Gambling_Stake"
 				},
 				{
 					"Type": "GameState",
-					"GameState1": "DEL_Temp_AhabSyndication_Gambling_Win",
-					"GameState2": "DEL_Temp_AhabSyndication_Gambling_WinState"
+					"GameState1": "DEL_TEMP_AhabSyndication_Gambling_Win",
+					"GameState2": "DEL_TEMP_AhabSyndication_Gambling_WinState"
 				},
 				{
 				    "Type": "TempStoryId",
@@ -779,22 +779,22 @@
 			"Items": [
 				{
 					"Actor": "NAR_",
-					"PreState1": "EQL_100_Temp_AhabSyndication_Gambling_Stake",
+					"PreState1": "EQL_100_TEMP_AhabSyndication_Gambling_Stake",
 					"Text": "<style=DialogTerm>$100k has been withdrawn from your account.</style>"
 				},
 				{
 					"Actor": "NAR_",
-					"PreState1": "EQL_200_Temp_AhabSyndication_Gambling_Stake",
+					"PreState1": "EQL_200_TEMP_AhabSyndication_Gambling_Stake",
 					"Text": "<style=DialogTerm>$200k has been withdrawn from your account.</style>"
 				},
 				{
 					"Actor": "NAR_",
-					"PreState1": "EQL_400_Temp_AhabSyndication_Gambling_Stake",
+					"PreState1": "EQL_400_TEMP_AhabSyndication_Gambling_Stake",
 					"Text": "<style=DialogTerm>$400k has been withdrawn from your account.</style>"
 				},
 				{
 					"Actor": "NAR_",
-					"PreState1": "EQL_800_Temp_AhabSyndication_Gambling_Stake",
+					"PreState1": "EQL_800_TEMP_AhabSyndication_Gambling_Stake",
 					"Text": "<style=DialogTerm>$800k has been withdrawn from your account.</style>"
 				},
 				{
@@ -831,128 +831,128 @@
 				},
 				{
 					"Actor": "PCP_Knight",
-					"PreState1": "LTE_3_Temp_AhabSyndication_Gambling_WinState",
+					"PreState1": "LTE_3_TEMP_AhabSyndication_Gambling_WinState",
 					"Text": "You win some, you lose some."
 				},
 				{
 					"Actor": "PCP_Knight",
-					"PreState1": "EQL_4_Temp_AhabSyndication_Gambling_WinState",
+					"PreState1": "EQL_4_TEMP_AhabSyndication_Gambling_WinState",
 					"Text": "That was a lot of fun. Thank you."
 				},
 				{
 					"Actor": "PCP_Knight",
-					"PreState1": "EQL_5_Temp_AhabSyndication_Gambling_WinState",
+					"PreState1": "EQL_5_TEMP_AhabSyndication_Gambling_WinState",
 					"Text": "That was a lot of fun! Thank you."
 				},
 				{
 					"Actor": "PCP_Knight",
-					"PreState1": "EQL_6_Temp_AhabSyndication_Gambling_WinState",
+					"PreState1": "EQL_6_TEMP_AhabSyndication_Gambling_WinState",
 					"Text": "An excellent game. I'll be back."
 				},
 				{
 					"Actor": "PCP_Knight",
-					"PreState1": "EQL_7_Temp_AhabSyndication_Gambling_WinState",
+					"PreState1": "EQL_7_TEMP_AhabSyndication_Gambling_WinState",
 					"Text": "Best game ever!"
 				},
 				{
 					"Actor": "NAR_",
-					"PreState1": "LTE_1_Temp_AhabSyndication_Gambling_WinState",
+					"PreState1": "LTE_1_TEMP_AhabSyndication_Gambling_WinState",
 					"Text": "You lost everything. Next time will be better."
 				},
 				{
 					"Actor": "NAR_",
-					"PreState1": "EQL_2_Temp_AhabSyndication_Gambling_WinState",
+					"PreState1": "EQL_2_TEMP_AhabSyndication_Gambling_WinState",
 					"Text": "You lost half your stake before pulling out."
 				},
 				{
 					"Actor": "NAR_",
-					"PreState1": "EQL_3_Temp_AhabSyndication_Gambling_WinState",
+					"PreState1": "EQL_3_TEMP_AhabSyndication_Gambling_WinState",
 					"Text": "You lost some Digitals but played well enugh."
 				},
 				{
 					"Actor": "NAR_",
-					"PreState1": "EQL_4_Temp_AhabSyndication_Gambling_WinState",
+					"PreState1": "EQL_4_TEMP_AhabSyndication_Gambling_WinState",
 					"Text": "You won some and lost some and finally broke even. Good game."
 				},
 				{
 					"Actor": "NAR_",
-					"PreState1": "EQL_5_Temp_AhabSyndication_Gambling_WinState",
+					"PreState1": "EQL_5_TEMP_AhabSyndication_Gambling_WinState",
 					"Text": "You came away with a little more than you started with. Very good."
 				},
 				{
 					"Actor": "NAR_",
-					"PreState1": "EQL_6_Temp_AhabSyndication_Gambling_WinState",
+					"PreState1": "EQL_6_TEMP_AhabSyndication_Gambling_WinState",
 					"Text": "You doubled your original stake! Time to cash out."
 				},
 				{
 					"Actor": "NAR_",
-					"PreState1": "EQL_7_Temp_AhabSyndication_Gambling_WinState",
+					"PreState1": "EQL_7_TEMP_AhabSyndication_Gambling_WinState",
 					"Text": "You swept the table and took the entire pot! That's a nice pile of Digitals!"
 				},
 				{
 					"Actor": "NAR_",
-					"PreState1": "EQL_50_Temp_AhabSyndication_Gambling_Win",
+					"PreState1": "EQL_50_TEMP_AhabSyndication_Gambling_Win",
 					"Text": "<style=DialogTerm>$50k has been deposited to your account.</style>"
 				},
 				{
 					"Actor": "NAR_",
-					"PreState1": "EQL_75_Temp_AhabSyndication_Gambling_Win",
+					"PreState1": "EQL_75_TEMP_AhabSyndication_Gambling_Win",
 					"Text": "<style=DialogTerm>$75k has been deposited to your account.</style>"
 				},
 				{
 					"Actor": "NAR_",
-					"PreState1": "EQL_100_Temp_AhabSyndication_Gambling_Win",
+					"PreState1": "EQL_100_TEMP_AhabSyndication_Gambling_Win",
 					"Text": "<style=DialogTerm>$100k has been deposited to your account.</style>"
 				},
 				{
 					"Actor": "NAR_",
-					"PreState1": "EQL_150_Temp_AhabSyndication_Gambling_Win",
+					"PreState1": "EQL_150_TEMP_AhabSyndication_Gambling_Win",
 					"Text": "<style=DialogTerm>$150k has been deposited to your account.</style>"
 				},
 				{
 					"Actor": "NAR_",
-					"PreState1": "EQL_200_Temp_AhabSyndication_Gambling_Win",
+					"PreState1": "EQL_200_TEMP_AhabSyndication_Gambling_Win",
 					"Text": "<style=DialogTerm>$200k has been deposited to your account.</style>"
 				},
 				{
 					"Actor": "NAR_",
-					"PreState1": "EQL_300_Temp_AhabSyndication_Gambling_Win",
+					"PreState1": "EQL_300_TEMP_AhabSyndication_Gambling_Win",
 					"Text": "<style=DialogTerm>$300k has been deposited to your account.</style>"
 				},
 				{
 					"Actor": "NAR_",
-					"PreState1": "EQL_400_Temp_AhabSyndication_Gambling_Win",
+					"PreState1": "EQL_400_TEMP_AhabSyndication_Gambling_Win",
 					"Text": "<style=DialogTerm>$400k has been deposited to your account.</style>"
 				},
 				{
 					"Actor": "NAR_",
-					"PreState1": "EQL_600_Temp_AhabSyndication_Gambling_Win",
+					"PreState1": "EQL_600_TEMP_AhabSyndication_Gambling_Win",
 					"Text": "<style=DialogTerm>$600k has been deposited to your account.</style>"
 				},
 				{
 					"Actor": "NAR_",
-					"PreState1": "EQL_800_Temp_AhabSyndication_Gambling_Win",
+					"PreState1": "EQL_800_TEMP_AhabSyndication_Gambling_Win",
 					"Text": "<style=DialogTerm>$800k has been deposited to your account.</style>"
 				},
 				{
 					"Actor": "NAR_",
-					"PreState1": "EQL_1200_Temp_AhabSyndication_Gambling_Win",
+					"PreState1": "EQL_1200_TEMP_AhabSyndication_Gambling_Win",
 					"Text": "<style=DialogTerm>$1.2m has been deposited to your account.</style>"
 				},
 				{
 					"Actor": "NAR_",
-					"PreState1": "EQL_1600_Temp_AhabSyndication_Gambling_Win",
+					"PreState1": "EQL_1600_TEMP_AhabSyndication_Gambling_Win",
 					"Text": "<style=DialogTerm>$1.6m has been deposited to your account.</style>"
 				},
 				{
 					"Actor": "NAR_",
-					"PreState1": "EQL_3200_Temp_AhabSyndication_Gambling_Win",
+					"PreState1": "EQL_3200_TEMP_AhabSyndication_Gambling_Win",
 					"Text": "<style=DialogTerm>$3.2m has been deposited to your account.</style>"
 				},
 				{
 					"Actor": "NAR_",
 					"Target": "NTG_Mem_AhabSyndication_CasinoOwner",
-					"Text": "{1} has gained 20% Influence."
+					"Text": "{1} has gained <style=DialogTerm>20% Influence</style>."
 				},
 				{
 					"Actor": "NAR_",

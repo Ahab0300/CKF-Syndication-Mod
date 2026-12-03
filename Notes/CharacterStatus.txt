@@ -1,0 +1,35 @@
+public enum GameCharacterStatus : long {
+            Active = 1,                 // On your Team, Ready to go
+            Missing = 2,                // On your Team, location Unknown
+            RecruitSkipped = 3,       // Proc-gen recruit -- recruit at will
+            PotentialRecruitStory = 4,  // story recruit -- recruit only through story
+            Dead = 5,                   // Was on Team, now Dead
+            Dismissed = 6,              // Was on Team, fired
+            Hidden = 7,                 // Story hidden for later purpose
+            BleedingOut = 8,            // currently "BleedingOut" with low HP
+            // LeftForDead = 9,            // Left behind dead on the battlefield
+            FrozenCaptured = 10,        // In the mission but completely unable to take action due to being CAPTURED
+            FrozenHidden = 11,          // In the mission but completely unable to take action due to being OTHERWISE WAITING
+            Extracted = 12,              // This player has exited the level and is ready to move on to the next phase, or go home. Hidden from all displays, cannot act
+            MedicalBench = 13,          // This player is on the medical bench and cannot act
+            CyberBench = 14,            // This player is on the cyber bench and cannot act
+            Retired = 15,               // This player has retired and cannot act
+            DeadSaved = 16,             // This player die in gameplay, but 
+            PetWorkshop = 17,           // This player die in gameplay, but 
+            PetInReserve = 18,           // This pet is riding with the pet owner and isn't deployed yet
+        }
+
+        public enum GameContactStatus : long {
+            Unknown = 0, // this type is NOT USED
+            Known = 1,
+            Missing = 2,
+            Hidden = 3,
+            Dead = 4,
+            Burnt = 5,
+            Enemy = 6,
+            NoContactInfo = 7,
+            HeadHunter = 8,
+            HeadHunterExpired = 9,
+            HeadHunterDead = 10,
+            StoryHidden = 11,
+        }

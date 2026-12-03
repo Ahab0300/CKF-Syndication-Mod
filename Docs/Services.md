@@ -18,12 +18,12 @@ introduces themself and invites the Knight to join the game, open only to
 
 A chat button will appear on the Casino Owners profile page. Opening the chat
 presents the player with a choice of how much money to put down as a stake.
-At Service Level 1, only $100k is available. Higher Service Levels add options
-for $200k, $400k, and $800k. The money is withdrawn from the account
-immediately and the Knight become unavailable for 1 day. At the end of the
-game, the player learns how well they did. They could lose the entire stake,
-or lose 50%, lose 25%, break even, gain 50%, gain 100%, or gain 300%. The
-results are weighted to average at breaking even in the long term.
+At Service Level 1, only $100k and $200k is available. Higher Service Levels
+add options for $400k, $800k, and $1600k. The money is withdrawn from the
+account immediately and the Knight become unavailable for 1 day. At the end of
+the game, the player learns how well they did. They could lose the entire
+stake, or lose 50%, lose 25%, break even, gain 50%, gain 100%, or gain 300%.
+The results are weighted to average at breaking even in the long term.
 
 The game is popular so the Casino Owner can only fit the Knight into a game
 once in a while. After placing a stake, the Cyber Knight cannot join another
@@ -59,25 +59,27 @@ from loot-only gear and blueprint-only gear. It may include Black Site gear.
 
 I may add an additional restriction that each product can go on sale one time.
 
-## Moneylending
-The Money Lender Mongrel from **Que Milieu** will become available in all
-games and gain a  Moneylending Service. This is not yet implemented in the
-mod.
+## Short Term Loan
+The Money Lender Mongrel from **Que Milieu** is now available in all
+games and gains a moneylending Service called Short Term Loan. The interest
+rate is 100% and is due in three months - the player must pay twice as much
+as they borrowed. Higher levels of Short Term Loan service enables larger
+loans. Refusal to pay will Burn the Contact and get two Head
+Hunters after the squad. If the Cyber Knight does not have enough money to
+pay back the loan, they are given the chance to accept two Obligations.
+Refusal will Burn the Contact and get two Head Hunters after the squad.
 
 ### Future Development
-The Moneylending service will be exactly what it sounds like. A new chat will
-appear on Mongrel's profile page. Opening the chat will present the player
-with a choice of how much money to borrow. The choices will be limited by
-Service Level, with higher Service Levels giving options for larger loans.
+In a future update, if the Knight defaults on the loan, instead of two
+Obligations Mongrel will ask the Knight to immediately do an
+Obligation-level job.
 
-The loan should be paid back within some period of time, perhaps 3 months. I 
-am considering options for handling default. Some options might be:
-
-- Add Heat and other debuffs to encourage payment
-- Extend the loan, doubling the amount to be repaid
-- Send Head Hunters
-- Have Que Milieu demand the Knight fill a dangerous job to pay off the loan
-
-## Strong-Arm Enforcement
-The **Yakuza** Syndicate Blade will offer some kind of Service involving
-strong-arm enforcement. I am still working on this concept.
+## Strongarm Enforcement
+The **Yakuza** Syndicate Boss offers a Strongarm service. This is a
+proc-gen job that the Boss can offer. They will ask "Would you like to
+help your allies, or maybe hurt your enemies?" "The proper application
+of force on these levers could change their standing." The Yakuza can
+provide enforcers to target the operations of an enemy, giving them
+Exposure, or to smooth operations for an ally, giving them Influence.
+Higher levels of the Strongarm service enable larger values of Exposure
+or Influence.

@@ -43,10 +43,11 @@ All the other Factions in **Cyber Knights Classic** have appeared in
 into **CKF**. **Yakuza** is available as a target for proc-gen missions, and contacts
 in the Faction can offer jobs.
 
-At the moment, there are no **Yakuza** Contacts enabled in the mod. Future
-updates will add a Syndicate Boss, a Syndicate Blade, and a Syndicate
-Financier. The Syndicate Blade will offer a unique Service related to
-strong-arm enforcement.
+A **Yakuza** Syndicate Boss is available in the UHub. They can provide a
+Strongarm service to affect the operations of a friend or an enemy, providing
+either Influence or Exposure.
+
+Two more **Yakuza** will be added in future updates.
 
 ## Que Milieu
 The **Que Milieu** is active in the base game, has multiple Contacts, and can
@@ -54,9 +55,9 @@ be a target of proc-gen missions. To match the new factions,
 **Syndication Mod** adds a new unique Service for **Que Milieu**.
 
 **Mongrel** is a Money Lender in Que Milieu. **Mongrel** is avalable as a
-Contact if Emille was selected for the starting team. In a future update,
-**Syndication Mod** will make **Mongrel** available in every game and give
-her a new unique Service called (of course) **Moneylending**.
+Contact if Emille was selected for the starting team. **Syndication Mod**
+makes **Mongrel** available in every game and gives her a new unique Service
+called **Short Term Loan**.
 
 ## D-Cartel
 The **D-Cartel** syndicate is the largest and most prominent Syndicate Faction

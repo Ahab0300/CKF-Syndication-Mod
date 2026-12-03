@@ -1,0 +1,302 @@
+{
+	"Metadata": {
+		"#": "Modifying Mongrel to be a true Moneylender",
+		"StoryKey": "AhabSyndication_Moneylender",
+        "StartingId": 781041801
+	},
+    "Tag": [
+        {
+            "TagClass": "Hidden",
+            "TagId": "Mem_AhabSyndication_Moneylender_Intro"
+        },
+        {
+            "TagClass": "Hidden",
+            "TagId": "Mem_AhabSyndication_Moneylender"
+        }
+    ],
+    "StoryNode": [
+        {
+            "GroupId": "SN_AhabSyndication_Moneylender_Intro",
+            "Items": [
+                {
+                    "StoryNodeId": "SN_AhabSyndication_Moneylender_Intro",
+                    "Actor": "PCP_Face",
+                    "Target": "NCT_AhabSyndication_Moneylender",
+                    "ExpirationBlock": "B_AhabSyndication_Moneylender_Intro",
+                    "DebugText": "Intro to a moneylender",
+                    "ExpirationTurns": 28,
+                    "ExpirationRandom": 10
+                }
+            ]
+        }
+    ],
+    "StoryMatch": [
+        {
+            "GroupId": "Match_AhabSyndication_Moneylender_Intro",
+            "Items": [
+                {
+                    "Optional": "Optional",
+                    "Status": 1,
+                    "TagReq1": "PersonID_PC_Emile",
+                    "TagMatch": "Mem_AhabSyndication_Moneylender_Emille",
+                    "Actor": "PCT_AhabSyndication_Moneylender_Emille",
+                    "PostState": "ADD_TEMP_AhabEspionage_Moneylender_Emille",
+                    "DebugName": "Emille if on the team"
+                },
+                {
+                    "Optional": "CreateOrFind",
+                    "Backstory": 5003,
+                    "Status": 1,
+                    "TagReq1": "Faction_QueMilieu",
+                    "TagMatch": "Mem_AhabSyndication_Moneylender",
+                    "Actor": "NCT_AhabSyndication_Moneylender",
+                    "DebugName": "Moneylender"
+                }
+            ]
+        }
+    ],
+    "Block": [
+        {
+            "GroupId": "B_AhabSyndication_Moneylender_Match",
+            "Items": [
+                {
+                    "Weight": 10,
+                    "PreState1": "NOT_TEMP_AhabSyndication_Moneylender_Intro",
+                    "PreDialogPostCondition": "Post_AhabSyndication_Moneylender_Intro",
+                    "PostState1": "ADD_TEMP_AhabSyndication_Moneylender_Intro",
+                    "StoryNode1": "ADD_SN_AhabSyndication_Moneylender_Intro",
+                    "OnlyRunOnce": "Forever",
+                    "EventId": "Match_AhabSyndication_Moneylender_Intro",
+                    "EventType": "Vignette"
+                }
+            ]
+        },
+        {
+            "GroupId": "B_AhabSyndication_Moneylender_Intro",
+            "Items": [
+                {
+                    "StoryNodeId": "SN_AhabSyndication_Moneylender_Intro",
+                    "Actor": "PCP_Face",
+                    "Side": "R",
+                    "Dialog": "D_AhabSyndication_Moneylender_Intro",
+                    "EventId": "B_AhabSyndication_Moneylender_Finish",
+                    "EventType": "TalkOn",
+                    "Text": "Getting the team equipped is expensive. We may need some more money."
+                }
+            ]
+        },
+        {
+            "GroupId": "B_AhabSyndication_Moneylender_Finish",
+            "Items": [
+                {
+                    "StoryNode1": "DEL_SN_AhabSyndication_Moneylender_Intro",
+                    "StoryNode2": "ADD_SN_AhabSyndication_Moneylender_Offer",
+                    "EventId": "B_AhabSyndication_Moneylender_IntroCleanup",
+                    "EventType": "Group"
+                }
+            ]
+        },
+        {
+            "GroupId": "B_AhabSyndication_Moneylender_IntroCleanup",
+            "Items": [
+                {
+                    "PreState1": "NOT_TEMP_AhabEspionage_Moneylender_Emille",
+                    "PostConditionGroup": "Post_AhabSyndication_Moneylender_MongrelCleanup"
+                },
+                {
+                    "PostConditionGroup": "Post_AhabSyndication_Moneylender_IntroCleanup",
+                    "PostState1": "DEL_TEMP_AhabSyndication_Moneylender_Intro",
+                    "PostState2": "DEL_TEMP_AhabEspionage_Moneylender_Emille"
+                }
+            ]
+        }
+    ],
+    "BlockCondition": [
+        {
+            "GroupId": "Post_AhabSyndication_Moneylender_Intro",
+            "Items": [
+                {
+                    "Type": "AddCharacter",
+                    "Actor": "NCP_Mongrel",
+                    "BackstoryId": -1,
+                    "BackstoryHint": 5003
+                }
+            ]
+        },
+        {
+            "#": "If Mongrel is added without Emille, adjust starting Obligations and Trust",
+            "GroupId": "Post_AhabSyndication_Moneylender_MongrelCleanup",
+            "Items": [
+                {
+                    "Type": "Obligation",
+                    "Actor": "NCP_Mongrel",
+                    "Obligations": -1
+                },
+                {
+                    "Type": "ContactMeta",
+                    "Actor": "NCP_Mongrel",
+                    "Trust": -15
+                }
+            ]
+        },
+        {
+            "GroupId": "Post_AhabSyndication_Moneylender_IntroCleanup",
+            "Items": [
+                {
+                    "Type": "ContactService",
+                    "Actor": "NCT_AhabSyndication_Moneylender",
+                    "ServiceId": 781042301
+                },
+                {
+                    "Type": "TempStoryId",
+                    "Actor": "PCT_AhabSyndication_Moneylender_Emille",
+                    "StoryId": "PCT_AhabSyndication_Moneylender_Emille",
+                    "Remove": "true"
+                },
+                {
+                    "Type": "TempStoryId",
+                    "Actor": "NCT_AhabSyndication_Moneylender",
+                    "StoryId": "NCT_AhabSyndication_Moneylender",
+                    "Remove": "true"
+                }
+            ]
+        }
+    ],
+    "Dialog": [
+        {
+            "GroupId": "D_AhabSyndication_Moneylender_Intro",
+            "Items": [
+                {
+                    "Actor": "PCP_Face",
+                    "Target": "PCP_Knight",
+                    "Side": "R",
+                    "Text": "Building our base will cost a lot of U-Dahs, too, {1}."
+                },
+                {
+                    "Actor": "PCP_Knight",
+                    "Text": "We can manage it if we are careful with our budget."
+                },
+                {
+                    "Actor": "PCP_Face",
+                    "Side": "R",
+                    "Text": "Yes, we can. But having some extra cash may be useful."
+                },
+                {
+                    "Actor": "PCP_Face",
+                    "Side": "R",
+                    "Text": "I have a line on a Moneylender we could talk to."
+                },
+                {
+                    "Actor": "PCP_Face",
+                    "Target": "PCT_AhabSyndication_Moneylender_Emille",
+                    "PreState1": "HAS_TEMP_AhabEspionage_Moneylender_Emille",
+                    "Side": "R",
+                    "Text": "{1} made the recommendation."
+                },
+                {
+                    "Actor": "PCT_AhabSyndication_Moneylender_Emille",
+                    "Target": "NCT_AhabSyndication_Moneylender",
+                    "PreState1": "HAS_TEMP_AhabEspionage_Moneylender_Emille",
+                    "Side": "R",
+                    "Text": "I've borrowed money from {1} in the past. Don't worry, it's all paid off."
+                },
+                {
+                    "Actor": "PCT_AhabSyndication_Moneylender_Emille",
+                    "Target": "NCT_AhabSyndication_Moneylender",
+                    "PreState1": "HAS_TEMP_AhabEspionage_Moneylender_Emille",
+                    "Side": "R",
+                    "Text": "I trust {1}. We've had a good business relationship."
+                },
+                {
+                    "Actor": "PCP_Knight",
+                    "Target": "PCP_Face",
+                    "Text": "All right, {1}, we can look into the possibility of a loan."
+                },
+                {
+                    "Actor": "PCP_Face",
+                    "Target": "NCT_AhabSyndication_Moneylender",
+                    "Side": "R",
+                    "Text": "I'll set up a call to {1}."
+                },
+                {
+                    "Actor": "NCT_AhabSyndication_Moneylender",
+                    "Target": "PCP_Knight",
+                    "Side": "R",
+                    "Text": "Well, hello, {1}. I have heard about you."
+                },
+                {
+                    "Actor": "NCT_AhabSyndication_Moneylender",
+                    "Target": "PCT_AhabSyndication_Moneylender_Emille",
+                    "PreState1": "HAS_TEMP_AhabEspionage_Moneylender_Emille",
+                    "Side": "R",
+                    "Text": "{1}, it's good to see you again. Are you sending business my way?"
+                },
+                {
+                    "Actor": "PCT_AhabSyndication_Moneylender_Emille",
+                    "Target": "NCT_AhabSyndication_Moneylender",
+                    "PreState1": "HAS_TEMP_AhabEspionage_Moneylender_Emille",
+                    "Text": "Possibly. It's good to see you, too, {1}."
+                },
+                {
+                    "Actor": "NCT_AhabSyndication_Moneylender",
+                    "Target": "PCP_Knight",
+                    "Side": "R",
+                    "Text": "Are you trying to get into the big-time, {1}?"
+                },
+                {
+                    "Actor": "PCP_Knight",
+                    "Text": "Yes, we are. But that requires big-time money. I understand you are a Moneylender?"
+                },
+                {
+                    "Actor": "NCT_AhabSyndication_Moneylender",
+                    "Side": "R",
+                    "Text": "I am. But I have to warn you, our rates are ... rather steep. And I can't cut any sweetheart deal. I have my own bosses to satisfy."
+                },
+                {
+                    "Actor": "NCT_AhabSyndication_Moneylender",
+                    "Side": "R",
+                    "Text": "Payment is after 3 months, with 100% interest."
+                },
+                {
+                    "Actor": "PCP_Knight",
+                    "Text": "That's huge! How can anyone afford that?"
+                },
+                {
+                    "Actor": "NCT_AhabSyndication_Moneylender",
+                    "Side": "R",
+                    "Text": "I deal with customers who can't talk to legitimate lenders, people who hope to make a big score."
+                },
+                {
+                    "Actor": "PCP_Knight",
+                    "Text": "How big a loan can we get?"
+                },
+                {
+                    "Actor": "NCT_AhabSyndication_Moneylender",
+                    "Side": "R",
+                    "Text": "I could offer 100k Credits, maybe $200k but that might be too much for you. Later, perhaps we can increase that further."
+                },
+                {
+                    "Actor": "NCT_AhabSyndication_Moneylender",
+                    "Side": "R",
+                    "Text": "When you pay it back, you're happy, I'm happy, and my boss is happy."
+                },
+                {
+                    "Actor": "PCP_Knight", 
+                    "Target": "NCT_AhabSyndication_Moneylender",
+                    "Text": "All right. Thank you for the information, {1}. I will let you know if we want a loan."
+                },
+                {
+                    "Actor": "NAR_",
+                    "Target": "NCT_AhabSyndication_Moneylender",
+                    "PreState1": "NOT_TEMP_AhabEspionage_Moneylender_Emille",
+                    "Text": "We can find {1} in our Contact list to check out what additional services and offerings {3} may be able to provide."
+                },
+                {
+                    "Actor": "NAR_",
+                    "Target": "NCT_AhabSyndication_Moneylender",
+                    "Text": "To take out a loan, click on the Chat box in the Contact profile for {1}."
+                }
+            ]
+        }
+    ] 
+}

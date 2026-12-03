@@ -1,40 +1,29 @@
-#  Syndication Mod Documentation
+# Syndication: Spying and Spy Gear
 
-The **Syndication Mod** expands the Syndicate Factions in CKF. In the base game, only the D-Cartel syndicate
-and Que Milieu syndicate can offer jobs or be the target of jobs. The Ricksham syndicate has a
-prominent role in drug imports but little impact on the game environment. A couple other small
-dead or dying syndicates are also mentioned and have even less impact.
+* [Factions](Factions.md)
+* [Services](Services.md)
+* [Roadmap](Roadmap.md)
+* [Acknowledgements](Acknowledgements.md)
 
-- [Factions](Factions.md)
-- [Services](Services.md)
-- [Roadmap](Roadmap.md)
+The **Syndication** mod expands the Syndicate Factions in Cyber Knights: Flashpoint. In the base game, only the D-Cartel syndicate and Que Milieu syndicate can offer jobs or be the target of jobs. While other Syndicates are mentioned, the player cannot interact with them except in specific storylines. **Syndication** adds more Syndicates to regular play and implements some new unique services for them.
 
-Syndication Mod adds the following to the base game:
+## Features
+**Syndication** mod adds the following to the base game:
 
-* Ricksham syndicate is available to the Casting Director for missions as actor or target
-* Seven Dragons syndicate (present in the base game data but undeveloped) is available to the Casting Director
-* The Yakuza (a syndicate faction in Cyber Knights Classic) is added to the game and available to the Casting Director
-* New Contacts added for Ricksham, Seven Dragons, and Yakuza (not yet available)
-* Gambling Service from Seven Dragons Casino Owner
-* Replica Weapon Mods Service from Ricksham Railmaster
+* **Ricksham** syndicate is available to the Casting Director for missions as actor or target
+* **Seven Dragons** syndicate (present in the base game data but undeveloped) is available to the Casting Director
+* The **Yakuza** (a syndicate faction in **Cyber Knights Classic**) is added to the game and available to the Casting Director
+* New Contacts added for **Ricksham**, **Seven Dragons**, and **Yakuza**
+* Mongrel, the **Que Milieu** Moneylender, is available whether or not Emille is on the team
+* New Service, **Short Term Loan**, from Mongrel
+* New Service, **Gambling**, from **Seven Dragons** Casino Owner
+* New Service, **Replica Weapon Mods**, from **Ricksham** Railmaster
 
+
+## Future Development
 Future development may add some or all of the following:
 * Two or three unique enemy types for each of the five big Syndicates
-* Unique services for Yakuza and Que Milieu Syndicates
+* New Mission to clear a loan debt in default
 
-CC-BY-NC\
-Creator: Ahab0300\
-Copyright: 2026\
-Contact: <manticoreforever@google.com>
 
----
-I would like to thank the following people who have provided comments and ideas for
-this mod. I have not used all the ideas they presented, but all of the commentary helped
-me develop the mod concepts.
 
-Bumc
-Jon_dArc
-juslovmusic
-Lenora
-Soppyamoeba8402
-UNA Blue Card Inspector

@@ -31,6 +31,10 @@
 		{
 			"TagClass": "PersonalID",
 			"TagId": "PersonID_NCP_AhabSyndication_Yakuza_SynBoss"
+		},
+		{
+			"TagClass": "Hidden",
+			"TagId": "Mem_AhabSyndication_Strongarm"
 		}
 	],
 	"Block": [
@@ -66,6 +70,16 @@
 					"Actor": "NCP_AhabSyndication_Yakuza_SynBoss",
 					"BackstoryId": -1,
 					"BackstoryHint": 781041501
+				},
+				{
+					"Type": "Tag",
+					"Actor": "NCP_AhabSyndication_Yakuza_SynBoss",
+					"Tag": "ADD_Mem_AhabSyndication_Strongarm"
+				},
+				{
+					"Type": "ContactService",
+					"Actor": "NCP_AhabSyndication_Yakuza_SynBoss",
+					"ServiceId": 781042201
 				}
 			]
 		}
@@ -91,13 +105,47 @@
 					"Text": "If the fish has feeling for the water, the water has feeling for the fish."
 				},
 				{
-					"Actor": "NCP_AhabSyndication_Yakuza_SynBoss",
+					"Actor": "PCP_Knight",
 					"Text": "You scratch my back, I'll scratch yours."
 				},
 				{
 					"Actor": "NCP_AhabSyndication_Yakuza_SynBoss",
 					"Side": "R",
 					"Text": "Exactly."
+				},
+				{
+					"Actor": "NCP_AhabSyndication_Yakuza_SynBoss",
+					"Side": "R",
+					"Text": "We have enforcers who can change people's attitudes."
+				},
+				{
+					"Actor": "NCP_AhabSyndication_Yakuza_SynBoss",
+					"Side": "R",
+					"Text": "Perhaps you would like one person to succeed and gain honor."
+				},
+				{
+					"Actor": "NCP_AhabSyndication_Yakuza_SynBoss",
+					"Side": "R",
+					"Text": "Perhaps you would like another person to fail and lose face."
+				},
+				{
+					"Actor": "NCP_AhabSyndication_Yakuza_SynBoss",
+					"Side": "R",
+					"Text": "Occasionally we have the opportunity to initiate such changes."
+				},
+				{
+					"Actor": "PCP_Knight",
+					"Text": "That could be useful."
+				},
+				{
+					"Actor": "NCP_AhabSyndication_Yakuza_SynBoss",
+					"Side": "R",
+					"Text": "For our part, we may occasionally wish to use your own services."
+				},
+				{
+					"Actor": "NCP_AhabSyndication_Yakuza_SynBoss",
+					"Side": "R",
+					"Text": "I will let you know if any opportunities arise."
 				},
 				{
 					"Actor": "NAR_",

@@ -2,7 +2,7 @@
     "Metadata": {
         "#": "Strongarm Service",
         "StoryKey": "AhabSyndication_Strongarm",
-        "StartingId": 781042001
+        "StartingId": 781042201
     },
     "ContactService": [
         {
@@ -15,7 +15,7 @@
             "Upgrade": 1,
             "TagMatch": "Srv_AhabSyndication_Strongarm_PL1",
             "Name": "Strongarm",
-            "Desc": "Offers to send enforcers to strongarm an enemy's interests"
+            "Desc": "Offers to send enforcers to impact someone's Exposure or Influence"
         },
         {
             "ServiceTypeId": 781042202,
@@ -23,11 +23,11 @@
             "Group": 781042201,
             "Level": 2,
             "Display": 2,
-            "Option": 7810422012,
+            "Option": 781042202,
             "Upgrade": 1,
             "TagMatch": "Srv_AhabSyndication_Strongarm_PL2",
             "Name": "Strongarm",
-            "Desc": "Offers to send enforcers to strongarm an enemy's interests"
+            "Desc": "Offers to send enforcers to impact someone's Exposure or Influence"
         },
         {
             "ServiceTypeId": 781042203,
@@ -39,7 +39,7 @@
             "Upgrade": 1,
             "TagMatch": "Srv_AhabSyndication_Strongarm_PL3",
             "Name": "Strongarm",
-            "Desc": "Offers to send enforcers to strongarm an enemy's interests"
+            "Desc": "Offers to send enforcers to impact someone's Exposure or Influence"
         },
         {
             "ServiceTypeId": 781042204,
@@ -51,7 +51,1043 @@
             "Upgrade": 2,
             "TagMatch": "Srv_AhabSyndication_Strongarm_PL4",
             "Name": "Strongarm",
-            "Desc": "Offers to send enforcers to strongarm an enemy's interests"
+            "Desc": "Offers to send enforcers to impact someone's Exposure or Influence"
+        }
+    ],
+    "Tag": [
+        {
+            "TagClass": "Hidden",
+            "TagId": "Srv_AhabSyndication_Strongarm_PL1"
+        },
+        {
+            "TagClass": "Hidden",
+            "TagId": "Srv_AhabSyndication_Strongarm_PL2"
+        },
+        {
+            "TagClass": "Hidden",
+            "TagId": "Srv_AhabSyndication_Strongarm_PL3"
+        },
+        {
+            "TagClass": "Hidden",
+            "TagId": "Srv_AhabSyndication_Strongarm_PL4"
+        }
+    ],
+    "StoryNode": [
+        {
+            "GroupId": "SN_AhabSyndication_Strongarm",
+            "Items": [
+                {
+                    "StoryNodeId": "SN_AhabSyndication_Strongarm_Intro",
+                    "Actor": "NCT_AhabSyndication_Strongarm",
+                    "ExpirationBlock": "B_AhabSyndication_Strongarm_Intro",
+                    "DebugText": "Strongarm job offer",
+                    "ExpirationTurns": 28,
+                    "ExpirationRandom": 10
+                },
+                {
+                    "StoryNodeId": "SN_AhabSyndication_Strongarm_Cleanup",
+                    "ExpirationBlock": "B_AhabSyndication_Strongarm_Cleanup",
+                    "DebugText": "Strongarm job cleanup",
+                    "ExpirationTurns": 4
+                }
+            ]
+        }
+    ],
+    "StoryMatch": [
+        {
+            "GroupId": "Match_AhabSyndication_Strongarm",
+            "Items": [
+                {
+                    "Status": 1,
+                    "TagReq1": "Mem_AhabSyndication_Strongarm",
+                    "Actor": "NCT_AhabSyndication_Strongarm",
+                    "DebugName": "Strongarm boss"
+                },
+                {
+                    "Status": 1,
+                    "TagNot1": "Faction_AhabSyndication_Yakuza",
+                    "Actor": "NCT_AhabSyndication_Strongarm_Target1",
+                    "DebugName": "potential target 1"
+                },
+                {
+                    "Status": 1,
+                    "TagNot1": "Faction_AhabSyndication_Yakuza",
+                    "TagNot2": "NCT_AhabSyndication_Strongarm_Target1",
+                    "Actor": "NCT_AhabSyndication_Strongarm_Target2",
+                    "DebugName": "potential target 2"
+                },
+                {
+                    "Status": 1,
+                    "TagNot1": "Faction_AhabSyndication_Yakuza",
+                    "TagNot2": "NCT_AhabSyndication_Strongarm_Target1",
+                    "TagNot3": "NCT_AhabSyndication_Strongarm_Target2",
+                    "Actor": "NCT_AhabSyndication_Strongarm_Target3",
+                    "DebugName": "potential target 3"
+                }
+            ]
+        }
+    ], 
+    "Block": [
+        {
+            "GroupId": "B_AhabSyndication_Strongarm_Start",
+            "Items": [
+                {
+                    "Weight": 10,
+                    "StoryNode1": "ADD_SN_AhabSyndication_Strongarm_Intro",
+                    "EventId": "Match_AhabSyndication_Strongarm",
+                    "EventType": "ProcGenMission",
+                    "Text": "Offer a strongarm job"
+                }
+            ]
+        },
+        {
+            "GroupId": "B_AhabSyndication_Strongarm_Intro",
+            "Items": [
+                {
+                    "StoryNodeId": "SN_AhabSyndication_Strongarm_Intro",
+                    "Actor": "NCT_AhabSyndication_Strongarm",
+                    "Side": "R",
+                    "Dialog": "D_AhabSyndication_Strongarm_Intro",
+                    "EventId": "B_AhabSyndication_Strongarm_ChooseTarget",
+                    "EventType": "Choice",
+                    "Text": "Would you like to help your allies, or maybe hurt your enemies?"
+                }
+            ]
+        },
+        {
+            "GroupId": "B_AhabSyndication_Strongarm_ChooseTarget",
+            "Items": [
+                {
+                    "Actor": "PCP_Knight",
+                    "Dialog": "D_AhabSyndication_Strongarm_Explanation",
+                    "EventId": "B_AhabSyndication_Strongarm_ChooseTarget",
+                    "EventType": "Choice",
+                    "Text": "Remind me again how this works?"
+                },
+                {
+                    "Actor": "PCP_Knight",
+                    "Target": "NCT_AhabSyndication_Strongarm_Target1",
+                    "PreConditionGroup": "Pre_AhabSyndication_Strongarm_Target1IsFriend",
+                    "PreDialogPostCondition": "Post_AhabSyndication_Strongarm_ChooseTarget1",
+                    "Dialog": "D_AhabSyndication_Strongarm_ChooseInfluence",
+                    "EventId": "B_AhabSyndication_Strongarm_ChooseInfluence",
+                    "EventType": "Choice",
+                    "Text": "Help {1} gain <style=DialogTerm>Influence</style>."
+                },
+                {
+                    "Actor": "PCP_Knight",
+                    "Target": "NCT_AhabSyndication_Strongarm_Target1",
+                    "PreConditionGroup": "Pre_AhabSyndication_Strongarm_Target1NotFriend",
+                    "PreDialogPostCondition": "Post_AhabSyndication_Strongarm_ChooseTarget1",
+                    "Dialog": "D_AhabSyndication_Strongarm_ChooseExposure",
+                    "EventId": "B_AhabSyndication_Strongarm_ChooseExposure",
+                    "EventType": "Choice",
+                    "Text": "Force {1} to gain <style=DialogTerm>Exposure</style>."
+                },
+                {
+                    "Actor": "PCP_Knight",
+                    "Target": "NCT_AhabSyndication_Strongarm_Target2",
+                    "PreConditionGroup": "Pre_AhabSyndication_Strongarm_Target2IsFriend",
+                    "PreDialogPostCondition": "Post_AhabSyndication_Strongarm_ChooseTarget2",
+                    "Dialog": "D_AhabSyndication_Strongarm_ChooseInfluence",
+                    "EventId": "B_AhabSyndication_Strongarm_ChooseInfluence",
+                    "EventType": "Choice",
+                    "Text": "Help {1} gain <style=DialogTerm>Influence</style>."
+                },
+                {
+                    "Actor": "PCP_Knight",
+                    "Target": "NCT_AhabSyndication_Strongarm_Target2",
+                    "PreConditionGroup": "Pre_AhabSyndication_Strongarm_Target2NotFriend",
+                    "PreDialogPostCondition": "Post_AhabSyndication_Strongarm_ChooseTarget2",
+                    "Dialog": "D_AhabSyndication_Strongarm_ChooseExposure",
+                    "EventId": "B_AhabSyndication_Strongarm_ChooseExposure",
+                    "EventType": "Choice",
+                    "Text": "Force {1} to gain <style=DialogTerm>Exposure</style>."
+                },
+                {
+                    "Actor": "PCP_Knight",
+                    "Target": "NCT_AhabSyndication_Strongarm_Target3",
+                    "PreConditionGroup": "Pre_AhabSyndication_Strongarm_Target3IsFriend",
+                    "PreDialogPostCondition": "Post_AhabSyndication_Strongarm_ChooseTarget3",
+                    "Dialog": "D_AhabSyndication_Strongarm_ChooseInfluence",
+                    "EventId": "B_AhabSyndication_Strongarm_ChooseInfluence",
+                    "EventType": "Choice",
+                    "Text": "Help {1} gain <style=DialogTerm>Influence</style>."
+                },
+                {
+                    "Actor": "PCP_Knight",
+                    "Target": "NCT_AhabSyndication_Strongarm_Target3",
+                    "PreConditionGroup": "Pre_AhabSyndication_Strongarm_Target3NotFriend",
+                    "PreDialogPostCondition": "Post_AhabSyndication_Strongarm_ChooseTarget3",
+                    "Dialog": "D_AhabSyndication_Strongarm_ChooseExposure",
+                    "EventId": "B_AhabSyndication_Strongarm_ChooseExposure",
+                    "EventType": "Choice",
+                    "Text": "Force {1} to gain <style=DialogTerm>Exposure</style>."
+                },
+                {
+                    "Actor": "PCP_Knight",
+                    "ChoiceMeta": "Delay",
+                    "Dialog": "D_AhabSyndication_Strongarm_Delay",
+                    "Text": "Let me check things out first."
+                },
+                {
+                    "Actor": "PCP_Knight",
+                    "ChoiceMeta": "No",
+                    "StoryNode1": "DEL_SN_AhabSyndication_Strongarm_Intro",
+                    "Dialog": "D_AhabSyndication_Strongarm_Decline",
+                    "EventId": "B_AhabSyndication_Strongarm_Finish",
+                    "EventType": "TalkOn",
+                    "Text": "I'm not interested right now"
+                }
+            ]
+        },
+        {
+            "GroupId": "B_AhabSyndication_Strongarm_ChooseInfluence",
+            "Items": [
+                {
+                    "Dialog": "D_AhabSyndication_Strongarm_Explanation",
+                    "EventId": "B_AhabSyndication_Strongarm_ChooseInfluence",
+                    "EventType": "Choice",
+                    "Text": "Remind me again how this works?"
+                },
+                {
+                    "Actor": "PCP_Knight",
+                    "PreConditionGroup": "Pre_AhabSyndication_Strongarm_10percent",
+                    "PostConditionGroup": "Post_AhabSyndication_Strongarm_10Influence",
+                    "Dialog": "D_AhabSyndication_Strongarm_10Influence",
+                    "EventId": "B_AhabSyndication_Strongarm_Finish",
+                    "EventType": "TalkOn",
+                    "Text": "10% <style=DialogTerm>Influence</style> for $50k"
+                },
+                {
+                    "Actor": "PCP_Knight",
+                    "PreConditionGroup": "Pre_AhabSyndication_Strongarm_20percent",
+                    "PostConditionGroup": "Post_AhabSyndication_Strongarm_20Influence",
+                    "Dialog": "D_AhabSyndication_Strongarm_20Influence",
+                    "EventId": "B_AhabSyndication_Strongarm_Finish",
+                    "EventType": "TalkOn",
+                    "Text": "20% <style=DialogTerm>Influence</style> for $100k"
+                },
+                {
+                    "Actor": "PCP_Knight",
+                    "PreConditionGroup": "Pre_AhabSyndication_Strongarm_30percent",
+                    "PostConditionGroup": "Post_AhabSyndication_Strongarm_30Influence",
+                    "Dialog": "D_AhabSyndication_Strongarm_30Influence",
+                    "EventId": "B_AhabSyndication_Strongarm_Finish",
+                    "EventType": "TalkOn",
+                    "Text": "30% <style=DialogTerm>Influence</style> for $200k"
+                },
+                {
+                    "Actor": "PCP_Knight",
+                    "PreConditionGroup": "Pre_AhabSyndication_Strongarm_40percent",
+                    "PostConditionGroup": "Post_AhabSyndication_Strongarm_40Influence",
+                    "Dialog": "D_AhabSyndication_Strongarm_40Influence",
+                    "EventId": "B_AhabSyndication_Strongarm_Finish",
+                    "EventType": "TalkOn",
+                    "Text": "40% <style=DialogTerm>Influence</style> for $350k"
+                },
+                {
+                    "Actor": "PCP_Knight",
+                    "PreConditionGroup": "Pre_AhabSyndication_Strongarm_50percent",
+                    "PostConditionGroup": "Post_AhabSyndication_Strongarm_50Influence",
+                    "Dialog": "D_AhabSyndication_Strongarm_50Influence",
+                    "EventId": "B_AhabSyndication_Strongarm_Finish",
+                    "EventType": "TalkOn",
+                    "Text": "50% <style=DialogTerm>Influence</style> for $500k"
+                },
+                {
+                    "Actor": "PCP_Knight",
+                    "ChoiceMeta": "Delay",
+                    "Dialog": "D_AhabSyndication_Strongarm_Delay",
+                    "Text": "Let me check things out first."
+                },
+                {
+                    "Actor": "PCP_Knight",
+                    "ChoiceMeta": "No",
+                    "StoryNode1": "DEL_SN_AhabSyndication_Strongarm_Intro",
+                    "Dialog": "D_AhabSyndication_Strongarm_Decline",
+                    "EventId": "B_AhabSyndication_Strongarm_Finish",
+                    "EventType": "TalkOn",
+                    "Text": "I'm not interested right now"
+                }
+            ]
+        },
+        {
+            "GroupId": "B_AhabSyndication_Strongarm_ChooseExposure",
+            "Items": [
+                {
+                    "Actor": "PCP_Knight",
+                    "PreConditionGroup": "Pre_AhabSyndication_Strongarm_10percent",
+                    "PostConditionGroup": "Post_AhabSyndication_Strongarm_10Exposure",
+                    "Dialog": "D_AhabSyndication_Strongarm_10Exposure",
+                    "EventId": "B_AhabSyndication_Strongarm_Finish",
+                    "EventType": "TalkOn",
+                    "Text": "10% <style=DialogTerm>Exposure</style> for $50k"
+                },
+                {
+                    "Actor": "PCP_Knight",
+                    "PreConditionGroup": "Pre_AhabSyndication_Strongarm_20percent",
+                    "PostConditionGroup": "Post_AhabSyndication_Strongarm_20Exposure",
+                    "Dialog": "D_AhabSyndication_Strongarm_20Exposure",
+                    "EventId": "B_AhabSyndication_Strongarm_Finish",
+                    "EventType": "TalkOn",
+                    "Text": "20% <style=DialogTerm>Exposure</style> for $100k"
+                },
+                {
+                    "Actor": "PCP_Knight",
+                    "PreConditionGroup": "Pre_AhabSyndication_Strongarm_30percent",
+                    "PostConditionGroup": "Post_AhabSyndication_Strongarm_30Exposure",
+                    "Dialog": "D_AhabSyndication_Strongarm_30Exposure",
+                    "EventId": "B_AhabSyndication_Strongarm_Finish",
+                    "EventType": "TalkOn",
+                    "Text": "30% <style=DialogTerm>Exposure</style> for $200k"
+                },
+                {
+                    "Actor": "PCP_Knight",
+                    "PreConditionGroup": "Pre_AhabSyndication_Strongarm_40percent",
+                    "PostConditionGroup": "Post_AhabSyndication_Strongarm_40Exposure",
+                    "Dialog": "D_AhabSyndication_Strongarm_40Exposure",
+                    "EventId": "B_AhabSyndication_Strongarm_Finish",
+                    "EventType": "TalkOn",
+                    "Text": "40% <style=DialogTerm>Exposure</style> for $350k"
+                },
+                {
+                    "Actor": "PCP_Knight",
+                    "PreConditionGroup": "Pre_AhabSyndication_Strongarm_50percent",
+                    "PostConditionGroup": "Post_AhabSyndication_Strongarm_50Exposure",
+                    "Dialog": "D_AhabSyndication_Strongarm_50Exposure",
+                    "EventId": "B_AhabSyndication_Strongarm_Finish",
+                    "EventType": "TalkOn",
+                    "Text": "50% <style=DialogTerm>Exposure</style> for $500k"
+                }
+            ]
+        },
+        {
+            "GroupId": "B_AhabSyndication_Strongarm_Finish",
+            "Items": [
+                {
+                    "StoryNode1": "DEL_SN_AhabSyndication_Strongarm_Intro",
+                    "StoryNode2": "ADD_SN_AhabSyndication_Strongarm_Cleanup",
+                    "Dialog": "D_AhabSyndication_Strongarm_Finish"
+                }
+            ]
+        },
+        {
+            "GroupId": "B_AhabSyndication_Strongarm_Cleanup",
+            "Items": [
+                {
+                    "StoryNodeId": "SN_AhabSyndication_Strongarm_Cleanup",
+                    "StoryNode1": "DEL_SN_AhabSyndication_Strongarm_Cleanup",
+                    "PostConditionGroup": "Post_AhabSyndication_Strongarm_Cleanup"
+                }
+            ]
+        }
+    ],
+    "BlockCondition": [
+        {
+            "GroupId": "Pre_AhabSyndication_Strongarm_Target1IsFriend",
+            "Items": [
+                {
+                    "Type": "CharacterStatus",
+                    "Actor": "NCT_AhabSyndication_Strongarm_Target1",
+                    "Status": 1
+                }
+            ]
+        },
+        {
+            "GroupId": "Pre_AhabSyndication_Strongarm_Target2IsFriend",
+            "Items": [
+                {
+                    "Type": "CharacterStatus",
+                    "Actor": "NCT_AhabSyndication_Strongarm_Target1",
+                    "Status": 1
+                }
+            ]
+        },
+        {
+            "GroupId": "Pre_AhabSyndication_Strongarm_Target3IsFriend",
+            "Items": [
+                {
+                    "Type": "CharacterStatus",
+                    "Actor": "NCT_AhabSyndication_Strongarm_Target1",
+                    "Status": 1
+                }
+            ]
+        },
+        {
+            "GroupId": "Pre_AhabSyndication_Strongarm_Target1NotFriend",
+            "Items": [
+                {
+                    "Type": "CharacterStatus",
+                    "Actor": "NCT_AhabSyndication_Strongarm_Target1",
+                    "Status": -1
+                }
+            ]
+        },
+        {
+            "GroupId": "Pre_AhabSyndication_Strongarm_Target2NotFriend",
+            "Items": [
+                {
+                    "Type": "CharacterStatus",
+                    "Actor": "NCT_AhabSyndication_Strongarm_Target1",
+                    "Status": -1
+                }
+            ]
+        },
+        {
+            "GroupId": "Pre_AhabSyndication_Strongarm_Target3NotFriend",
+            "Items": [
+                {
+                    "Type": "CharacterStatus",
+                    "Actor": "NCT_AhabSyndication_Strongarm_Target1",
+                    "Status": -1
+                }
+            ]
+        },
+        {
+            "GroupId": "Post_AhabSyndication_Strongarm_ChooseTarget1",
+            "Items": [
+                {
+                    "Type": "TempStoryId",
+                    "Actor": "NCT_AhabSyndication_Strongarm_Target1",
+                    "StoryId": "NCT_AhabSyndication_Strongarm_ChosenTarget"
+                }
+            ]
+        },
+        {
+            "GroupId": "Post_AhabSyndication_Strongarm_ChooseTarget2",
+            "Items": [
+                {
+                    "Type": "TempStoryId",
+                    "Actor": "NCT_AhabSyndication_Strongarm_Target2",
+                    "StoryId": "NCT_AhabSyndication_Strongarm_ChosenTarget"
+                }
+            ]
+        },
+        {
+            "GroupId": "Post_AhabSyndication_Strongarm_ChooseTarget3",
+            "Items": [
+                {
+                    "Type": "TempStoryId",
+                    "Actor": "NCT_AhabSyndication_Strongarm_Target3",
+                    "StoryId": "NCT_AhabSyndication_Strongarm_ChosenTarget"
+                }
+            ]
+        },
+        {
+            "GroupId": "Pre_AhabSyndication_Strongarm_10percent",
+            "Items": [
+                {
+                    "Type": "Tag",
+                    "Actor": "NCT_AhabSyndication_Strongarm",
+                    "Tag": "Srv_AhabSyndication_Strongarm_PL1",
+                    "RequireMatch": "true"
+                },
+                {
+                    "Type": "Money",
+                    "Amount": 50
+                }
+            ]
+        },
+        {
+            "GroupId": "Pre_AhabSyndication_Strongarm_20percent",
+            "Items": [
+                {
+                    "Type": "Tag",
+                    "Actor": "NCT_AhabSyndication_Strongarm",
+                    "Tag": "Srv_AhabSyndication_Strongarm_PL1",
+                    "RequireMatch": "true"
+                },
+                {
+                    "Type": "Money",
+                    "Amount": 100
+                }
+            ]
+        },
+        {
+            "GroupId": "Pre_AhabSyndication_Strongarm_30percent",
+            "Items": [
+                {
+                    "Type": "Tag",
+                    "Actor": "NCT_AhabSyndication_Strongarm",
+                    "Tag": "Srv_AhabSyndication_Strongarm_PL2",
+                    "RequireMatch": "true"
+                },
+                {
+                    "Type": "Money",
+                    "Amount": 200
+                }
+            ]
+        },
+        {
+            "GroupId": "Pre_AhabSyndication_Strongarm_40percent",
+            "Items": [
+                {
+                    "Type": "Tag",
+                    "Actor": "NCT_AhabSyndication_Strongarm",
+                    "Tag": "Srv_AhabSyndication_Strongarm_PL3",
+                    "RequireMatch": "true"
+                },
+                {
+                    "Type": "Money",
+                    "Amount": 350
+                }
+            ]
+        },
+        {
+            "GroupId": "Pre_AhabSyndication_Strongarm_50percent",
+            "Items": [
+                {
+                    "Type": "Tag",
+                    "Actor": "NCT_AhabSyndication_Strongarm",
+                    "Tag": "Srv_AhabSyndication_Strongarm_PL4",
+                    "RequireMatch": "true"
+                },
+                {
+                    "Type": "Money",
+                    "Amount": 500
+                }
+            ]
+        },
+        {
+            "GroupId": "Post_AhabSyndication_Strongarm_10Influence",
+            "Items": [
+                {
+                    "Type": "ContactMeta",
+                    "Actor": "NCT_AhabSyndication_Strongarm_ChosenTarget",
+                    "Influence": 1
+                },
+                {
+                    "Type": "ContactMeta",
+                    "Actor": "NCT_AhabSyndication_Strongarm",
+                    "Influence": 2
+                },
+                {
+                    "Type": "Money",
+                    "Money": -50
+                }
+            ]
+        },
+        {
+            "GroupId": "Post_AhabSyndication_Strongarm_20Influence",
+            "Items": [
+                {
+                    "Type": "ContactMeta",
+                    "Actor": "NCT_AhabSyndication_Strongarm_ChosenTarget",
+                    "Influence": 2
+                },
+                {
+                    "Type": "ContactMeta",
+                    "Actor": "NCT_AhabSyndication_Strongarm",
+                    "Influence": 2
+                },
+                {
+                    "Type": "Money",
+                    "Money": -100
+                }
+            ]
+        },
+        {
+            "GroupId": "Post_AhabSyndication_Strongarm_30Influence",
+            "Items": [
+                {
+                    "Type": "ContactMeta",
+                    "Actor": "NCT_AhabSyndication_Strongarm_ChosenTarget",
+                    "Influence": 3
+                },
+                {
+                    "Type": "ContactMeta",
+                    "Actor": "NCT_AhabSyndication_Strongarm",
+                    "Influence": 2
+                },
+                {
+                    "Type": "Money",
+                    "Money": -200
+                }
+            ]
+        },
+        {
+            "GroupId": "Post_AhabSyndication_Strongarm_40Influence",
+            "Items": [
+                {
+                    "Type": "ContactMeta",
+                    "Actor": "NCT_AhabSyndication_Strongarm_ChosenTarget",
+                    "Influence": 4
+                },
+                {
+                    "Type": "ContactMeta",
+                    "Actor": "NCT_AhabSyndication_Strongarm",
+                    "Influence": 2
+                },
+                {
+                    "Type": "Money",
+                    "Money": -350
+                }
+            ]
+        },
+        {
+            "GroupId": "Post_AhabSyndication_Strongarm_50Influence",
+            "Items": [
+                {
+                    "Type": "ContactMeta",
+                    "Actor": "NCT_AhabSyndication_Strongarm_ChosenTarget",
+                    "Influence": 5
+                },
+                {
+                    "Type": "ContactMeta",
+                    "Actor": "NCT_AhabSyndication_Strongarm",
+                    "Influence": 2
+                },
+                {
+                    "Type": "Money",
+                    "Money": -500
+                }
+            ]
+        },
+        {
+            "GroupId": "Post_AhabSyndication_Strongarm_10Exposure",
+            "Items": [
+                {
+                    "Type": "ContactMeta",
+                    "Actor": "NCT_AhabSyndication_Strongarm_ChosenTarget",
+                    "Exposure": 1
+                },
+                {
+                    "Type": "ContactMeta",
+                    "Actor": "NCT_AhabSyndication_Strongarm",
+                    "Influence": 2
+                },
+                {
+                    "Type": "Money",
+                    "Money": -50
+                }
+            ]
+        },
+        {
+            "GroupId": "Post_AhabSyndication_Strongarm_20Exposure",
+            "Items": [
+                {
+                    "Type": "ContactMeta",
+                    "Actor": "NCT_AhabSyndication_Strongarm_ChosenTarget",
+                    "Exposure": 2
+                },
+                {
+                    "Type": "ContactMeta",
+                    "Actor": "NCT_AhabSyndication_Strongarm",
+                    "Influence": 2
+                },
+                {
+                    "Type": "Money",
+                    "Money": -100
+                }
+            ]
+        },
+        {
+            "GroupId": "Post_AhabSyndication_Strongarm_30Exposure",
+            "Items": [
+                {
+                    "Type": "ContactMeta",
+                    "Actor": "NCT_AhabSyndication_Strongarm_ChosenTarget",
+                    "Exposure": 3
+                },
+                {
+                    "Type": "ContactMeta",
+                    "Actor": "NCT_AhabSyndication_Strongarm",
+                    "Influence": 2
+                },
+                {
+                    "Type": "Money",
+                    "Money": -200
+                }
+            ]
+        },
+        {
+            "GroupId": "Post_AhabSyndication_Strongarm_40Exposure",
+            "Items": [
+                {
+                    "Type": "ContactMeta",
+                    "Actor": "NCT_AhabSyndication_Strongarm_ChosenTarget",
+                    "Exposure": 4
+                },
+                {
+                    "Type": "ContactMeta",
+                    "Actor": "NCT_AhabSyndication_Strongarm",
+                    "Influence": 2
+                },
+                {
+                    "Type": "Money",
+                    "Money": -350
+                }
+            ]
+        },
+        {
+            "GroupId": "Post_AhabSyndication_Strongarm_50Exposure",
+            "Items": [
+                {
+                    "Type": "ContactMeta",
+                    "Actor": "NCT_AhabSyndication_Strongarm_ChosenTarget",
+                    "Exposure": 5
+                },
+                {
+                    "Type": "ContactMeta",
+                    "Actor": "NCT_AhabSyndication_Strongarm",
+                    "Influence": 2
+                },
+                {
+                    "Type": "Money",
+                    "Money": -500
+                }
+            ]
+        },
+        {
+            "GroupId": "Post_AhabSyndication_Strongarm_Cleanup",
+            "Items": [
+                {
+                    "Type": "TempStoryId",
+                    "Actor": "NCT_AhabSyndication_Strongarm",
+                    "StoryId": "NCT_AhabSyndication_Strongarm",
+                    "Remove": "true"
+                },
+                {
+                    "Type": "TempStoryId",
+                    "Actor": "NCT_AhabSyndication_Strongarm_Target1",
+                    "StoryId": "NCT_AhabSyndication_Strongarm_Target1",
+                    "Remove": "true"
+                },
+                {
+                    "Type": "TempStoryId",
+                    "Actor": "NCT_AhabSyndication_Strongarm_Target2",
+                    "StoryId": "NCT_AhabSyndication_Strongarm_Target2",
+                    "Remove": "true"
+                },
+                {
+                    "Type": "TempStoryId",
+                    "Actor": "NCT_AhabSyndication_Strongarm_Target3",
+                    "StoryId": "NCT_AhabSyndication_Strongarm_Target3",
+                    "Remove": "true"
+                },
+                {
+                    "Type": "TempStoryId",
+                    "Actor": "NCT_AhabSyndication_Strongarm_ChosenTarget",
+                    "StoryId": "NCT_AhabSyndication_Strongarm_ChosenTarget",
+                    "Remove": "true"
+                }
+            ]
+        }
+    ],
+    "Dialog": [
+        {
+            "GroupId": "D_AhabSyndication_Strongarm_Intro",
+            "Items": [
+                {
+                    "Actor": "NCT_AhabSyndication_Strongarm",
+                    "Side": "R",
+                    "Text": "We have discovered some points of leverage for some people you know."
+                },
+                {
+                    "Actor": "NCT_AhabSyndication_Strongarm",
+                    "Side": "R",
+                    "Text": "The proper application of force on these levers could change their standing."
+                },
+                {
+                    "Actor": "NCT_AhabSyndication_Strongarm",
+                    "Side": "R",
+                    "Text": "Enemies could gain <style=DialogTerm>Exposure</style>. Friends could gain <style=DialogTerm>Influence</style>."
+                },
+                {
+                    "Actor": "NCT_AhabSyndication_Strongarm",
+                    "Target": "PCP_Knight",
+                    "Side": "R",
+                    "Text": "Would you like us to pursue any of these opportunities, {1}?"
+                }
+            ]
+        },
+        {
+            "GroupId": "D_AhabSyndication_Strongarm_Explanation",
+            "Items": [
+                {
+                    "Actor": "NCT_AhabSyndication_Strongarm",
+                    "Side": "R",
+                    "Text": "An enemy might suddenly have misfortune. Deals might be unexpectedly broken. Accidents happen. Plans are disrupted."
+                },
+                {
+                    "Actor": "NCT_AhabSyndication_Strongarm",
+                    "Side": "R",
+                    "Text": "On the other hand, a friend might be surprised by good fortune."
+                },
+                {
+                    "Actor": "NCT_AhabSyndication_Strongarm",
+                    "Side": "R",
+                    "Text": "Recalcitrant suppliers might become eager to serve. The plans of opponents are disrupted. Your friend's path becomes smoother."
+                },
+                {
+                    "Actor": "NCT_AhabSyndication_Strongarm",
+                    "Side": "R",
+                    "Text": "Do not ask for details."
+                },
+                {
+                    "Actor": "NCT_AhabSyndication_Strongarm",
+                    "Side": "R",
+                    "Text": "These are the opportunities we see currently."
+                }
+            ]
+        },
+        {
+            "GroupId": "D_AhabSyndication_Strongarm_ChooseInfluence",
+            "Items": [
+                {
+                    "Actor": "NCT_AhabSyndication_Strongarm",
+                    "Target": "NCT_AhabSyndication_Strongarm_ChosenTarget",
+                    "Side": "R",
+                    "Text": "As you wish. May fortune fall upon {1}."
+                },
+                {
+                    "Actor": "NCT_AhabSyndication_Strongarm",
+                    "Side": "R",
+                    "Text": "How much leverage would you to be applied?"
+                }
+            ]
+        },
+        {
+            "GroupId": "D_AhabSyndication_Strongarm_ChooseExposure",
+            "Items": [
+                {
+                    "Actor": "NCT_AhabSyndication_Strongarm",
+                    "Target": "NCT_AhabSyndication_Strongarm_ChosenTarget",
+                    "Side": "R",
+                    "Text": "As you wish. I believe {1} is about to have a very bad week."
+                },
+                {
+                    "Actor": "NCT_AhabSyndication_Strongarm",
+                    "Side": "R",
+                    "Text": "How much leverage would you like to be applied?"
+                }
+            ]
+        },
+        {
+            "GroupId": "D_AhabSyndication_Strongarm_Delay",
+            "Items": [
+                {
+                    "Actor": "PCP_Knight",
+                    "Text": "I need to think about these candidates before I decide."
+                },
+                {
+                    "Actor": "NCT_AhabSyndication_Strongarm",
+                    "Side": "R",
+                    "Text": "Do so quickly. The opportunity will not last and we cannot extend it."
+                }
+            ]
+        },
+        {
+            "GroupId": "D_AhabSyndication_Strongarm_Decline",
+            "Items": [
+                {
+                    "Actor": "NCT_AhabSyndication_Strongarm",
+                    "Side": "R",
+                    "Text": "Very well. I will let you know when another opportunity comes along."
+                }
+            ]
+        },
+        {
+            "GroupId": "D_AhabSyndication_Strongarm_10Influence",
+            "Items": [
+                {
+                    "Actor": "NAR_",
+                    "Text": "$50k has been withdrawn from your account."
+                },
+                {
+                    "Actor": "NAR_",
+                    "Target": "NCT_AhabSyndication_Strongarm_ChosenTarget",
+                    "Text": "{1} has gained 10% <style=DialogTerm>Influence</style>."
+                },
+                {
+                    "Actor": "NAR_",
+                    "Target": "NCT_AhabSyndication_Strongarm",
+                    "Text": "{1} has gained 20% <style=DialogTerm>Influence</style>."
+                }
+            ]
+        },
+        {
+            "GroupId": "D_AhabSyndication_Strongarm_20Influence",
+            "Items": [
+                {
+                    "Actor": "NAR_",
+                    "Text": "$100k has been withdrawn from your account."
+                },
+                {
+                    "Actor": "NAR_",
+                    "Target": "NCT_AhabSyndication_Strongarm_ChosenTarget",
+                    "Text": "{1} has gained 20% <style=DialogTerm>Influence</style>."
+                },
+                {
+                    "Actor": "NAR_",
+                    "Target": "NCT_AhabSyndication_Strongarm",
+                    "Text": "{1} has gained 20% <style=DialogTerm>Influence</style>."
+                }
+            ]
+        },
+        {
+            "GroupId": "D_AhabSyndication_Strongarm_30Influence",
+            "Items": [
+                {
+                    "Actor": "NAR_",
+                    "Text": "$200k has been withdrawn from your account."
+                },
+                {
+                    "Actor": "NAR_",
+                    "Target": "NCT_AhabSyndication_Strongarm_ChosenTarget",
+                    "Text": "{1} has gained 30% <style=DialogTerm>Influence</style>."
+                },
+                {
+                    "Actor": "NAR_",
+                    "Target": "NCT_AhabSyndication_Strongarm",
+                    "Text": "{1} has gained 20% <style=DialogTerm>Influence</style>."
+                }
+            ]
+        },
+        {
+            "GroupId": "D_AhabSyndication_Strongarm_40Influence",
+            "Items": [
+                {
+                    "Actor": "NAR_",
+                    "Text": "$350k has been withdrawn from your account."
+                },
+                {
+                    "Actor": "NAR_",
+                    "Target": "NCT_AhabSyndication_Strongarm_ChosenTarget",
+                    "Text": "{1} has gained 40% <style=DialogTerm>Influence</style>."
+                },
+                {
+                    "Actor": "NAR_",
+                    "Target": "NCT_AhabSyndication_Strongarm",
+                    "Text": "{1} has gained 20% <style=DialogTerm>Influence</style>."
+                }
+            ]
+        },
+        {
+            "GroupId": "D_AhabSyndication_Strongarm_50Influence",
+            "Items": [
+                {
+                    "Actor": "NAR_",
+                    "Text": "$500k has been withdrawn from your account."
+                },
+                {
+                    "Actor": "NAR_",
+                    "Target": "NCT_AhabSyndication_Strongarm_ChosenTarget",
+                    "Text": "{1} has gained 50% <style=DialogTerm>Influence</style>."
+                },
+                {
+                    "Actor": "NAR_",
+                    "Target": "NCT_AhabSyndication_Strongarm",
+                    "Text": "{1} has gained 20% <style=DialogTerm>Influence</style>."
+                }
+            ]
+        },
+        {
+            "GroupId": "D_AhabSyndication_Strongarm_10Exposure",
+            "Items": [
+                {
+                    "Actor": "NAR_",
+                    "Text": "$50k has been withdrawn from your account."
+                },
+                {
+                    "Actor": "NAR_",
+                    "Target": "NCT_AhabSyndication_Strongarm_ChosenTarget",
+                    "Text": "{1} has gained 10% <style=DialogTerm>Exposure</style>."
+                },
+                {
+                    "Actor": "NAR_",
+                    "Target": "NCT_AhabSyndication_Strongarm",
+                    "Text": "{1} has gained 20% <style=DialogTerm>Influence</style>."
+                }
+            ]
+        },
+        {
+            "GroupId": "D_AhabSyndication_Strongarm_20Exposure",
+            "Items": [
+                {
+                    "Actor": "NAR_",
+                    "Text": "$100k has been withdrawn from your account."
+                },
+                {
+                    "Actor": "NAR_",
+                    "Target": "NCT_AhabSyndication_Strongarm_ChosenTarget",
+                    "Text": "{1} has gained 20% <style=DialogTerm>Exposure</style>."
+                },
+                {
+                    "Actor": "NAR_",
+                    "Target": "NCT_AhabSyndication_Strongarm",
+                    "Text": "{1} has gained 20% <style=DialogTerm>Influence</style>."
+                }
+            ]
+        },
+        {
+            "GroupId": "D_AhabSyndication_Strongarm_30Exposure",
+            "Items": [
+                {
+                    "Actor": "NAR_",
+                    "Text": "$200k has been withdrawn from your account."
+                },
+                {
+                    "Actor": "NAR_",
+                    "Target": "NCT_AhabSyndication_Strongarm_ChosenTarget",
+                    "Text": "{1} has gained 30% <style=DialogTerm>Exposure</style>."
+                },
+                {
+                    "Actor": "NAR_",
+                    "Target": "NCT_AhabSyndication_Strongarm",
+                    "Text": "{1} has gained 20% <style=DialogTerm>Influence</style>."
+                }
+            ]
+        },
+        {
+            "GroupId": "D_AhabSyndication_Strongarm_40Exposure",
+            "Items": [
+                {
+                    "Actor": "NAR_",
+                    "Text": "$350k has been withdrawn from your account."
+                },
+                {
+                    "Actor": "NAR_",
+                    "Target": "NCT_AhabSyndication_Strongarm_ChosenTarget",
+                    "Text": "{1} has gained 40% <style=DialogTerm>Exposure</style>."
+                },
+                {
+                    "Actor": "NAR_",
+                    "Target": "NCT_AhabSyndication_Strongarm",
+                    "Text": "{1} has gained 20% <style=DialogTerm>Influence</style>."
+                }
+            ]
+        },
+        {
+            "GroupId": "D_AhabSyndication_Strongarm_50Exposure",
+            "Items": [
+                {
+                    "Actor": "NAR_",
+                    "Text": "$500k has been withdrawn from your account."
+                },
+                {
+                    "Actor": "NAR_",
+                    "Target": "NCT_AhabSyndication_Strongarm_ChosenTarget",
+                    "Text": "{1} has gained 50% <style=DialogTerm>Exposure</style>."
+                },
+                {
+                    "Actor": "NAR_",
+                    "Target": "NCT_AhabSyndication_Strongarm",
+                    "Text": "{1} has gained 20% <style=DialogTerm>Influence</style>."
+                }
+            ]
+        },
+        {
+            "GroupId": "D_AhabSyndication_Strongarm_Finish",
+            "Items": [
+                {
+                    "Actor": "NCT_AhabSyndication_Strongarm", 
+                    "Target": "PCP_Knight",
+                    "Side": "R",
+                    "Text": "You have honored me by accepting this opportunity. I will keep watch for similar circumstances."
+                }
+            ]
         }
     ]
 }

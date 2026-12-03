@@ -175,12 +175,7 @@
 				{
 					"Actor": "NCT_AhabSyndication_CasinoOwner_Intro",
 					"Side": "R",
-					"Text": "But their real strength is investment in legitimate businesses."
-				},
-				{
-					"Actor": "NCT_AhabSyndication_CasinoOwner_Intro",
-					"Side": "R",
-					"Text": "They generally keep a low profile and launder their illegal proceeds through some of their businesses."
+					"Text": "But they also have some legitimate businesses to launder their money."
 				},
 				{
 					"Actor": "PCP_Knight",
@@ -266,7 +261,7 @@
 				{
 					"Actor": "NCT_AhabSyndication_CasinoOwner",
 					"Side": "R",
-					"Text": "Call me if you are interested in buying into one of these game sessions. Maybe you can win the pot."
+					"Text": "Call me if you are interested in buying into one of these game sessions."
 				},
 				{
 					"Actor": "NAR_",

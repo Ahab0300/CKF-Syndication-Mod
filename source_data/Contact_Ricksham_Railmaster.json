@@ -119,7 +119,7 @@
 					"TagReq1": "NPC_Meta_SmuggleWeaponry",
 					"TagMatch": "Mem_AhabSyndication_LegRailmaster",
 					"Actor": "NCT_AhabSyndication_LegRailmaster",
-					"PostState": "SET_1_Temp_AhabSyndication_LegRailmaster_Type",
+					"PostState": "SET_1_TEMP_AhabSyndication_LegRailmaster_Type",
 					"DebugName": "Railmaster for weapon smuggler"
 				},
 				{
@@ -128,7 +128,7 @@
 					"TagReq1": "NPC_Meta_Soldiers",
 					"TagMatch": "Mem_AhabSyndication_LegRailmaster",
 					"Actor": "NCT_AhabSyndication_LegRailmaster",
-					"PostState": "SET_2_Temp_AhabSyndication_LegRailmaster_Type",
+					"PostState": "SET_2_TEMP_AhabSyndication_LegRailmaster_Type",
 					"DebugName": "Railmaster for soldier"
 				},
 				{
@@ -137,7 +137,7 @@
 					"TagReq1": "ConTrait_GunNut",
 					"TagMatch": "Mem_AhabSyndication_LegRailmaster",
 					"Actor": "NCT_AhabSyndication_LegRailmaster",
-					"PostState": "SET_3_Temp_AhabSyndication_LegRailmaster_Type",
+					"PostState": "SET_3_TEMP_AhabSyndication_LegRailmaster_Type",
 					"DebugName": "Railmaster for gun nut"
 				},
 				{
@@ -146,7 +146,7 @@
 					"TagReq1": "NPC_Collector",
 					"TagMatch": "Mem_AhabSyndication_LegRailmaster",
 					"Actor": "NCT_AhabSyndication_LegRailmaster",
-					"PostState": "SET_4_Temp_AhabSyndication_LegRailmaster_Type",
+					"PostState": "SET_4_TEMP_AhabSyndication_LegRailmaster_Type",
 					"DebugName": "Railmaster for collector"
 				}
 			]
@@ -158,8 +158,8 @@
 			"Items": [
 				{
 					"Weight": 10,
-					"PreState1": "NOT_Temp_AhabSyndication_LegRailmaster_DelayRestart",
-					"PostState1": "ADD_Temp_AhabSyndication_LegRailmaster_DelayRestart",
+					"PreState1": "NOT_TEMP_AhabSyndication_LegRailmaster_DelayRestart",
+					"PostState1": "ADD_TEMP_AhabSyndication_LegRailmaster_DelayRestart",
 					"StoryNode1": "ADD_SN_AhabSyndication_LegRailmaster_Start",
 					"OnlyRunOnce": "Forever",
 					"EventId": "Match_AhabSyndication_LegRailmaster",
@@ -202,7 +202,7 @@
 			"GroupId": "B_AhabSyndication_LegRailmaster_DelayForce",
 			"Items": [
 				{
-					"PostState1": "ADD_Temp_AhabSyndication_LegRailmaster_DelayForce",
+					"PostState1": "ADD_TEMP_AhabSyndication_LegRailmaster_DelayForce",
 					"StoryNode1": "DEL_SN_AhabSyndication_LegRailmaster_Delayed",
 					"Dialog": "D_AhabSyndication_LegRailmaster_Intro",
 					"EventId": "B_AhabSyndication_LegRailmaster_Choices",
@@ -215,8 +215,8 @@
 			"Items": [
 				{
 					"Actor": "PCP_Knight",
-					"PreState1": "NOT_Temp_AhabSyndication_LegRailmaster_Chat1",
-					"PostState1": "ADD_Temp_AhabSyndication_LegRailmaster_Chat1",
+					"PreState1": "NOT_TEMP_AhabSyndication_LegRailmaster_Chat1",
+					"PostState1": "ADD_TEMP_AhabSyndication_LegRailmaster_Chat1",
 					"Dialog": "D_AhabSyndication_LegRailmaster_Chat1",
 					"EventId": "B_AhabSyndication_LegRailmaster_Choices",
 					"EventType": "Choice",
@@ -224,8 +224,8 @@
 				},
 				{
 					"Actor": "PCP_Knight",
-					"PreState1": "NOT_Temp_AhabSyndication_LegRailmaster_Chat2",
-					"PostState1": "ADD_Temp_AhabSyndication_LegRailmaster_Chat2",
+					"PreState1": "NOT_TEMP_AhabSyndication_LegRailmaster_Chat2",
+					"PostState1": "ADD_TEMP_AhabSyndication_LegRailmaster_Chat2",
 					"Dialog": "D_AhabSyndication_LegRailmaster_Chat2",
 					"EventId": "B_AhabSyndication_LegRailmaster_Choices",
 					"EventType": "Choice",
@@ -243,7 +243,7 @@
 					"Actor": "PCP_Knight",
 					"Quip": "ProcLeg_Generic_Delay",
 					"ChoiceMeta": "Delay",
-					"PreState1": "NOT_Temp_AhabSyndication_LegRailmaster_DelayForce",
+					"PreState1": "NOT_TEMP_AhabSyndication_LegRailmaster_DelayForce",
 					"StoryNode1": "ADD_SN_AhabSyndication_LegRailmaster_Delayed",
 					"Dialog": "D_AhabSyndication_LegRailmaster_Delayed",
 					"Text": "{11}"
@@ -290,8 +290,8 @@
 			"Items": [
 				{
 					"PostConditionGroup": "Post_AhabSyndication_LegRailmaster_Cleanup",
-					"PostState1": "DEL_Temp_AhabSyndication_LegRailmaster_Chat1",
-					"PostState2": "DEL_Temp_AhabSyndication_LegRailmaster_Chat2",
+					"PostState1": "DEL_TEMP_AhabSyndication_LegRailmaster_Chat1",
+					"PostState2": "DEL_TEMP_AhabSyndication_LegRailmaster_Chat2",
 					"StoryNode1": "ADD_SN_AhabSyndication_LegRailmaster_DelayRestart"
 				}
 			]
@@ -299,7 +299,7 @@
 		{
 			"GroupId": "B_AhabSyndication_LegRailmaster_DelayRestart",
 			"Items": [
-				{"PostState1": "DEL_Temp_AhabSyndication_LegRailmaster_DelayRestart"}
+				{"PostState1": "DEL_TEMP_AhabSyndication_LegRailmaster_DelayRestart"}
 			]
 		}
 	],
@@ -364,25 +364,25 @@
 				{
 					"Actor": "NCT_AhabSyndication_LegRailmaster",
 					"Side": "R",
-					"PreState1": "EQL_1_Temp_AhabSyndication_LegRailmaster_Type",
+					"PreState1": "EQL_1_TEMP_AhabSyndication_LegRailmaster_Type",
 					"Text": "If they have weapons, I want to see them."
 				},
 				{
 					"Actor": "NCT_AhabSyndication_LegRailmaster",
 					"Side": "R",
-					"PreState1": "EQL_2_Temp_AhabSyndication_LegRailmaster_Type",
+					"PreState1": "EQL_2_TEMP_AhabSyndication_LegRailmaster_Type",
 					"Text": "I'm always looking for good gear."
 				},
 				{
 					"Actor": "NCT_AhabSyndication_LegRailmaster",
 					"Side": "R",
-					"PreState1": "EQL_3_Temp_AhabSyndication_LegRailmaster_Type",
+					"PreState1": "EQL_3_TEMP_AhabSyndication_LegRailmaster_Type",
 					"Text": "I'd love a new weapon for my collection."
 				},
 				{
 					"Actor": "NCT_AhabSyndication_LegRailmaster",
 					"Side": "R",
-					"PreState1": "EQL_4_Temp_AhabSyndication_LegRailmaster_Type",
+					"PreState1": "EQL_4_TEMP_AhabSyndication_LegRailmaster_Type",
 					"Text": "Whatever it is, I want it!"
 				},
 				{
@@ -439,7 +439,7 @@
 				{
 					"Actor": "NCT_AhabSyndication_LegRailmaster",
 					"Side": "R",
-					"PreState1": "EQL_2_Temp_AhabSyndication_LegRailmaster_Type",
+					"PreState1": "EQL_2_TEMP_AhabSyndication_LegRailmaster_Type",
 					"Text": "Ricksham is keeping a tight lid on any real information."
 				}
 			]

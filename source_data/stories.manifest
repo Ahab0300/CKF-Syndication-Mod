@@ -37,6 +37,7 @@ Contact_Ricksham_SynBlade.json
 Contact_Yakuza_SynBlade.json
 Contact_Yakuza_SynBoss.json
 Contact_Yakuza_SynFinance.json
+Contact_QueMilieu_Moneylender.json
 
 # Services
 #
@@ -47,3 +48,15 @@ Contact_Yakuza_SynFinance.json
 
 Service_Gambling.json
 Service_Replicas.json
+Service_Strongarm.json
+Service_ShortTermLoan.json
+
+# Missions
+#
+# Each contact class file contains all the associated data for the following
+# tables as needed, including story elements to operate the service:
+#
+# Mission, MissionRoom, MissionBlock, Block, BlockCondition, StoryNode, StoryMatch,
+# Legwork, Dialog, DialogQuip
+
+#Mission_DebtConsolidation.json
