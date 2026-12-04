@@ -195,7 +195,7 @@
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win0",
 					"PostState1": "SET_0_TEMP_AhabSyndication_Gambling_Win",
 					"PostState2": "SET_1_TEMP_AhabSyndication_Gambling_WinState",
-					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
+					"EventId": "B_AhabSyndication_Gambling_EndGame",
 					"EventType": "Group"
 				},
 				{
@@ -204,7 +204,7 @@
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win50",
 					"PostState1": "SET_50_TEMP_AhabSyndication_Gambling_Win",
 					"PostState2": "SET_2_TEMP_AhabSyndication_Gambling_WinState",
-					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
+					"EventId": "B_AhabSyndication_Gambling_EndGame",
 					"EventType": "Group"
 				},
 				{
@@ -213,7 +213,7 @@
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win75",
 					"PostState1": "SET_75_TEMP_AhabSyndication_Gambling_Win",
 					"PostState2": "SET_3_TEMP_AhabSyndication_Gambling_WinState",
-					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
+					"EventId": "B_AhabSyndication_Gambling_EndGame",
 					"EventType": "Group"
 				},
 				{
@@ -222,7 +222,7 @@
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win100",
 					"PostState1": "SET_100_TEMP_AhabSyndication_Gambling_Win",
 					"PostState2": "SET_4_TEMP_AhabSyndication_Gambling_WinState",
-					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
+					"EventId": "B_AhabSyndication_Gambling_EndGame",
 					"EventType": "Group"
 				},
 				{
@@ -231,7 +231,7 @@
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win150",
 					"PostState1": "SET_150_TEMP_AhabSyndication_Gambling_Win",
 					"PostState2": "SET_5_TEMP_AhabSyndication_Gambling_WinState",
-					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
+					"EventId": "B_AhabSyndication_Gambling_EndGame",
 					"EventType": "Group"
 				},
 				{
@@ -240,7 +240,7 @@
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win200",
 					"PostState1": "SET_200_TEMP_AhabSyndication_Gambling_Win",
 					"PostState2": "SET_6_TEMP_AhabSyndication_Gambling_WinState",
-					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
+					"EventId": "B_AhabSyndication_Gambling_EndGame",
 					"EventType": "Group"
 				},
 				{
@@ -249,7 +249,7 @@
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win400",
 					"PostState1": "SET_400_TEMP_AhabSyndication_Gambling_Win",
 					"PostState2": "SET_7_TEMP_AhabSyndication_Gambling_WinState",
-					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
+					"EventId": "B_AhabSyndication_Gambling_EndGame",
 					"EventType": "Group"
 				},
 				{
@@ -258,7 +258,7 @@
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win0",
 					"PostState1": "SET_0_TEMP_AhabSyndication_Gambling_Win",
 					"PostState2": "SET_1_TEMP_AhabSyndication_Gambling_WinState",
-					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
+					"EventId": "B_AhabSyndication_Gambling_EndGame",
 					"EventType": "Group"
 				},
 				{
@@ -267,7 +267,7 @@
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win100",
 					"PostState1": "SET_100_TEMP_AhabSyndication_Gambling_Win",
 					"PostState2": "SET_2_TEMP_AhabSyndication_Gambling_WinState",
-					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
+					"EventId": "B_AhabSyndication_Gambling_EndGame",
 					"EventType": "Group"
 				},
 				{
@@ -276,7 +276,7 @@
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win150",
 					"PostState1": "SET_150_TEMP_AhabSyndication_Gambling_Win",
 					"PostState2": "SET_3_TEMP_AhabSyndication_Gambling_WinState",
-					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
+					"EventId": "B_AhabSyndication_Gambling_EndGame",
 					"EventType": "Group"
 				},
 				{
@@ -285,7 +285,7 @@
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win200",
 					"PostState1": "SET_200_TEMP_AhabSyndication_Gambling_Win",
 					"PostState2": "SET_4_TEMP_AhabSyndication_Gambling_WinState",
-					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
+					"EventId": "B_AhabSyndication_Gambling_EndGame",
 					"EventType": "Group"
 				},
 				{
@@ -294,7 +294,7 @@
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win300",
 					"PostState1": "SET_300_TEMP_AhabSyndication_Gambling_Win",
 					"PostState2": "SET_5_TEMP_AhabSyndication_Gambling_WinState",
-					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
+					"EventId": "B_AhabSyndication_Gambling_EndGame",
 					"EventType": "Group"
 				},
 				{
@@ -303,7 +303,7 @@
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win400",
 					"PostState1": "SET_400_TEMP_AhabSyndication_Gambling_Win",
 					"PostState2": "SET_6_TEMP_AhabSyndication_Gambling_WinState",
-					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
+					"EventId": "B_AhabSyndication_Gambling_EndGame",
 					"EventType": "Group"
 				},
 				{
@@ -312,7 +312,7 @@
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win800",
 					"PostState1": "SET_800_TEMP_AhabSyndication_Gambling_Win",
 					"PostState2": "SET_7_TEMP_AhabSyndication_Gambling_WinState",
-					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
+					"EventId": "B_AhabSyndication_Gambling_EndGame",
 					"EventType": "Group"
 				},
 				{
@@ -320,7 +320,7 @@
 					"PreState1": "EQL_400_TEMP_AhabSyndication_Gambling_Stake",
 					"PostState1": "SET_0_TEMP_AhabSyndication_Gambling_Win",
 					"PostState2": "SET_1_TEMP_AhabSyndication_Gambling_WinState",
-					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
+					"EventId": "B_AhabSyndication_Gambling_EndGame",
 					"EventType": "Group"
 				},
 				{
@@ -329,7 +329,7 @@
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win200",
 					"PostState1": "SET_200_TEMP_AhabSyndication_Gambling_Win",
 					"PostState2": "SET_2_TEMP_AhabSyndication_Gambling_WinState",
-					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
+					"EventId": "B_AhabSyndication_Gambling_EndGame",
 					"EventType": "Group"
 				},
 				{
@@ -338,7 +338,7 @@
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win300",
 					"PostState1": "SET_300_TEMP_AhabSyndication_Gambling_Win",
 					"PostState2": "SET_3_TEMP_AhabSyndication_Gambling_WinState",
-					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
+					"EventId": "B_AhabSyndication_Gambling_EndGame",
 					"EventType": "Group"
 				},
 				{
@@ -347,7 +347,7 @@
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win400",
 					"PostState1": "SET_400_TEMP_AhabSyndication_Gambling_Win",
 					"PostState2": "SET_4_TEMP_AhabSyndication_Gambling_WinState",
-					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
+					"EventId": "B_AhabSyndication_Gambling_EndGame",
 					"EventType": "Group"
 				},
 				{
@@ -356,7 +356,7 @@
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win600",
 					"PostState1": "SET_600_TEMP_AhabSyndication_Gambling_Win",
 					"PostState2": "SET_5_TEMP_AhabSyndication_Gambling_WinState",
-					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
+					"EventId": "B_AhabSyndication_Gambling_EndGame",
 					"EventType": "Group"
 				},
 				{
@@ -365,7 +365,7 @@
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win800",
 					"PostState1": "SET_800_TEMP_AhabSyndication_Gambling_Win",
 					"PostState2": "SET_6_TEMP_AhabSyndication_Gambling_WinState",
-					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
+					"EventId": "B_AhabSyndication_Gambling_EndGame",
 					"EventType": "Group"
 				},
 				{
@@ -374,7 +374,7 @@
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win1600",
 					"PostState1": "SET_1600_TEMP_AhabSyndication_Gambling_Win",
 					"PostState2": "SET_7_TEMP_AhabSyndication_Gambling_WinState",
-					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
+					"EventId": "B_AhabSyndication_Gambling_EndGame",
 					"EventType": "Group"
 				},
 				{
@@ -382,7 +382,7 @@
 					"PreState1": "EQL_800_TEMP_AhabSyndication_Gambling_Stake",
 					"PostState1": "SET_0_TEMP_AhabSyndication_Gambling_Win",
 					"PostState2": "SET_1_TEMP_AhabSyndication_Gambling_WinState",
-					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
+					"EventId": "B_AhabSyndication_Gambling_EndGame",
 					"EventType": "Group"
 				},
 				{
@@ -391,7 +391,7 @@
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win400",
 					"PostState1": "SET_400_TEMP_AhabSyndication_Gambling_Win",
 					"PostState2": "SET_2_TEMP_AhabSyndication_Gambling_WinState",
-					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
+					"EventId": "B_AhabSyndication_Gambling_EndGame",
 					"EventType": "Group"
 				},
 				{
@@ -400,7 +400,7 @@
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win600",
 					"PostState1": "SET_75_TEMP_AhabSyndication_Gambling_Win",
 					"PostState2": "SET_3_TEMP_AhabSyndication_Gambling_WinState",
-					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
+					"EventId": "B_AhabSyndication_Gambling_EndGame",
 					"EventType": "Group"
 				},
 				{
@@ -409,7 +409,7 @@
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win800",
 					"PostState1": "SET_800_TEMP_AhabSyndication_Gambling_Win",
 					"PostState2": "SET_4_TEMP_AhabSyndication_Gambling_WinState",
-					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
+					"EventId": "B_AhabSyndication_Gambling_EndGame",
 					"EventType": "Group"
 				},
 				{
@@ -418,7 +418,7 @@
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win1200",
 					"PostState1": "SET_1200_TEMP_AhabSyndication_Gambling_Win",
 					"PostState2": "SET_5_TEMP_AhabSyndication_Gambling_WinState",
-					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
+					"EventId": "B_AhabSyndication_Gambling_EndGame",
 					"EventType": "Group"
 				},
 				{
@@ -427,7 +427,7 @@
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win1600",
 					"PostState1": "SET_1600_TEMP_AhabSyndication_Gambling_Win",
 					"PostState2": "SET_6_TEMP_AhabSyndication_Gambling_WinState",
-					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
+					"EventId": "B_AhabSyndication_Gambling_EndGame",
 					"EventType": "Group"
 				},
 				{
@@ -436,8 +436,73 @@
 					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win3200",
 					"PostState1": "SET_3200_TEMP_AhabSyndication_Gambling_Win",
 					"PostState2": "SET_7_TEMP_AhabSyndication_Gambling_WinState",
-					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
+					"EventId": "B_AhabSyndication_Gambling_EndGame",
 					"EventType": "Group"
+				}
+			]
+		},
+		{
+			"GroupId": "B_AhabSyndication_Gambling_EndGame",
+			"Items": [
+				{
+					"EventId": "B_AhabSyndication_Gambling_PostGame",
+					"EventType": "RandomOne"
+				}
+			]
+		},
+		{
+			"GroupId": "B_AhabSyndication_Gambling_PostGame",
+			"Items": [
+				{
+					"Weight": 20,
+					"PreState1": "NOT_S_AhabSyndication_Gambling_MetDragonsSynBlade",
+					"PreDialogPostCondition": "Post_AhabSyndication_Gambling_MeetDragonsSynBlade",
+					"PostState1": "SET_S_AhabSyndication_Gambling_MetDragonsSynBlade",
+					"Dialog": "D_AhabSyndication_Gambling_MetPostGame",
+					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
+					"EventType": "TalkOn"
+				},
+				{
+					"Weight": 20,
+					"PreState1": "NOT_S_AhabSyndication_Gambling_MetDragonsSynFinance",
+					"PreDialogPostCondition": "Post_AhabSyndication_Gambling_MeetDragonsSynFinance",
+					"PostState1": "SET_S_AhabSyndication_Gambling_MetDragonsSynFinance",
+					"Dialog": "D_AhabSyndication_Gambling_MetPostGame",
+					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
+					"EventType": "TalkOn"
+				},
+				{
+					"Weight": 10,
+					"PreState1": "NOT_S_AhabSyndication_Gambling_MetRickshamSynBlade",
+					"PreDialogPostCondition": "Post_AhabSyndication_Gambling_MeetRickshamSynBlade",
+					"PostState1": "SET_S_AhabSyndication_Gambling_MetRickshamSynBlade",
+					"Dialog": "D_AhabSyndication_Gambling_MetPostGame",
+					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
+					"EventType": "TalkOn"
+				},
+				{
+					"Weight": 10,
+					"PreState1": "NOT_S_AhabSyndication_Gambling_MetYakuzaSynBlade",
+					"PreDialogPostCondition": "Post_AhabSyndication_Gambling_MeetYakuzaSynBlade",
+					"PostState1": "SET_S_AhabSyndication_Gambling_MetYakuzaSynBlade",
+					"Dialog": "D_AhabSyndication_Gambling_MetPostGame",
+					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
+					"EventType": "TalkOn"
+				},
+				{
+					"Weight": 10,
+					"PreState1": "NOT_S_AhabSyndication_Gambling_MetDYakuzaSynFinance",
+					"PreDialogPostCondition": "Post_AhabSyndication_Gambling_MeetDYakuzaSynFinance",
+					"PostState1": "SET_S_AhabSyndication_Gambling_MetDYakuzaSynFinance",
+					"Dialog": "D_AhabSyndication_Gambling_MetPostGame",
+					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
+					"EventType": "TalkOn"
+				},
+				{
+					"Weight": 1,
+					"Dialog": "D_AhabSyndication_Gambling_NoPostGame",
+					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
+					"EventType": "TalkOn"
 				}
 			]
 		},
@@ -445,8 +510,8 @@
 			"GroupId": "B_AhabSyndication_Gambling_GameCleanup",
 			"Items": [
 				{
-					"PostConditionGroup": "Post_AhabSyndication_Gambling_GameCleanup",
-					"Dialog": "D_AhabSyndication_Gambling_EndGame"
+					"Dialog": "D_AhabSyndication_Gambling_EndGame",
+					"PostConditionGroup": "Post_AhabSyndication_Gambling_GameCleanup"
 				}
 			]
 		}
@@ -694,10 +759,90 @@
 					"GameState2": "DEL_TEMP_AhabSyndication_Gambling_WinState"
 				},
 				{
-				    "Type": "TempStoryId",
-					"Actor": "PCT_AhabSyndication_Knight",
-					"StoryId": "PCT_AhabSyndication_Knight",
+					"Type": "TempStoryId",
+					"Actor": "NCT_AhabSyndication_Gambling_NewContact",
+					"StoryId": "NCT_AhabSyndication_Gambling_NewContact",
 					"Remove": "true"
+				}
+			]
+		},
+		{
+			"GroupId": "Post_AhabSyndication_Gambling_MeetDragonsSynBlade",
+			"Items": [
+				{
+					"Type": "AddCharacter",
+					"Actor": "NCP_AhabSyndication_Dragons_SynBlade",
+					"BackstoryId": -1,
+					"BackstoryHint": 781041201
+				},
+				{
+					"Type": "TempStoryId",
+					"Actor": "NCP_AhabSyndication_Dragons_SynBlade",
+					"StoryId": "NCT_AhabSyndication_Gambling_NewContact"
+				}
+			]
+		},
+		{
+			"GroupId": "Post_AhabSyndication_Gambling_MeetDragonsSynFinance",
+			"Items": [
+				{
+					"Type": "AddCharacter",
+					"Actor": "NCP_AhabSyndication_Dragons_SynFinance",
+					"BackstoryId": -1,
+					"BackstoryHint": 781041301
+				},
+				{
+					"Type": "TempStoryId",
+					"Actor": "NCP_AhabSyndication_Dragons_SynFinance",
+					"StoryId": "NCT_AhabSyndication_Gambling_NewContact"
+				}
+			]
+		},
+		{
+			"GroupId": "Post_AhabSyndication_Gambling_MeetRickshamSynBlade",
+			"Items": [
+				{
+					"Type": "AddCharacter",
+					"Actor": "NCP_AhabSyndication_Ricksham_SynBlade",
+					"BackstoryId": -1,
+					"BackstoryHint": 781041001
+				},
+				{
+					"Type": "TempStoryId",
+					"Actor": "NCP_AhabSyndication_Ricksham_SynBlade",
+					"StoryId": "NCT_AhabSyndication_Gambling_NewContact"
+				}
+			]
+		},
+		{
+			"GroupId": "Post_AhabSyndication_Gambling_MeetYakuzaSynBlade",
+			"Items": [
+				{
+					"Type": "AddCharacter",
+					"Actor": "NCP_AhabSyndication_Yakuza_SynBlade",
+					"BackstoryId": -1,
+					"BackstoryHint": 781041601
+				},
+				{
+					"Type": "TempStoryId",
+					"Actor": "NCP_AhabSyndication_Yakuza_SynBlade",
+					"StoryId": "NCT_AhabSyndication_Gambling_NewContact"
+				}
+			]
+		},
+		{
+			"GroupId": "Post_AhabSyndication_Gambling_MeetDYakuzaSynFinance",
+			"Items": [
+				{
+					"Type": "AddCharacter",
+					"Actor": "NCP_AhabSyndication_Yakuza_SynFinance",
+					"BackstoryId": -1,
+					"BackstoryHint": 781041701
+				},
+				{
+					"Type": "TempStoryId",
+					"Actor": "NCP_AhabSyndication_Yakuza_SynFinance",
+					"StoryId": "NCT_AhabSyndication_Gambling_NewContact"
 				}
 			]
 		}
@@ -714,7 +859,7 @@
 				},
 				{
 					"StoryNodeId": "SN_AhabSyndication_Gambling_GameStart",
-					"Actor": "PCT_AhabSyndication_Knight",
+					"Actor": "PCP_Knight",
 					"ExpirationBlock": "B_AhabSyndication_Gambling_Results",
 					"DebugText": "High-stakes game in progress",
 					"ExpirationTurns": 4
@@ -969,6 +1114,82 @@
 					"Side": "R",
 					"Text": "I'm sorry, {1}, I can't possibly fit you in right now. "
 				}
+			]
+		},
+		{
+			"GroupId": "D_AhabSyndication_Gambling_MetPostGame",
+			"Items": [
+				{
+					"Actor": "NAR_",
+					"Text": "While circulating at the casino ..."
+				},
+				{
+					"Actor": "NCT_AhabSyndication_Gambling_NewContact",
+					"Target": "PCP_Knight",
+					"Side": "R",
+					"Quip": "AhabSyndication_Gambling_NewContactGreeting",
+					"Text": "{11}"
+				},
+				{
+					"Actor": "PCP_Knight",
+					"Target": "NCT_AhabSyndication_Gambling_NewContact",
+					"Quip": "AhabSyndication_Gambling_Knight_Response",
+					"Text": "{11}"
+				},
+				{
+					"Actor": "NCT_AhabSyndication_Gambling_NewContact",
+					"Target": "PCP_Knight",
+					"Side": "R",
+					"Quip": "AhabSyndication_Gambling_NewContactConclusion",
+					"Text": "{11}"
+				},
+				{
+					"Actor": "NAR_",
+					"Target": "NCT_AhabSyndication_Gambling_NewContact",
+					"Text": "We can find {1} in our Contact list to check out what additional services and offerings {3} may be able to provide."
+				}
+			]
+		},
+		{
+			"GroupId": "D_AhabSyndication_Gambling_NoPostGame",
+			"Items": [
+				{
+					"Actor": "PCP_Knight",
+					"Target": "NCT_AhabSyndication_Gambling_NewContact",
+					"Text": "You were right, there are a lot of interesting people here at your casino."
+				}
+			]
+		}
+	],
+	"DialogQuip": [
+		{
+			"GroupId": "AhabSyndication_Gambling_NewContactGreeting",
+			"Items": [
+				{"Text": "You must be the <style=DialogName>Cyber Knight</style> I've heard about."},
+				{"Text": "I noticed you come in. I don't think we have met before."},
+				{"Text": "A <style=DialogName>Cyber Knight</style>. We don't often see a <style=DialogName>Cyber Knight</style> socializing."},
+				{"Text": "Are you enjoying yourself here?"},
+				{"Text": "Isn't this a great place to mingle?"}
+			]
+		},
+		{
+			"GroupId": "AhabSyndication_Gambling_Knight_Response",
+			"Items": [
+				{"Text": "Hello. It's good to meet you."},
+				{"Text": "You could meet almost anybody here."},
+				{"Text": "This casino seems to attract a huge crowd."},
+				{"Text": "I'm here enjoying some good gaming."},
+				{"Text": "This is certainly an interesting place to meet people."}
+			]
+		},
+		{
+			"GroupId": "AhabSyndication_Gambling_NewContactConclusion",
+			"Items": [
+				{"Text": "Perhaps we will meet again."},
+				{"Text": "I will let you get back to your game."},
+				{"Text": "I hope you are having a good time."},
+				{"Text": "I will remember you for the future."},
+				{"Text": "Watch your back. Some people here don't like <style=DialogName>Cyber Knights</style>."}
 			]
 		}
 	]
