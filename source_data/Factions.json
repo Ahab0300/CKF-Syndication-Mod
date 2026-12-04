@@ -19,7 +19,7 @@
         },
         {
             "FactionId": 781040001,
-            "Class": 4,
+            "Class": "CriminalSyndicate",
             "ProcGen": 1,
             "Tag": "Faction_AhabSyndication_Yakuza",
             "Name": "Yakuza",

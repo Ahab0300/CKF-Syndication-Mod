@@ -442,6 +442,15 @@
 			]
 		},
 		{
+			"GroupId": "B_AhabSyndication_Gambling_Legwork",
+			"Items": [
+				{
+					"EventId": "Match_AhabEspionage_LegGambling",
+					"EventType": "Legwork"
+				}
+			]
+		},
+		{
 			"GroupId": "B_AhabSyndication_Gambling_GameCleanup",
 			"Items": [
 				{
@@ -727,6 +736,49 @@
 					"ExpirationTurns": 120
 				}
 			]
+		},
+		{
+			"GroupId": "SN_AhabSyndication_LegGambling",
+			"Items": [
+				{
+					"StoryNodeId": "SN_AhabEspionage_LegGambling_Legwork",
+					"StoryNodeType": "Legwork",
+					"Actor": "PLG_AhabEspionage_LegGambling",
+					"ExpirationTurns": 4,
+					"Text": "{0} is gambling at a casino."
+				}
+			]
+		}
+	],
+	"StoryMatch": [
+		{
+			"GroupId": "Match_AhabEspionage_LegGambling",
+			"Items": [
+				{
+					"Status": 1,
+					"TagReq1": "NTG_Mem_AhabSyndication_CasinoOwner",
+					"TagMatch": "Mem_AhabEspionage_LegGambling",
+					"Actor": "NCT_AhabEspionage_LegGambling",
+					"DebugName": "gambling"
+				}
+			]
+		}
+	],
+	"Legwork": [
+		{
+			"JsonId": 781042101,
+			"TagChance1": 100,
+			"TagMatch": "LegMem_AhabEspionage_Gambling",
+			"Actor": "PLG_AhabEspionage_LegGambling",
+			"Target": "NCT_AhabEspionage_LegGambling",
+			"StoryNodeId": "SN_AhabEspionage_LegGambling_Legwork",
+			"WinType": "Story",
+			"FailType": "None",
+			"ContactOwner": "NCT_AhabEspionage_LegGambling",
+			"BlockSuccess": "B_AhabEspionage_LegGambling_Win",
+			"Title": "Gambling",
+			"Desc": "{1} is running a high-stakes gambling session.",
+			"Win": "You play the game, winning and losing over the hours."
 		}
 	],
 	"Dialog": [
