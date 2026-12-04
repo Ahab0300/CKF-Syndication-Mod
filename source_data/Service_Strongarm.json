@@ -167,28 +167,60 @@
                 {
                     "Actor": "PCP_Knight",
                     "Target": "NCT_AhabSyndication_Strongarm_Target1",
-                    "PreConditionGroup": "Pre_AhabSyndication_Strongarm_Target1IsFriend",
                     "PreDialogPostCondition": "Post_AhabSyndication_Strongarm_ChooseTarget1",
-                    "Dialog": "D_AhabSyndication_Strongarm_ChooseInfluence",
-                    "EventId": "B_AhabSyndication_Strongarm_ChooseInfluence",
+                    "Dialog": "D_AhabSyndication_Strongarm_ChooseType",
+                    "EventId": "B_AhabSyndication_Strongarm_ChooseType",
                     "EventType": "Choice",
-                    "Text": "Help {1} gain <style=DialogTerm>Influence</style>."
-                },
-                {
-                    "Actor": "PCP_Knight",
-                    "Target": "NCT_AhabSyndication_Strongarm_Target1",
-                    "PreConditionGroup": "Pre_AhabSyndication_Strongarm_Target1NotFriend",
-                    "PreDialogPostCondition": "Post_AhabSyndication_Strongarm_ChooseTarget1",
-                    "Dialog": "D_AhabSyndication_Strongarm_ChooseExposure",
-                    "EventId": "B_AhabSyndication_Strongarm_ChooseExposure",
-                    "EventType": "Choice",
-                    "Text": "Force {1} to gain <style=DialogTerm>Exposure</style>."
+                    "Text": "I pick {1}."
                 },
                 {
                     "Actor": "PCP_Knight",
                     "Target": "NCT_AhabSyndication_Strongarm_Target2",
-                    "PreConditionGroup": "Pre_AhabSyndication_Strongarm_Target2IsFriend",
                     "PreDialogPostCondition": "Post_AhabSyndication_Strongarm_ChooseTarget2",
+                    "Dialog": "D_AhabSyndication_Strongarm_ChooseType",
+                    "EventId": "B_AhabSyndication_Strongarm_ChooseType",
+                    "EventType": "Choice",
+                    "Text": "I pick {1}."
+                },
+                {
+                    "Actor": "PCP_Knight",
+                    "Target": "NCT_AhabSyndication_Strongarm_Target3",
+                    "PreDialogPostCondition": "Post_AhabSyndication_Strongarm_ChooseTarget3",
+                    "Dialog": "D_AhabSyndication_Strongarm_ChooseType",
+                    "EventId": "B_AhabSyndication_Strongarm_ChooseType",
+                    "EventType": "Choice",
+                    "Text": "I pick {1}."
+                },
+                {
+                    "Actor": "PCP_Knight",
+                    "ChoiceMeta": "Delay",
+                    "Dialog": "D_AhabSyndication_Strongarm_Delay",
+                    "Text": "Let me check things out first."
+                },
+                {
+                    "Actor": "PCP_Knight",
+                    "ChoiceMeta": "No",
+                    "StoryNode1": "DEL_SN_AhabSyndication_Strongarm_Intro",
+                    "Dialog": "D_AhabSyndication_Strongarm_Decline",
+                    "EventId": "B_AhabSyndication_Strongarm_Finish",
+                    "EventType": "TalkOn",
+                    "Text": "I'm not interested right now"
+                }
+            ]
+        },
+        {
+            "GroupId": "B_AhabSyndication_Strongarm_ChooseType",
+            "Items": [
+                {
+                    "Actor": "PCP_Knight",
+                    "Dialog": "D_AhabSyndication_Strongarm_Explanation",
+                    "EventId": "B_AhabSyndication_Strongarm_ChooseTarget",
+                    "EventType": "Choice",
+                    "Text": "Remind me again how this works?"
+                },
+                {
+                    "Actor": "PCP_Knight",
+                    "Target": "NCT_AhabSyndication_Strongarm_ChosenTarget",
                     "Dialog": "D_AhabSyndication_Strongarm_ChooseInfluence",
                     "EventId": "B_AhabSyndication_Strongarm_ChooseInfluence",
                     "EventType": "Choice",
@@ -196,29 +228,7 @@
                 },
                 {
                     "Actor": "PCP_Knight",
-                    "Target": "NCT_AhabSyndication_Strongarm_Target2",
-                    "PreConditionGroup": "Pre_AhabSyndication_Strongarm_Target2NotFriend",
-                    "PreDialogPostCondition": "Post_AhabSyndication_Strongarm_ChooseTarget2",
-                    "Dialog": "D_AhabSyndication_Strongarm_ChooseExposure",
-                    "EventId": "B_AhabSyndication_Strongarm_ChooseExposure",
-                    "EventType": "Choice",
-                    "Text": "Force {1} to gain <style=DialogTerm>Exposure</style>."
-                },
-                {
-                    "Actor": "PCP_Knight",
-                    "Target": "NCT_AhabSyndication_Strongarm_Target3",
-                    "PreConditionGroup": "Pre_AhabSyndication_Strongarm_Target3IsFriend",
-                    "PreDialogPostCondition": "Post_AhabSyndication_Strongarm_ChooseTarget3",
-                    "Dialog": "D_AhabSyndication_Strongarm_ChooseInfluence",
-                    "EventId": "B_AhabSyndication_Strongarm_ChooseInfluence",
-                    "EventType": "Choice",
-                    "Text": "Help {1} gain <style=DialogTerm>Influence</style>."
-                },
-                {
-                    "Actor": "PCP_Knight",
-                    "Target": "NCT_AhabSyndication_Strongarm_Target3",
-                    "PreConditionGroup": "Pre_AhabSyndication_Strongarm_Target3NotFriend",
-                    "PreDialogPostCondition": "Post_AhabSyndication_Strongarm_ChooseTarget3",
+                    "Target": "NCT_AhabSyndication_Strongarm_ChosenTarget",
                     "Dialog": "D_AhabSyndication_Strongarm_ChooseExposure",
                     "EventId": "B_AhabSyndication_Strongarm_ChooseExposure",
                     "EventType": "Choice",
@@ -384,66 +394,6 @@
         }
     ],
     "BlockCondition": [
-        {
-            "GroupId": "Pre_AhabSyndication_Strongarm_Target1IsFriend",
-            "Items": [
-                {
-                    "Type": "CharacterStatus",
-                    "Actor": "NCT_AhabSyndication_Strongarm_Target1",
-                    "Status": 1
-                }
-            ]
-        },
-        {
-            "GroupId": "Pre_AhabSyndication_Strongarm_Target2IsFriend",
-            "Items": [
-                {
-                    "Type": "CharacterStatus",
-                    "Actor": "NCT_AhabSyndication_Strongarm_Target1",
-                    "Status": 1
-                }
-            ]
-        },
-        {
-            "GroupId": "Pre_AhabSyndication_Strongarm_Target3IsFriend",
-            "Items": [
-                {
-                    "Type": "CharacterStatus",
-                    "Actor": "NCT_AhabSyndication_Strongarm_Target1",
-                    "Status": 1
-                }
-            ]
-        },
-        {
-            "GroupId": "Pre_AhabSyndication_Strongarm_Target1NotFriend",
-            "Items": [
-                {
-                    "Type": "CharacterStatus",
-                    "Actor": "NCT_AhabSyndication_Strongarm_Target1",
-                    "Status": -1
-                }
-            ]
-        },
-        {
-            "GroupId": "Pre_AhabSyndication_Strongarm_Target2NotFriend",
-            "Items": [
-                {
-                    "Type": "CharacterStatus",
-                    "Actor": "NCT_AhabSyndication_Strongarm_Target1",
-                    "Status": -1
-                }
-            ]
-        },
-        {
-            "GroupId": "Pre_AhabSyndication_Strongarm_Target3NotFriend",
-            "Items": [
-                {
-                    "Type": "CharacterStatus",
-                    "Actor": "NCT_AhabSyndication_Strongarm_Target1",
-                    "Status": -1
-                }
-            ]
-        },
         {
             "GroupId": "Post_AhabSyndication_Strongarm_ChooseTarget1",
             "Items": [
@@ -832,6 +782,17 @@
                 }
             ]
         },
+        {
+            "GroupId": "D_AhabSyndication_Strongarm_ChooseType",
+            "Items": [
+                {
+                    "Actor": "NCT_AhabSyndication_Strongarm",
+                    "Target": "NCT_AhabSyndication_Strongarm_ChosenTarget",
+                    "Side": "R",
+                    "Text": "Would you like {1} to gain honor or lose face?"
+                }
+            ]
+        }, 
         {
             "GroupId": "D_AhabSyndication_Strongarm_ChooseInfluence",
             "Items": [
