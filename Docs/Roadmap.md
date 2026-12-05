@@ -5,9 +5,5 @@
 
 Roadmap for future development of the **Syndication Mod**:
 
-- Implement Strong-Arm Enforcement service for Yakuza SynBlade
-- Create methods for the new Contacts to join the game (the Contacts themselves
-are already implmented)
 - Add custom appearances to the new Contacts
-- Add post-game bonus events to Gambling service
 - Add 2 or 3 unique Enemies for each Syndicate during Missions

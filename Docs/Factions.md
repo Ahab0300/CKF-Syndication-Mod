@@ -32,9 +32,6 @@ adds a Casino Owner contact to the game. The Casino Owner has a new unique
 Service named Gambling, allowing the player to join a high-stakes gambling
 game.
 
-Future updates will add two more Contacts to the game, a Syndicate Blade and
-a Syndicate Financier.
-
 ## Yakuza
 The **Yakuza** was a prominent faction in the **Cyber Knights Classic** game.
 All the other Factions in **Cyber Knights Classic** have appeared in
@@ -46,8 +43,6 @@ in the Faction can offer jobs.
 A **Yakuza** Syndicate Boss is available in the UHub. They can provide a
 Strongarm service to affect the operations of a friend or an enemy, providing
 either Influence or Exposure.
-
-Two more **Yakuza** will be added in future updates.
 
 ## Que Milieu
 The **Que Milieu** is active in the base game, has multiple Contacts, and can

@@ -29,8 +29,6 @@ The game is popular so the Casino Owner can only fit the Knight into a game
 once in a while. After placing a stake, the Cyber Knight cannot join another
 high-stakes game for 30 days.
 
-### Future Development
-In the future, the Knight will get additional benefits from playing the game.
 At the end of each game there will be a chance to meet new Contacts, get a
 clue to a potential job, and perhaps other events.
 
@@ -46,18 +44,6 @@ The resulting Replica Weapon Mods service sells Epic and Legendary weapon mods
 which are normally only available from rare blueprints. Due to limited supply,
 purchasing something from the Replica Weapons Mods services triggers a 30-day
 cooldown before you can buy another weapon mod from the Railmaster.
-
-### Future Development
-The service will be initiated by a normal proc-gen storyline, handled by the
-Casting Director. When triggered, the Railmaster will announce (on the
-Timeline) a unique opportunity to buy a rare product. The product will be
-added to the Marketplace as a One-Time Service selling a single product -
-you can only buy one of them. It will also be a limited-time offer. After 1
-week, the Service will be removed. The product will be chosen based on the
-Team Power Level and the Service Level. The product will probably be selected
-from loot-only gear and blueprint-only gear. It may include Black Site gear.
-
-I may add an additional restriction that each product can go on sale one time.
 
 ## Short Term Loan
 The Money Lender Mongrel from **Que Milieu** is now available in all
@@ -75,11 +61,12 @@ Obligations Mongrel will ask the Knight to immediately do an
 Obligation-level job.
 
 ## Strongarm Enforcement
-The **Yakuza** Syndicate Boss offers a Strongarm service. This is a
-proc-gen job that the Boss can offer. They will ask "Would you like to
-help your allies, or maybe hurt your enemies?" "The proper application
-of force on these levers could change their standing." The Yakuza can
-provide enforcers to target the operations of an enemy, giving them
-Exposure, or to smooth operations for an ally, giving them Influence.
-Higher levels of the Strongarm service enable larger values of Exposure
-or Influence.
+A **Yakuza** Syndicate Boss is available in the Underworld Hub. The
+**Yakuza** Syndicate Boss offers a Strongarm service. This is a
+proc-gen job that the Boss can offer. When it appears on the timeline,
+the boss will ask "Would you like to help your allies, or maybe hurt
+your enemies?" "The proper application of force on these levers could
+change their standing." The Yakuza can provide enforcers to target the
+operations of an enemy, giving them Exposure, or to smooth operations
+for an ally, giving them Influence. Higher levels of the Strongarm
+service enable larger values of Exposure or Influence.

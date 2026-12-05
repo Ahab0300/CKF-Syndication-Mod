@@ -24,7 +24,8 @@
 			"Tag1": "Faction_Corrupt+Faction_Ricksham",
 			"Tag2": "Tag_HatesNBZ",
 			"TagID": "PersonID_NCP_AhabSyndication_Ricksham_Railmaster",
-			"GivenName": "Bravo"
+			"Location": "South Station",
+			"GivenName": "Sean"
 		}
 	],
 	"Tag": [
@@ -322,12 +323,6 @@
 					"Type": "ContactService",
 					"Actor": "NCP_AhabSyndication_Ricksham_Railmaster",
 					"ServiceId": 781042002
-				},
-				{
-					"Type": "AddCharacter",
-					"Actor": "NCP_AhabSyndication_Ricksham_SynBlade",
-					"BackstoryId": -1,
-					"BackstoryHint": 781041001
 				}
 			]
 		},
@@ -630,12 +625,6 @@
 					"Actor": "NCP_AhabSyndication_Ricksham_Railmaster",
 					"Side": "R",
 					"Text": "Since we have a limited supply, you will be restricted to one purchase a month."
-				},
-				{ 
-					"Actor": "NCP_AhabSyndication_Ricksham_Railmaster",
-					"Target": "NCP_AhabSyndication_Ricksham_SynBlade",
-					"Side": "R",
-					"Text": "Oh, and you should meet {1}; {3} runs security for the shipments."
 				},
 				{
 					"Actor": "PCP_Knight",

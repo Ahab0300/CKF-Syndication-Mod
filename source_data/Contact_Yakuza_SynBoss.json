@@ -24,7 +24,9 @@
 			"Tag1": "Faction_Corrupt+Faction_AhabSyndication_Yakuza",
 			"Tag2": "Tag_Gambler",
 			"TagID": "PersonID_NCP_AhabSyndication_Yakuza_SynBoss",
-			"GivenName": "Foxtrot"
+			"Location": "Old Convention Center",
+			"GivenName": "Sakura",
+			"Surname": "Kobayashi"
 		}
 	],
 	"Tag": [

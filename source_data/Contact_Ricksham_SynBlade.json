@@ -24,7 +24,8 @@
             "Tag1": "Faction_Corrupt+Faction_Ricksham",
             "Tag2": "Tag_Ambitious",
             "TagID": "PersonID_NCP_AhabSyndication_Ricksham_SynBlade",
-			"GivenName": "Alpha"
+            "Location": "South Station",
+			"CodeName": "Flicker"
 		}
 	],
 	"Tag": [

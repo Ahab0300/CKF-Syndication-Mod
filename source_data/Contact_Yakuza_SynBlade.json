@@ -24,7 +24,8 @@
 			"Tag1": "Faction_Corrupt+Faction_AhabSyndication_Yakuza",
 			"Tag2": "Tag_Ruthless",
 			"TagID": "PersonID_NCP_AhabSyndication_Yakuza_SynBlade",
-			"GivenName": "Golf"
+			"Location": "Old Convention Center",
+			"GivenName": "Joseph"
 		}
 	],
 	"Tag": [
