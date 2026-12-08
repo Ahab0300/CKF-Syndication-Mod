@@ -1,9 +1,9 @@
 {
-	"Metadata": {
-		"#": "Modifying Mongrel to be a true Moneylender",
-		"StoryKey": "AhabSyndication_Moneylender",
+    "Metadata": {
+        "#": "Modifying Mongrel to be a true Moneylender",
+        "StoryKey": "AhabSyndication_Moneylender",
         "StartingId": 781041801
-	},
+    },
     "Tag": [
         {
             "TagClass": "Hidden",
@@ -47,7 +47,7 @@
                     "Optional": "CreateOrFind",
                     "Backstory": 5003,
                     "Status": 1,
-                    "TagReq1": "Faction_QueMilieu",
+                    "TagReq1": "PersonID_NPC_Mongrel",
                     "TagMatch": "Mem_AhabSyndication_Moneylender",
                     "Actor": "NCT_AhabSyndication_Moneylender",
                     "DebugName": "Moneylender"
@@ -90,7 +90,7 @@
             "Items": [
                 {
                     "StoryNode1": "DEL_SN_AhabSyndication_Moneylender_Intro",
-                    "StoryNode2": "ADD_SN_AhabSyndication_Moneylender_Offer",
+                    "StoryNode2": "ADD_SN_AhabSyndication_ShortTermLoan_Offer",
                     "EventId": "B_AhabSyndication_Moneylender_IntroCleanup",
                     "EventType": "Group"
                 }
@@ -151,12 +151,6 @@
                     "Type": "TempStoryId",
                     "Actor": "PCT_AhabSyndication_Moneylender_Emille",
                     "StoryId": "PCT_AhabSyndication_Moneylender_Emille",
-                    "Remove": "true"
-                },
-                {
-                    "Type": "TempStoryId",
-                    "Actor": "NCT_AhabSyndication_Moneylender",
-                    "StoryId": "NCT_AhabSyndication_Moneylender",
                     "Remove": "true"
                 }
             ]
@@ -281,7 +275,7 @@
                     "Text": "When you pay it back, you're happy, I'm happy, and my boss is happy."
                 },
                 {
-                    "Actor": "PCP_Knight", 
+                    "Actor": "PCP_Knight",
                     "Target": "NCT_AhabSyndication_Moneylender",
                     "Text": "All right. Thank you for the information, {1}. I will let you know if we want a loan."
                 },
@@ -298,5 +292,5 @@
                 }
             ]
         }
-    ] 
+    ]
 }

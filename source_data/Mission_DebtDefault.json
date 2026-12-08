@@ -1,0 +1,423 @@
+{
+	"Metadata": {
+        "#": "A minimal single-room Battle mission: offer with a delay option, reminder, expiration and room overrides.",
+		"StoryKey": "AhabSyndication_DebtDefault",
+        "StartingId": 781043001
+	},
+	"Block": [
+		{
+			"#": "The offer. Runs when SN_AhabSyndication_DebtDefault_PreM1 expires. Swaps the offer node for the delay node, then shows the choices.",
+			"GroupId": "B_AhabSyndication_DebtDefault_M1_Offer",
+			"Items": [
+				{
+					"PostState1": "DEL_TEMP_AhabSyndication_DebtDefault_M1_Loan",
+					"PostState2": "DEL_TEMP_AhabSyndication_DebtDefault_M1_LoanDue",
+					"StoryNode1": "DEL_SN_AhabSyndication_DebtDefault_M1_Repay",
+					"Dialog": "D_AhabSyndication_DebtDefault_M1_Offer",
+					"EventType": "Choice",
+					"EventId": "B_AhabSyndication_DebtDefault_M1_Choices"
+				}
+			]
+		},
+		{
+			"GroupId": "B_AhabSyndication_DebtDefault_M1_Choices",
+			"Items": [
+				{
+					"Actor": "PCP_Knight",
+					"ChoiceMeta": "No",
+					"PreState1": "NOT_TEMP_AhabSyndication_DebtDefault_M1_LastChance",
+					"PostState1": "ADD_TEMP_AhabSyndication_DebtDefault_M1_LastChance",
+					"Dialog": "D_AhabSyndication_DebtDefault_M1_LastChanceJob",
+					"EventId": "B_AhabSyndication_DebtDefault_M1_Choices",
+					"EventType": "Choice",
+					"Text": "No. That's too dangerous, we aren't going to do it."
+				},
+				{
+					"Actor": "PCP_Knight",
+					"ChoiceMeta": "No",
+					"PreState1": "HAS_TEMP_AhabSyndication_DebtDefault_M1_LastChance",
+					"PostConditionGroup": "Post_AhabSyndication_DebtDefault_M1_FailJob",
+					"PostState2": "DEL_TEMP_AhabSyndication_DebtDefault_M1_LastChance",
+					"Dialog": "D_AhabSyndication_DebtDefault_M1_Refuse",
+					"EventType": "TalkOn",
+					"Text": "I already said we won't do the job."
+				},
+				{
+					"PostConditionGroup": "Post_AhabSyndication_DebtDefault_M1_Create",
+					"ChoiceMeta": "Mission",
+					"Dialog": "D_AhabSyndication_DebtDefault_M1_ChoseMission",
+					"Actor": "PCP_Knight",
+					"Text": "We'll take the mission."
+				}
+			]
+		},
+		{
+			"#": "Mission-level: found by name B_ + StoryKey_MissionKey + _Remind. OnlyRunOnce stops it repeating every turn.",
+			"GroupId": "B_AhabSyndication_DebtDefault_M1_Remind",
+			"Items": [
+				{
+					"OnlyRunOnce": "Forever",
+					"Dialog": "D_AhabSyndication_DebtDefault_M1_Remind"
+				}
+			]
+		},
+		{
+			"#": "Mission-level: found by name B_ + StoryKey_MissionKey + _Expire. The mission is removed either way.",
+			"GroupId": "B_AhabSyndication_DebtDefault_M1_Expire",
+			"Items": [
+				{
+					"PostConditionGroup": "Post_AhabSyndication_DebtDefault_M1_FailJob",
+					"Dialog": "D_AhabSyndication_DebtDefault_M1_Expire"
+				}
+			]
+		},
+		{
+			"#": "Room override (MetaIntroTurn0): replaces B_PGen_ANY_KillBoss_Intro.",
+			"GroupId": "B_PGen_AhabSyndication_DebtDefault_M1_Intro",
+			"Items": [
+				{
+					"OnlyRunOnce": "Mission",
+					"Dialog": "D_AhabSyndication_DebtDefault_M1_Intro"
+				}
+			]
+		},
+		{
+			"#": "Room override (RoomVictory): replaces B_PGen_ANY_KillBoss_RoomVictory.",
+			"GroupId": "B_PGen_AhabSyndication_DebtDefault_M1_RoomVictory",
+			"Items": [
+				{
+					"PostConditionGroup": "Post_AhabSyndication_Moneylender_DefaultCleanup",
+					"Dialog": "D_AhabSyndication_DebtDefault_M1_RoomVictory"
+				}
+			]
+		},
+		{
+			"#": "Room override (RoomDefeat): replaces B_PGen_ANY_KillBoss_RoomDefeat.",
+			"GroupId": "B_PGen_AhabSyndication_DebtDefault_M1_RoomDefeat",
+			"Items": [
+				{
+					"PostConditionGroup": "Post_AhabSyndication_DebtDefault_M1_FailJob",
+					"Dialog": "D_AhabSyndication_DebtDefault_M1_RoomDefeat"
+				}
+			]
+		}
+	],
+	"Dialog": [
+		{
+			"GroupId": "D_AhabSyndication_DebtDefault_M1_Offer",
+			"Items": [
+				{
+					"Actor": "NAR_",
+					"Text": "A few minutes later ..."
+				},
+				{
+					"Actor": "NCT_AhabSyndication_Moneylender",
+					"Side": "R",
+					"Text": "It turns out we do have a way for you to pay off your debt."
+				},
+				{
+					"Actor": "NCT_AhabSyndication_Moneylender",
+					"Side": "R",
+					"Text": "<style=DialogName>Seven Dragons Syndicate</style> has been cutting into our business."
+				},
+				{
+					"Actor": "NCT_AhabSyndication_Moneylender",
+					"Side": "R",
+					"Text": "We need to send them a message they can't miss."
+				},
+				{
+					"Actor": "NCT_AhabSyndication_Moneylender",
+					"Side": "R",
+					"Text": "They recently occupied a border zone. You are going to kill everyone there and clear out the zone."
+				},
+				{
+					"Actor": "PCP_Knight",
+					"Text": "That should be easy enough."
+				},
+				{
+					"Actor": "NCT_AhabSyndication_Moneylender",
+					"Side": "R",
+					"Text": "They wil be prepared and waiting for you."
+				},
+				{
+					"Actor": "NCT_AhabSyndication_Moneylender",
+					"Side": "R",
+					"Text": "Your only advantage will be that they won't expect a <style=DialogName>Cyber Knight</style>."
+				},
+				{
+					"Actor": "PCP_Knight",
+					"Text": "A little bloodshed."
+				},
+				{
+					"Actor": "NCT_AhabSyndication_Moneylender",
+					"Side": "R",
+					"Text": "You owe a debt. To be clear, your debt has become an Obligation, and I am calling it in immediately."
+				},
+				{
+					"Actor": "NCT_AhabSyndication_Moneylender",
+					"Side": "R",
+					"Text": "You won't have much time to do this job."
+				},
+				{
+					"Actor": "NCT_AhabSyndication_Moneylender",
+					"Side": "R",
+					"Text": "You have defaulted on your loan, and you will never be eligible for another loan."
+				},
+				{
+					"Actor": "NCT_AhabSyndication_Moneylender",
+					"Side": "R",
+					"Text": "But if you do this job, your debt will be canceled. You can walk away free and clear."
+				},
+				{
+					"Actor": "NCT_AhabSyndication_Moneylender",
+					"Target": "PCP_Knight",
+					"Side": "R",
+					"Text": "Will you accept this job, {1}?"
+				}
+			]
+		},
+		{
+			"GroupId": "D_AhabSyndication_DebtDefault_M1_ChoseMission",
+			"Items": [
+				{
+					"Actor": "PCP_Knight",
+					"Text": "We'll do what it takes to repay our Obligation."
+				},
+				{
+					"Actor": "NCT_AhabSyndication_Moneylender",
+					"Target": "PCP_Knight",
+					"Side": "R",
+					"Text": "All right, I'll give you the details."
+				}
+			]
+		},
+		{
+			"GroupId": "D_AhabSyndication_DebtDefault_M1_Refuse",
+			"Items": [
+				{
+					"Actor": "NCT_AhabSyndication_Moneylender",
+					"Target": "PCP_Knight",
+					"Side": "R",
+					"Text": "That's a bad decision, {1}. Enjoy the money you borrowed while you can. You won't have long."
+				},
+				{
+					"Actor": "NAR_",
+					"Target": "NCT_AhabSyndication_Moneylender",
+					"Text": "You have <style=DialogTerm>Burned</style> your relationship with {1}."
+				},
+				{
+					"Actor": "NAR_",
+					"Target": "NCT_AhabSyndication_Moneylender",
+					"Text": "In addition, {1} has hired two <style=DialogTerm>Head Hunters</style> to come after you."
+				}
+			]
+		},
+		{
+			"GroupId": "D_AhabSyndication_DebtDefault_M1_LastChanceJob",
+			"Items": [
+				{
+					"Actor": "NCT_AhabSyndication_Moneylender",
+					"Target": "PCP_Knight",
+					"Side": "R",
+					"Text": "You are playing a dangerous game, {1}. I'm warning you."
+				},
+				{
+					"Actor": "NCT_AhabSyndication_Moneylender",
+					"Side": "R",
+					"Text": "Last chance. Will you agree to the Obligations?"
+				},
+				{
+					"Actor": "NAR_",
+					"Text": "Refusing the <style=DialogTerm>Obligations</style> <style=DialogTerm>Burn</style> your contact and provoke retribution."
+				}
+			]
+		},
+		{
+			"GroupId": "D_AhabSyndication_DebtDefault_M1_Remind",
+			"Items": [
+				{
+					"Actor": "NCT_AhabSyndication_Moneylender",
+					"Target": "PCP_Knight",
+					"Side": "R",
+					"Text": "You don't have much longer, {1}. If you don't do the job there will be trouble."
+				},
+				{
+					"Actor": "PCP_Knight",
+					"Target": "NCT_AhabSyndication_Moneylender",
+					"Text": "I know. We'll get it done, {1}."
+				}
+			]
+		},
+		{
+			"GroupId": "D_AhabSyndication_DebtDefault_M1_Expire",
+			"Items": [
+				{
+					"Actor": "NCT_AhabSyndication_Moneylender",
+					"Target": "PCP_Knight",
+					"Side": "R",
+					"Text": "You blew it, {1}. You had the chance to pay off your Obligation and you let it slide by."
+				},
+				{
+					"Actor": "NCT_AhabSyndication_Moneylender",
+					"Target": "PCP_Knight",
+					"Side": "R",
+					"Text": "You will regret this."
+				}
+			]
+		},
+		{
+			"GroupId": "D_AhabSyndication_DebtDefault_M1_Intro",
+			"Items": [
+				{
+					"Actor": "PCP_Knight",
+					"Target": "NCT_AhabSyndication_Moneylender",
+					"Text": "<style=DialogName>Seven Dragons</style> is occupying this area. We need to kill everyone to clear our debt with {1}."
+				},
+				{
+					"Actor": "PCP_Knight",
+					"Text": "The entire level has been alerted to our presence. They are ready for us."
+				},
+				{
+					"Actor": "PCP_Knight",
+					"Text": "Let's move! Find some cover and defend a position!"
+				}
+			]
+		},
+		{
+			"GroupId": "D_AhabSyndication_DebtDefault_M1_RoomVictory",
+			"Items": [
+				{
+					"Actor": "PCP_Knight",
+					"Target": "NCT_AhabSyndication_Moneylender",
+					"Text": "We cleared the zone for you. Are we clear of our debt, {1}?"
+				},
+				{
+					"Actor": "NCT_AhabSyndication_Moneylender",
+					"Target": "PCP_Knight",
+					"Side": "R",
+					"Text": "Thank you. Yes, {1}, your debt has been canceled."
+				},
+				{
+					"Actor": "NCT_AhabSyndication_Moneylender",
+					"Side": "R",
+					"Text": "You won't be eligible for any more loans, but we are satisfied. You can walk away without obligation."
+				}
+			]
+		},
+		{
+			"GroupId": "D_AhabSyndication_DebtDefault_M1_RoomDefeat",
+			"Items": [
+				{
+					"Actor": "PCP_Knight",
+					"Text": "The enemy was too tough. We couldn't defeat them."
+				},
+				{
+					"Actor": "NCT_AhabSyndication_Moneylender",
+					"Target": "PCP_Knight",
+					"Side": "R",
+					"Text": "You're a <style=DialogName>Cyber Knight</style>. I thought you were better than that"
+				},
+				{
+					"Actor": "NCT_AhabSyndication_Moneylender",
+					"Target": "PCP_Knight",
+					"Side": "R",
+					"Text": "You failed to fulfill your Obligation. You will regret this."
+				}
+			]
+		},
+		{
+			"#": "Mission description shown on the mission card. Referenced by the Mission row's MissionDesc.",
+			"GroupId": "M_PGenPower_AhabSyndication_DebtDefault_M1_KillBoss",
+			"Items": [
+				{
+					"Actor": "NCT_AhabSyndication_Moneylender",
+					"Text": "{1} demands that we sieze a zone recently occupied by <style=DialogName>Seven Dragons</style>. The enemy will be alerted, so it will be an all-out battle."
+				}
+			]
+		}
+	],
+	"BlockCondition": [
+		{
+			"GroupId": "Post_AhabSyndication_DebtDefault_M1_Create",
+			"Items": [
+				{
+					"ConditionType": "Mission",
+					"ConditionKey": "M_PGenPower_AhabSyndication_DebtDefault_M1_KillBoss"
+				}
+			]
+		},
+		{
+			"GroupId": "Post_AhabSyndication_DebtDefault_M1_FailJob",
+			"Items": [
+				{
+					"Type": "Burn",
+					"Actor": "NCT_AhabSyndication_Moneylender",
+					"BurnLevel": 3
+				},
+				{
+					"Type": "HeadHunter",
+					"Actor": "NCT_AhabSyndication_Moneylender",
+					"Reason": "Failed to repay a debt."
+				},
+				{
+					"Type": "HeadHunter",
+					"Actor": "NCT_AhabSyndication_Moneylender",
+					"Reason": "Failed to repay a debt."
+				},
+				{
+					"Type": "TempStoryId",
+					"Actor": "NCT_AhabSyndication_Moneylender",
+					"StoryId": "NCT_AhabSyndication_Moneylender",
+					"Remove": "true"
+				}
+			]
+		},
+		{
+			"GroupId": "Post_AhabSyndication_Moneylender_DefaultCleanup",
+			"Items": [
+				{
+					"Type": "TempStoryId",
+					"Actor": "NCT_AhabSyndication_Moneylender",
+					"StoryId": "NCT_AhabSyndication_Moneylender",
+					"Remove": "true"
+				}
+			]
+		}
+	],
+	"Mission": [
+		{
+			"Type": "M_PGenPower_AhabSyndication_DebtDefault_M1_KillBoss",
+			"NoPayment": "true",
+			"Desc": "M_PGenPower_AhabSyndication_DebtDefault_M1_KillBoss",
+			"AgainstFaction": "Faction_SevenDragons",
+			"Title": "Debt Default",
+			"Theme": "Street"
+		}
+	],
+	"MissionRoom": [
+		{
+			"JsonId": 781043001,
+			"Stage": 0,
+			"Type": "M_PGenPower_AhabSyndication_DebtDefault_M1_KillBoss",
+			"Objective": "KillBoss",
+			"ObjectiveDesc": "This will be our killing ground. The enemy is alerted to our coming. We need to sieze control of this entire level."
+		}
+	],
+	"MissionBlock": [
+		{
+			"RoomId": 781043001,
+			"Trigger": "MetaIntroTurn0",
+			"Override": "AhabSyndication_DebtDefault_M1"
+		},
+		{
+			"RoomId": 781043001,
+			"Trigger": "RoomVictory",
+			"Override": "AhabSyndication_DebtDefault_M1"
+		},
+		{
+			"RoomId": 781043001,
+			"Trigger": "RoomDefeat",
+			"Override": "AhabSyndication_DebtDefault_M1"
+		}
+	]
+}
