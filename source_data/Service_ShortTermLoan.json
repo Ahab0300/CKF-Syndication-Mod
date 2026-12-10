@@ -78,13 +78,13 @@
             "Items": [
                 {
                     "StoryNodeId": "SN_AhabSyndication_ShortTermLoan_Offer",
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "DebugText": "take out a loan",
                     "ExpirationTurns": -1
                 },
                 {
                     "StoryNodeId": "SN_AhabSyndication_ShortTermLoan_Repay",
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "ExpirationBlock": "B_AhabSyndication_ShortTermLoan_PaymentDue",
                     "DebugText": "pay back a loan",
                     "ExpirationTurns": 4
@@ -98,7 +98,7 @@
             "Items": [
                 {
                     "StoryNodeId": "SN_AhabSyndication_ShortTermLoan_Offer",
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Side": "R",
                     "ChoiceMeta": "Chatter",
                     "PreConditionGroup": "Pre_AhabSyndication_ShortTermLoan_Available",
@@ -192,7 +192,7 @@
             "Items": [
                 {
                     "StoryNodeId": "SN_AhabSyndication_ShortTermLoan_Repay",
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Side": "R",
                     "ChoiceMeta": "ChatterOnTimeline",
                     "PreConditionGroup": "Pre_AhabSyndication_ShortTermLoan_Available",
@@ -339,7 +339,7 @@
             "GroupId": "B_AhabSyndication_ShortTermLoan_PaymentDue",
             "Items": [
                 {
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Side": "R",
                     "EventId": "B_AhabSyndication_ShortTermLoan_DueDialog",
                     "EventType": "Group",
@@ -351,7 +351,7 @@
             "GroupId": "B_AhabSyndication_ShortTermLoan_DueDialog",
             "Items": [
                 {
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Side": "R",
                     "PreConditionGroup": "Pre_AhabSyndication_ShortTermLoan_Available",
                     "PostState1": "ADD_TEMP_AhabSyndication_ShortTermLoan_LoanDue",
@@ -438,7 +438,7 @@
             "Items": [
                 {
                     "Type": "CharacterStatus",
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Status": 1
                 }
             ]
@@ -448,7 +448,7 @@
             "Items": [
                 {
                     "Type": "CharacterStatus",
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Status": -1
                 }
             ]
@@ -458,7 +458,7 @@
             "Items": [
                 {
                     "Type": "Tag",
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Tag": "Srv_AhabSyndication_ShortTermLoan_PL1",
                     "RequireMatch": "true"
                 }
@@ -469,7 +469,7 @@
             "Items": [
                 {
                     "Type": "Tag",
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Tag": "Srv_AhabSyndication_ShortTermLoan_PL1",
                     "RequireMatch": "true"
                 }
@@ -480,7 +480,7 @@
             "Items": [
                 {
                     "Type": "Tag",
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Tag": "Srv_AhabSyndication_ShortTermLoan_PL2",
                     "RequireMatch": "true"
                 }
@@ -491,7 +491,7 @@
             "Items": [
                 {
                     "Type": "Tag",
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Tag": "Srv_AhabSyndication_ShortTermLoan_PL3",
                     "RequireMatch": "true"
                 }
@@ -502,7 +502,7 @@
             "Items": [
                 {
                     "Type": "Tag",
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Tag": "Srv_AhabSyndication_ShortTermLoan_PL4",
                     "RequireMatch": "true"
                 }
@@ -692,7 +692,7 @@
             "Items": [
                 {
                     "Type": "ContactMeta",
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Influence": 2,
                     "Trust": 5
                 }
@@ -703,7 +703,7 @@
             "Items": [
                 {
                     "Type": "Obligation",
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Obligations": 2
                 }
             ]
@@ -713,17 +713,17 @@
             "Items": [
                 {
                     "Type": "Burn",
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "BurnLevel": 3
                 },
                 {
                     "Type": "HeadHunter",
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Reason": "Failed to repay a debt."
                 },
                 {
                     "Type": "HeadHunter",
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Reason": "Failed to repay a debt."
                 }
             ]
@@ -734,12 +734,12 @@
             "GroupId": "D_AhabSyndication_ShortTermLoan_Offer",
             "Items": [
                 {
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Side": "R",
                     "Text": "I can set you up with a loan quickly."
                 },
                 {
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Side": "R",
                     "Text": "How much would you like to borrow?"
                 }
@@ -749,12 +749,12 @@
             "GroupId": "D_AhabSyndication_ShortTermLoan_LoanTerms",
             "Items": [
                 {
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Side": "R",
                     "Text": "Repayment in full, including interest, is due in three months."
                 },
                 {
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Side": "R",
                     "Text": "Interest is 100%. You have to pay back twice the amount you borrowed."
                 },
@@ -763,12 +763,12 @@
                     "Text": "That's an exorbitant interest rate!"
                 },
                 {
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Side": "R",
                     "Text": "My customers are people who can't go to conventional loan services."
                 },
                 {
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Side": "R",
                     "Text": "You can take it or leave it."
                 }
@@ -778,7 +778,7 @@
             "GroupId": "D_AhabSyndication_ShortTermLoan_TakeLoan",
             "Items": [
                 {
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Side": "R",
                     "Text": "I'm transferring the Digis now."
                 }
@@ -822,18 +822,18 @@
             "GroupId": "D_AhabSyndication_ShortTermLoan_Repay",
             "Items": [
                 {
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Side": "R",
                     "Text": "Are you ready to repay the loan?"
                 },
                 {
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Side": "R",
                     "PreState1": "HAS_TEMP_AhabSyndication_ShortTermLoan_NotAvailable",
                     "Text": "I was unavailable for a while, I'm back now."
                 },
                 {
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Side": "R",
                     "PreState1": "HAS_TEMP_AhabSyndication_ShortTermLoan_NotAvailable",
                     "Text": "I've given you an extension on the due date, but you still have to pay the loan back."
@@ -844,7 +844,7 @@
             "GroupId": "D_AhabSyndication_ShortTermLoan_Repaying",
             "Items": [
                 {
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Target": "PCP_Knight",
                     "Side": "R",
                     "Text": "Thank you, {1}. It's good doing business with you."
@@ -855,7 +855,7 @@
             "GroupId": "D_AhabSyndication_ShortTermLoan_Repaid",
             "Items": [
                 {
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Side": "R",
                     "Text": "You come back if you need another loan."
                 },
@@ -890,7 +890,7 @@
                 },
                 {
                     "Actor": "NAR_",
-                    "Target": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Target": "NTG_Mem_AhabSyndication_Moneylender",
                     "Text": "{1} has gained <style=DialogTerm>20% Influence</style> and <style=DialogTerm>5% Trust</style>."
                 }
                 
@@ -900,13 +900,13 @@
             "GroupId": "D_AhabSyndication_ShortTermLoan_LastChancePay",
             "Items": [
                 {
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Target": "PCP_Knight",
                     "Side": "R",
                     "Text": "I don't like the sound of that, {1}. We had a deal, you knew the repayment terms."
                 },
                 {
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Target": "PCP_Knight",
                     "Side": "R",
                     "Text": "I'm giving you one chance to reconsider."
@@ -921,14 +921,14 @@
             "GroupId": "D_AhabSyndication_ShortTermLoan_NoMoney",
             "Items": [ 
                 {
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Target": "PCP_Knight",
                     "Side": "R",
                     "Text": "We had a deal, you knew the repayment terms. The payment is due now."
                 },
                 {
                     "Actor": "PCP_Knight",
-                    "Target": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Target": "NTG_Mem_AhabSyndication_Moneylender",
                     "Text": "I'm sorry. Things just haven't worked out. We don't have enough U-Dahs."
                 },
                 {
@@ -936,35 +936,35 @@
                     "Text": "I'm not trying to renege on the deal. What can we do to make this right?"
                 },
                 {
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Target": "PCP_Knight",
                     "Side": "R",
                     "Text": "..."
                 },
                 {
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Target": "PCP_Knight",
                     "Side": "R",
                     "Text": "All right, I believe you. But you owe me, and <style=DialogName>Que Milieu</style>."
                 },
                 {
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Target": "PCP_Knight",
                     "Side": "R",
                     "Text": "I will require you to fulfill two <style=DialogTerm>Obligations</style>, when I choose."
                 },
                 {
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Side": "R",
                     "Text": "Since you are defaulting on the loan, you won't be eligible to borrow again."
                 },
                 {
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Side": "R",
                     "Text": "But if accept the <style=DialogTerm>Obligations</style>, we will consider your debt cleared."
                 },
                 {
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Side": "R",
                     "Text": "You can then walk away, business concluded. Will you take the <style=DialogTerm>Obligations</style>?"
                 }
@@ -974,13 +974,13 @@
             "GroupId": "D_AhabSyndication_ShortTermLoan_LastChanceJob",
             "Items": [
                 {
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Target": "PCP_Knight",
                     "Side": "R",
                     "Text": "You are playing a dangerous game, {1}. I'm warning you."
                 },
                 {
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Side": "R",
                     "Text": "Last chance. Will you agree to the Obligations?"
                 },
@@ -994,7 +994,7 @@
             "GroupId": "D_AhabSyndication_ShortTermLoan_AcceptObligations",
             "Items": [
                 {
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Target": "PCP_Knight",
                     "Side": "R",
                     "Text": "Good. I'll call you when I need you to fulfill your <style=DialogTerm>Obligations</style>, {1}."
@@ -1005,19 +1005,19 @@
             "GroupId": "D_AhabSyndication_ShortTermLoan_Refuse",
             "Items": [
                 {
-                    "Actor": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
                     "Target": "PCP_Knight",
                     "Side": "R",
                     "Text": "That's a bad decision, {1}. Enjoy the money you borrowed while you can. You won't have long."
                 },
                 {
                     "Actor": "NAR_",
-                    "Target": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Target": "NTG_Mem_AhabSyndication_Moneylender",
                     "Text": "You have <style=DialogTerm>Burned</style> your relationship with {1}."
                 },
                 {
                     "Actor": "NAR_",
-                    "Target": "NTG_Mem_AhabSyndication_MoneyLender",
+                    "Target": "NTG_Mem_AhabSyndication_Moneylender",
                     "Text": "In addition, {1} has hired two <style=DialogTerm>Head Hunters</style> to come after you."
                 }
             ]

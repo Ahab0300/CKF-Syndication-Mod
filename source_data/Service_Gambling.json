@@ -192,7 +192,6 @@
 				{
 					"Weight": 10,
 					"PreState1": "EQL_100_TEMP_AhabSyndication_Gambling_Stake",
-					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win0",
 					"PostState1": "SET_0_TEMP_AhabSyndication_Gambling_Win",
 					"PostState2": "SET_1_TEMP_AhabSyndication_Gambling_WinState",
 					"EventId": "B_AhabSyndication_Gambling_EndGame",
@@ -255,7 +254,6 @@
 				{
 					"Weight": 10,
 					"PreState1": "EQL_200_TEMP_AhabSyndication_Gambling_Stake",
-					"PostConditionGroup": "Post_AhabSyndication_Gambling_Win0",
 					"PostState1": "SET_0_TEMP_AhabSyndication_Gambling_Win",
 					"PostState2": "SET_1_TEMP_AhabSyndication_Gambling_WinState",
 					"EventId": "B_AhabSyndication_Gambling_EndGame",
@@ -457,7 +455,7 @@
 					"Weight": 20,
 					"PreState1": "NOT_S_AhabSyndication_Gambling_MetDragonsSynBlade",
 					"PreDialogPostCondition": "Post_AhabSyndication_Gambling_MeetDragonsSynBlade",
-					"PostState1": "SET_S_AhabSyndication_Gambling_MetDragonsSynBlade",
+					"PostState1": "ADD_S_AhabSyndication_Gambling_MetDragonsSynBlade",
 					"Dialog": "D_AhabSyndication_Gambling_MetPostGame",
 					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
 					"EventType": "TalkOn"
@@ -466,7 +464,7 @@
 					"Weight": 20,
 					"PreState1": "NOT_S_AhabSyndication_Gambling_MetDragonsSynFinance",
 					"PreDialogPostCondition": "Post_AhabSyndication_Gambling_MeetDragonsSynFinance",
-					"PostState1": "SET_S_AhabSyndication_Gambling_MetDragonsSynFinance",
+					"PostState1": "ADD_S_AhabSyndication_Gambling_MetDragonsSynFinance",
 					"Dialog": "D_AhabSyndication_Gambling_MetPostGame",
 					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
 					"EventType": "TalkOn"
@@ -475,7 +473,7 @@
 					"Weight": 10,
 					"PreState1": "NOT_S_AhabSyndication_Gambling_MetRickshamSynBlade",
 					"PreDialogPostCondition": "Post_AhabSyndication_Gambling_MeetRickshamSynBlade",
-					"PostState1": "SET_S_AhabSyndication_Gambling_MetRickshamSynBlade",
+					"PostState1": "ADD_S_AhabSyndication_Gambling_MetRickshamSynBlade",
 					"Dialog": "D_AhabSyndication_Gambling_MetPostGame",
 					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
 					"EventType": "TalkOn"
@@ -484,7 +482,7 @@
 					"Weight": 10,
 					"PreState1": "NOT_S_AhabSyndication_Gambling_MetYakuzaSynBlade",
 					"PreDialogPostCondition": "Post_AhabSyndication_Gambling_MeetYakuzaSynBlade",
-					"PostState1": "SET_S_AhabSyndication_Gambling_MetYakuzaSynBlade",
+					"PostState1": "ADD_S_AhabSyndication_Gambling_MetYakuzaSynBlade",
 					"Dialog": "D_AhabSyndication_Gambling_MetPostGame",
 					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
 					"EventType": "TalkOn"
@@ -493,7 +491,7 @@
 					"Weight": 10,
 					"PreState1": "NOT_S_AhabSyndication_Gambling_MetDYakuzaSynFinance",
 					"PreDialogPostCondition": "Post_AhabSyndication_Gambling_MeetDYakuzaSynFinance",
-					"PostState1": "SET_S_AhabSyndication_Gambling_MetDYakuzaSynFinance",
+					"PostState1": "ADD_S_AhabSyndication_Gambling_MetDYakuzaSynFinance",
 					"Dialog": "D_AhabSyndication_Gambling_MetPostGame",
 					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
 					"EventType": "TalkOn"
