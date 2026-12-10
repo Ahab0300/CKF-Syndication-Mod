@@ -322,8 +322,8 @@
                     "ChoiceMeta": "No",
                     "PreState1": "HAS_TEMP_AhabSyndication_ShortTermLoan_LastChance",
                     "PreState2": "HAS_TEMP_AhabSyndication_ShortTermLoan_LoanDue",
+                    "PostConditionGroup": "Post_AhabSyndication_ShortTermLoan_RefusePay",
                     "Dialog": "D_AhabSyndication_ShortTermLoan_RefusePay",
-                    "EventId": "B_AhabSyndication_ShortTermLoan_RefusePay",
                     "EventType": "TalkOn",
                     "Text": "I already said I refuse."
                 },

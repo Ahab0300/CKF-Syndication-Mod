@@ -2,7 +2,8 @@
 	"Metadata": {
         "#": "A minimal single-room Battle mission: offer with a delay option, reminder, expiration and room overrides.",
 		"StoryKey": "AhabSyndication_DebtDefault",
-        "StartingId": 781043001
+        "StartingId": 781043001,
+		"dpValidateLinks": false
 	},
 	"Block": [
 		{
@@ -44,6 +45,7 @@
 				},
 				{
 					"PostConditionGroup": "Post_AhabSyndication_DebtDefault_M1_Create",
+					"PostState1": "DEL_TEMP_AhabSyndication_DebtDefault_M1_LastChance",
 					"ChoiceMeta": "Mission",
 					"Dialog": "D_AhabSyndication_DebtDefault_M1_ChoseMission",
 					"Actor": "PCP_Knight",
@@ -100,7 +102,7 @@
 					"Dialog": "D_AhabSyndication_DebtDefault_M1_RoomDefeat"
 				}
 			]
-		}
+				}
 	],
 	"Dialog": [
 		{
@@ -137,7 +139,7 @@
 				{
 					"Actor": "NCT_AhabSyndication_Moneylender",
 					"Side": "R",
-					"Text": "They wil be prepared and waiting for you."
+					"Text": "They will be prepared and waiting for you."
 				},
 				{
 					"Actor": "NCT_AhabSyndication_Moneylender",
@@ -228,7 +230,7 @@
 				},
 				{
 					"Actor": "NAR_",
-					"Text": "Refusing the <style=DialogTerm>Obligations</style> <style=DialogTerm>Burn</style> your contact and provoke retribution."
+					"Text": "Refusing the <style=DialogTerm>Obligations</style> will <style=DialogTerm>Burn</style> your contact and provoke retribution."
 				}
 			]
 		},
@@ -315,7 +317,7 @@
 					"Actor": "NCT_AhabSyndication_Moneylender",
 					"Target": "PCP_Knight",
 					"Side": "R",
-					"Text": "You're a <style=DialogName>Cyber Knight</style>. I thought you were better than that"
+					"Text": "You're a <style=DialogName>Cyber Knight</style>. I thought you were better than that."
 				},
 				{
 					"Actor": "NCT_AhabSyndication_Moneylender",
@@ -323,6 +325,7 @@
 					"Side": "R",
 					"Text": "You failed to fulfill your Obligation. You will regret this."
 				}
+				
 			]
 		},
 		{
@@ -331,7 +334,7 @@
 			"Items": [
 				{
 					"Actor": "NCT_AhabSyndication_Moneylender",
-					"Text": "{1} demands that we sieze a zone recently occupied by <style=DialogName>Seven Dragons</style>. The enemy will be alerted, so it will be an all-out battle."
+					"Text": "{1} demands that we seize a zone recently occupied by <style=DialogName>Seven Dragons</style>. The enemy will be alerted, so it will be an all-out battle."
 				}
 			]
 		}
@@ -341,8 +344,8 @@
 			"GroupId": "Post_AhabSyndication_DebtDefault_M1_Create",
 			"Items": [
 				{
-					"ConditionType": "Mission",
-					"ConditionKey": "M_PGenPower_AhabSyndication_DebtDefault_M1_KillBoss"
+					"Type": "Mission",
+					"MissionType": "M_PGenPower_AhabSyndication_DebtDefault_M1_KillBoss"
 				}
 			]
 		},
@@ -386,7 +389,7 @@
 	],
 	"Mission": [
 		{
-			"Type": "M_PGenPower_AhabSyndication_DebtDefault_M1_KillBoss",
+			"MissionTypeId": "M_PGenPower_AhabSyndication_DebtDefault_M1_KillBoss",
 			"NoPayment": "true",
 			"Desc": "M_PGenPower_AhabSyndication_DebtDefault_M1_KillBoss",
 			"AgainstFaction": "Faction_SevenDragons",
@@ -400,7 +403,7 @@
 			"Stage": 0,
 			"Type": "M_PGenPower_AhabSyndication_DebtDefault_M1_KillBoss",
 			"Objective": "KillBoss",
-			"ObjectiveDesc": "This will be our killing ground. The enemy is alerted to our coming. We need to sieze control of this entire level."
+			"ObjectiveDesc": "This will be our killing ground. The enemy is alerted to our coming. We need to seize control of this entire level."
 		}
 	],
 	"MissionBlock": [
@@ -420,4 +423,4 @@
 			"Override": "AhabSyndication_DebtDefault_M1"
 		}
 	]
-}
+} 
