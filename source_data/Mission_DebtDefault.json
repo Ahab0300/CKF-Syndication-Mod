@@ -74,7 +74,7 @@
 			]
 		},
 		{
-			"#": "Room override (MetaIntroTurn0): replaces B_PGen_ANY_KillBoss_Intro.",
+			"#": "Room override (MetaIntroTurn0): replaces B_PGen_ANY_KillBossBattle_Intro.",
 			"GroupId": "B_PGen_AhabSyndication_DebtDefault_M1_Intro",
 			"Items": [
 				{
@@ -84,7 +84,7 @@
 			]
 		},
 		{
-			"#": "Room override (RoomVictory): replaces B_PGen_ANY_KillBoss_RoomVictory.",
+			"#": "Room override (RoomVictory): replaces B_PGen_ANY_KillBossBattle_RoomVictory.",
 			"GroupId": "B_PGen_AhabSyndication_DebtDefault_M1_RoomVictory",
 			"Items": [
 				{
@@ -94,7 +94,7 @@
 			]
 		},
 		{
-			"#": "Room override (RoomDefeat): replaces B_PGen_ANY_KillBoss_RoomDefeat.",
+			"#": "Room override (RoomDefeat): replaces B_PGen_ANY_KillBossBattle_RoomDefeat.",
 			"GroupId": "B_PGen_AhabSyndication_DebtDefault_M1_RoomDefeat",
 			"Items": [
 				{
@@ -130,11 +130,16 @@
 				{
 					"Actor": "NCT_AhabSyndication_Moneylender",
 					"Side": "R",
-					"Text": "They recently occupied a border zone. You are going to kill everyone there and clear out the zone."
+					"Text": "You are going to kill a <style=DialogName>Seven Dragons</style> Syndicate Blade."
 				},
 				{
 					"Actor": "PCP_Knight",
 					"Text": "That should be easy enough."
+				},
+				{
+					"Actor": "NCT_AhabSyndication_Moneylender",
+					"Side": "R",
+					"Text": "It will be a little harder than you think. They know we are targeting the Blade."
 				},
 				{
 					"Actor": "NCT_AhabSyndication_Moneylender",
@@ -148,7 +153,7 @@
 				},
 				{
 					"Actor": "PCP_Knight",
-					"Text": "A little bloodshed."
+					"Text": "That will be a bit harder."
 				},
 				{
 					"Actor": "NCT_AhabSyndication_Moneylender",
@@ -291,7 +296,7 @@
 				{
 					"Actor": "PCP_Knight",
 					"Target": "NCT_AhabSyndication_Moneylender",
-					"Text": "We cleared the zone for you. Are we clear of our debt, {1}?"
+					"Text": "We killed the <style=DialogName>Seven Dragons</style> Syndicate Blade for you. Are we clear of our debt, {1}?"
 				},
 				{
 					"Actor": "NCT_AhabSyndication_Moneylender",
@@ -330,11 +335,11 @@
 		},
 		{
 			"#": "Mission description shown on the mission card. Referenced by the Mission row's MissionDesc.",
-			"GroupId": "M_PGenPower_AhabSyndication_DebtDefault_M1_KillBoss",
+			"GroupId": "M_PGenPower_AhabSyndication_DebtDefault_M1_KillBossBattle",
 			"Items": [
 				{
 					"Actor": "NCT_AhabSyndication_Moneylender",
-					"Text": "{1} demands that we seize a zone recently occupied by <style=DialogName>Seven Dragons</style>. The enemy will be alerted, so it will be an all-out battle."
+					"Text": "{1} demands that we kill a <style=DialogName>Seven Dragons</style> Syndicate Blade. The enemy will be alerted, so it will be an all-out battle."
 				}
 			]
 		}
@@ -345,7 +350,7 @@
 			"Items": [
 				{
 					"Type": "Mission",
-					"MissionType": "M_PGenPower_AhabSyndication_DebtDefault_M1_KillBoss"
+					"MissionType": "M_PGenPower_AhabSyndication_DebtDefault_M1_KillBossBattle"
 				}
 			]
 		},
@@ -389,9 +394,9 @@
 	],
 	"Mission": [
 		{
-			"MissionTypeId": "M_PGenPower_AhabSyndication_DebtDefault_M1_KillBoss",
+			"MissionTypeId": "M_PGenPower_AhabSyndication_DebtDefault_M1_KillBossBattle",
 			"NoPayment": "true",
-			"Desc": "M_PGenPower_AhabSyndication_DebtDefault_M1_KillBoss",
+			"Desc": "M_PGenPower_AhabSyndication_DebtDefault_M1_KillBossBattle",
 			"AgainstFaction": "Faction_SevenDragons",
 			"Title": "Debt Default",
 			"Theme": "Street"
@@ -401,9 +406,9 @@
 		{
 			"JsonId": 781043001,
 			"Stage": 0,
-			"Type": "M_PGenPower_AhabSyndication_DebtDefault_M1_KillBoss",
-			"Objective": "KillBoss",
-			"ObjectiveDesc": "This will be our killing ground. The enemy is alerted to our coming. We need to seize control of this entire level."
+			"Type": "M_PGenPower_AhabSyndication_DebtDefault_M1_KillBossBattle",
+			"Objective": "KillBossBattle",
+			"ObjectiveDesc": "This will be our killing ground. The enemy is alerted to our coming. Find cover and locate that Syndicate Blade!"
 		}
 	],
 	"MissionBlock": [
