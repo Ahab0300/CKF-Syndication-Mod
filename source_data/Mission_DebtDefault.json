@@ -54,6 +54,17 @@
 			]
 		},
 		{
+			"#": "Executes between leaving the Safehouse and the introduction sequence on the map. These states are required for KillBossBattle to generate the boss and trigger victory when the boss is killed.",
+			"GroupId": "B_AhabSyndication_DebtDefault_M1_Pre",
+			"Items": [
+				{
+					"PostState1": "ADD_S_PGen_KillBossBattle_KillBlockReady",
+					"PostState2": "ADD_S_PGen_KillBossBattle_MissionStarted",
+					"PostState3": "ADD_S_PGen_KillBoss_MissionStarted"
+				}
+			]
+		},
+		{
 			"#": "Mission-level: found by name B_ + StoryKey_MissionKey + _Remind. OnlyRunOnce stops it repeating every turn.",
 			"GroupId": "B_AhabSyndication_DebtDefault_M1_Remind",
 			"Items": [
@@ -69,6 +80,9 @@
 			"Items": [
 				{
 					"PostConditionGroup": "Post_AhabSyndication_DebtDefault_M1_FailJob",
+					"PostState1": "DEL_S_PGen_KillBossBattle_KillBlockReady",
+					"PostState2": "DEL_S_PGen_KillBossBattle_MissionStarted",
+					"PostState3": "DEL_S_PGen_KillBoss_MissionStarted",
 					"Dialog": "D_AhabSyndication_DebtDefault_M1_Expire"
 				}
 			]
@@ -102,7 +116,77 @@
 					"Dialog": "D_AhabSyndication_DebtDefault_M1_RoomDefeat"
 				}
 			]
+		},
+		{
+			"#": "Cleanup of states",
+			"GroupId": "B_PGen_AhabSyndication_DebtDefault_M1_Win",
+			"Items": [
+				{
+					"PostState1": "DEL_S_PGen_KillBossBattle_KillBlockReady",
+					"PostState2": "DEL_S_PGen_KillBossBattle_MissionStarted",
+					"PostState3": "DEL_S_PGen_KillBoss_MissionStarted"
 				}
+			]
+		},
+		{
+			"#": "Cleanup of states",
+			"GroupId": "B_PGen_AhabSyndication_DebtDefault_M1_Loss",
+			"Items": [
+				{
+					"PostState1": "DEL_S_PGen_KillBossBattle_KillBlockReady",
+					"PostState2": "DEL_S_PGen_KillBossBattle_MissionStarted",
+					"PostState3": "DEL_S_PGen_KillBoss_MissionStarted"
+				}
+			]
+		}
+	],
+	"BlockCondition": [
+		{
+			"GroupId": "Post_AhabSyndication_DebtDefault_M1_Create",
+			"Items": [
+				{
+					"Type": "Mission",
+					"MissionType": "M_PGenPower_AhabSyndication_DebtDefault_M1_KillBossBattle"
+				}
+			]
+		},
+		{
+			"GroupId": "Post_AhabSyndication_DebtDefault_M1_FailJob",
+			"Items": [
+				{
+					"Type": "Burn",
+					"Actor": "NCT_AhabSyndication_Moneylender",
+					"BurnLevel": 3
+				},
+				{
+					"Type": "HeadHunter",
+					"Actor": "NCT_AhabSyndication_Moneylender",
+					"Reason": "Failed to repay a debt."
+				},
+				{
+					"Type": "HeadHunter",
+					"Actor": "NCT_AhabSyndication_Moneylender",
+					"Reason": "Failed to repay a debt."
+				},
+				{
+					"Type": "TempStoryId",
+					"Actor": "NCT_AhabSyndication_Moneylender",
+					"StoryId": "NCT_AhabSyndication_Moneylender",
+					"Remove": "true"
+				}
+			]
+		},
+		{
+			"GroupId": "Post_AhabSyndication_Moneylender_DefaultCleanup",
+			"Items": [
+				{
+					"Type": "TempStoryId",
+					"Actor": "NCT_AhabSyndication_Moneylender",
+					"StoryId": "NCT_AhabSyndication_Moneylender",
+					"Remove": "true"
+				}
+			]
+		}
 	],
 	"Dialog": [
 		{
@@ -278,7 +362,7 @@
 				{
 					"Actor": "PCP_Knight",
 					"Target": "NCT_AhabSyndication_Moneylender",
-					"Text": "<style=DialogName>Seven Dragons</style> is occupying this area. We need to kill everyone to clear our debt with {1}."
+					"Text": "The <style=DialogName>Seven Dragons</style> Syndicate Blade is somewhere on this level. We need to kill him to clear our debt with {1}."
 				},
 				{
 					"Actor": "PCP_Knight",
@@ -286,7 +370,7 @@
 				},
 				{
 					"Actor": "PCP_Knight",
-					"Text": "Let's move! Find some cover and defend a position!"
+					"Text": "Let's move! Find some cover and locate that Blade!"
 				}
 			]
 		},
@@ -316,7 +400,7 @@
 			"Items": [
 				{
 					"Actor": "PCP_Knight",
-					"Text": "The enemy was too tough. We couldn't defeat them."
+					"Text": "The Syndicate Blade was too tough. We couldn't defeat him."
 				},
 				{
 					"Actor": "NCT_AhabSyndication_Moneylender",
@@ -344,54 +428,6 @@
 			]
 		}
 	],
-	"BlockCondition": [
-		{
-			"GroupId": "Post_AhabSyndication_DebtDefault_M1_Create",
-			"Items": [
-				{
-					"Type": "Mission",
-					"MissionType": "M_PGenPower_AhabSyndication_DebtDefault_M1_KillBossBattle"
-				}
-			]
-		},
-		{
-			"GroupId": "Post_AhabSyndication_DebtDefault_M1_FailJob",
-			"Items": [
-				{
-					"Type": "Burn",
-					"Actor": "NCT_AhabSyndication_Moneylender",
-					"BurnLevel": 3
-				},
-				{
-					"Type": "HeadHunter",
-					"Actor": "NCT_AhabSyndication_Moneylender",
-					"Reason": "Failed to repay a debt."
-				},
-				{
-					"Type": "HeadHunter",
-					"Actor": "NCT_AhabSyndication_Moneylender",
-					"Reason": "Failed to repay a debt."
-				},
-				{
-					"Type": "TempStoryId",
-					"Actor": "NCT_AhabSyndication_Moneylender",
-					"StoryId": "NCT_AhabSyndication_Moneylender",
-					"Remove": "true"
-				}
-			]
-		},
-		{
-			"GroupId": "Post_AhabSyndication_Moneylender_DefaultCleanup",
-			"Items": [
-				{
-					"Type": "TempStoryId",
-					"Actor": "NCT_AhabSyndication_Moneylender",
-					"StoryId": "NCT_AhabSyndication_Moneylender",
-					"Remove": "true"
-				}
-			]
-		}
-	],
 	"Mission": [
 		{
 			"MissionTypeId": "M_PGenPower_AhabSyndication_DebtDefault_M1_KillBossBattle",
@@ -408,7 +444,7 @@
 			"Stage": 0,
 			"Type": "M_PGenPower_AhabSyndication_DebtDefault_M1_KillBossBattle",
 			"Objective": "KillBossBattle",
-			"ObjectiveDesc": "This will be our killing ground. The enemy is alerted to our coming. Find cover and locate that Syndicate Blade!"
+			"ObjectiveDesc": "This will be our killing ground. The enemy is alerted to our coming. We need to kill the Syndicate Blade."
 		}
 	],
 	"MissionBlock": [
