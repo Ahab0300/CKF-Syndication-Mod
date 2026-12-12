@@ -1,6 +1,6 @@
 {
 	"Metadata": {
-        "#": "A minimal single-room Battle mission: offer with a delay option, reminder, expiration and room overrides.",
+        "#": "An Obligation mission to pay off the debt if you don't have enough to pay the Short Term Loan",
 		"StoryKey": "AhabSyndication_DebtDefault",
         "StartingId": 781043001,
 		"dpValidateLinks": false
@@ -434,7 +434,7 @@
 			"NoPayment": "true",
 			"Desc": "M_PGenPower_AhabSyndication_DebtDefault_M1_KillBossBattle",
 			"AgainstFaction": "Faction_SevenDragons",
-			"Title": "Debt Default",
+			"Title": "DEBT DEFAULT",
 			"Theme": "Street"
 		}
 	],
