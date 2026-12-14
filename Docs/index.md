@@ -8,6 +8,7 @@
 The **Syndication** mod expands the Syndicate Factions in Cyber Knights: Flashpoint. In the base game, only the D-Cartel syndicate and Que Milieu syndicate can offer jobs or be the target of jobs. While other Syndicates are mentioned, the player cannot interact with them except in specific storylines. **Syndication** adds more Syndicates to regular play and implements some new unique services for them.
 
 ## Features
+
 **Syndication** mod adds the following to the base game:
 
 * **Ricksham** syndicate is available to the Casting Director for missions as actor or target
@@ -21,9 +22,8 @@ The **Syndication** mod expands the Syndicate Factions in Cyber Knights: Flashpo
 
 
 ## Future Development
+
 Future development may add some or all of the following:
+
 * Two or three unique enemy types for each of the five big Syndicates
 * New Mission to clear a loan debt in default
-
-
-

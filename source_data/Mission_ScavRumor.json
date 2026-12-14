@@ -1,0 +1,376 @@
+ {
+	"Metadata": {
+        "#": "Loose talk at the casino gave clues to a potential Scav Raid",
+        "StoryKey": "AhabSyndication_ScavRumor",
+        "StartingId": 781043101
+	},
+	"StoryNode": [
+		{
+			"GroupId": "SN_AhabSyndication_ScavRumor_M1",
+			"Items": [
+				{
+					"#": "Add this node from an earlier block with StoryNode1: ADD_SN_AhabSyndication_ScavRumor_PreM1 (for example M1's RoomVictory). When it expires, the offer plays.",
+					"StoryNodeId": "SN_AhabSyndication_ScavRumor_PreM1",
+					"ExpirationBlock": "B_AhabSyndication_ScavRumor_M1_Offer",
+					"ExpirationTurns": 4
+				},
+				{
+					"#": "Added when the player picks Delay. When it expires, the offer is forced without the Delay choice.",
+					"StoryNodeId": "SN_AhabSyndication_ScavRumor_M1_Delay",
+					"ExpirationBlock": "B_AhabSyndication_ScavRumor_M1_Force",
+					"ExpirationTurns": 28
+				}
+			]
+		}
+	],
+	"Block": [
+		{
+			"#": "The offer. Runs when SN_AhabSyndication_ScavRumor_PreM1 expires. Swaps the offer node for the delay node, then shows the choices.",
+			"GroupId": "B_AhabSyndication_ScavRumor_M1_Offer",
+			"Items": [
+				{
+                    "Actor": "PCP_Face",
+                    "Side": "R",
+                    "StoryNodeId": "SN_AhabSyndication_ScavRumor_PreM1",
+                    "StoryNode1": "DEL_SN_AhabSyndication_ScavRumor_PreM1",
+					"StoryNode2": "ADD_SN_AhabSyndication_ScavRumor_M1_Delay",
+					"Dialog": "D_AhabSyndication_ScavRumor_M1_Offer",
+					"EventType": "Choice",
+					"EventId": "B_AhabSyndication_ScavRumor_M1_Choices",
+                    "Text": "I checked into that rumor you heard at the casino."
+				}
+			]
+		},
+		{
+			"#": "Lets the player reopen the offer while it is delayed.",
+			"GroupId": "B_AhabSyndication_ScavRumor_M1_Delay",
+			"Items": [
+				{
+					"Actor": "PCP_Face",
+					"Side": "R",
+					"StoryNodeId": "SN_AhabSyndication_ScavRumor_M1_Delay",
+					"Dialog": "D_AhabSyndication_ScavRumor_M1_OfferAgain",
+					"EventType": "Choice",
+					"EventId": "B_AhabSyndication_ScavRumor_M1_Choices",
+                    "Text": "Do we want to do this raid or not?"
+				}
+			]
+		},
+		{
+			"#": "Runs when the delay node expires. Sets the Force state so the Delay choice is hidden.",
+			"GroupId": "B_AhabSyndication_ScavRumor_M1_Force",
+			"Items": [
+				{
+					"PostState1": "ADD_S_AhabSyndication_ScavRumor_M1_Force",
+					"Dialog": "D_AhabSyndication_ScavRumor_M1_Force",
+					"EventType": "Choice",
+					"EventId": "B_AhabSyndication_ScavRumor_M1_Choices"
+				}
+			]
+		},
+		{
+			"GroupId": "B_AhabSyndication_ScavRumor_M1_Choices",
+			"Items": [
+				{
+					"PreState1": "NOT_S_AhabSyndication_ScavRumor_M1_Force",
+					"ChoiceMeta": "Delay",
+					"Dialog": "D_AhabSyndication_ScavRumor_M1_ChoseDelay",
+					"Actor": "PCP_Knight",
+					"Text": "Delay the mission."
+				},
+				{
+					"StoryNode1": "DEL_SN_AhabSyndication_ScavRumor_M1_Delay",
+					"PostConditionGroup": "Post_AhabSyndication_ScavRumor_M1_Create",
+					"ChoiceMeta": "Mission",
+					"Dialog": "D_AhabSyndication_ScavRumor_M1_ChoseMission",
+					"Actor": "PCP_Knight",
+					"Text": "Take the mission."
+				}
+			]
+		},
+		{
+			"#": "Mission-level: found by name B_ + StoryKey_MissionKey + _Remind. OnlyRunOnce stops it repeating every turn.",
+			"GroupId": "B_AhabSyndication_ScavRumor_M1_Remind",
+			"Items": [
+				{
+					"OnlyRunOnce": "Forever",
+					"Dialog": "D_AhabSyndication_ScavRumor_M1_Remind"
+				}
+			]
+		},
+		{
+			"#": "Mission-level: found by name B_ + StoryKey_MissionKey + _Expire. The mission is removed either way.",
+			"GroupId": "B_AhabSyndication_ScavRumor_M1_Expire",
+			"Items": [
+				{
+					"Dialog": "D_AhabSyndication_ScavRumor_M1_Expire"
+				}
+			]
+		},
+		{
+			"#": "Room override (MetaIntroTurn0): replaces B_PGen_ANY_Scav_Intro.",
+			"GroupId": "B_PGen_AhabSyndication_ScavRumor_M1_Intro",
+			"Items": [
+				{
+					"OnlyRunOnce": "Mission",
+					"Dialog": "D_AhabSyndication_ScavRumor_M1_Intro"
+				}
+			]
+		},
+		{
+			"#": "Room override (ExtractedWin): replaces B_PGen_ANY_Scav_ExtractWin. Note the block suffix is _ExtractWin.",
+			"GroupId": "B_PGen_AhabSyndication_ScavRumor_M1_ExtractWin",
+			"Items": [
+				{
+					"Dialog": "D_AhabSyndication_ScavRumor_M1_ExtractWin"
+				}
+			]
+		},
+		{
+			"#": "Room override (RoomVictory): replaces B_PGen_ANY_Scav_RoomVictory.",
+			"GroupId": "B_PGen_AhabSyndication_ScavRumor_M1_RoomVictory",
+			"Items": [
+				{
+					"Dialog": "D_AhabSyndication_ScavRumor_M1_RoomVictory"
+				}
+			]
+		},
+		{
+			"#": "Room override (RoomDefeat): replaces B_PGen_ANY_Scav_RoomDefeat.",
+			"GroupId": "B_PGen_AhabSyndication_ScavRumor_M1_RoomDefeat",
+			"Items": [
+				{
+					"Dialog": "D_AhabSyndication_ScavRumor_M1_RoomDefeat"
+				}
+			]
+		}
+	],
+    "BlockCondition": [
+        {
+            "GroupId": "Post_AhabSyndication_ScavRumor_M1_Create",
+            "Items": [
+                {
+                    "ConditionType": "Mission",
+                    "ConditionKey": "M_PGenPower_AhabSyndication_ScavRumor_M1_Scav"
+                }
+            ]
+        }
+    ],
+	"Dialog": [
+		{
+			"GroupId": "D_AhabSyndication_ScavRumor_M1_Offer",
+			"Items": [
+				{
+					"Actor": "PCP_Face",
+					"Target": "PCP_Knight",
+					"Side": "R",
+					"Text": "You were right, {1}. The facility currently has reduced security."
+				},
+                {
+                    "Actor": "PCP_Face",
+                    "Side": "R",
+                    "Text": "Something important has shifted some of the guards somewhere else."
+                },
+                {
+                    "Actor": "PCP_Knight",
+                    "Text": "This is a good opportunity to sneak in and see what we can find."
+                },
+                {
+                    "Actor": "PCP_Face",
+                    "Side": "R",
+                    "Text": "There won't be any reward except what we can steal for ourselves."
+                },
+                {
+                    "Actor": "PCP_Face",
+                    "Side": "R",
+                    "Text": "Should we prepare for this raid?"
+                }
+            ]
+		},
+		{
+			"GroupId": "D_AhabSyndication_ScavRumor_M1_OfferAgain",
+			"Items": [
+				{
+					"Actor": "PCP_Face",
+					"Side": "R",
+					"Text": "From what you heard at the casino, we don't have much longer before they reinforce security again."
+				},
+                {
+                    "Actor": "PCP_Face",
+                    "Side": "R",
+                    "Text": "Our chance to raid the facility will close."
+                }
+			]
+		},
+		{
+			"GroupId": "D_AhabSyndication_ScavRumor_M1_Force",
+			"Items": [
+				{
+					"Actor": "PCP_Face",
+					"Side": "R",
+					"Text": "This is our last chance to raid the facility."
+				},
+                {
+                    "Actor": "PCP_Face",
+                    "Side": "R",
+                    "Text": "Are we going to take advantage of that rumor you heard at the casino?"
+                }
+			]
+		},
+		{
+			"GroupId": "D_AhabSyndication_ScavRumor_M1_ChoseDelay",
+			"Items": [
+				{
+					"Actor": "PCP_Knight",
+					"Text": "We have a little bit of time. Let's think about it some more."
+				}
+			]
+		},
+		{
+			"GroupId": "D_AhabSyndication_ScavRumor_M1_ChoseMission",
+			"Items": [
+				{
+					"Actor": "PCP_Knight",
+					"Text": "This is a chance to do a job just for ourselves."
+				}
+			]
+		},
+		{
+			"GroupId": "D_AhabSyndication_ScavRumor_M1_Remind",
+			"Items": [
+				{
+					"Actor": "PCP_Face",
+					"Side": "R",
+					"Text": "The facility you heard about at the casino will get reinforced again soon."
+				},
+                {
+                    "Actor": "PCP_Face",
+                    "Side": "R",
+                    "Text": "We don't have much longer to raid the place."
+                }
+			]
+		},
+		{
+			"GroupId": "D_AhabSyndication_ScavRumor_M1_Expire",
+			"Items": [
+				{
+					"Actor": "PCP_Face",
+					"Side": "R",
+					"Text": "There goes our chance to raid the facility."
+				},
+                {
+                    "Actor": "PCP_Knight",
+                    "Quip": "AhabSyndication_ScavRumor_Expire",
+                    "Text": "{11}"
+                }
+                
+			]
+		},
+		{
+			"GroupId": "D_AhabSyndication_ScavRumor_M1_Intro",
+			"Items": [
+				{
+					"Actor": "PCP_Knight",
+					"Text": "All right team, stick to the plan. Grab everything we can."
+				},
+                {
+                    "Actor": "PCP_Knight",
+                    "Text": "This is our one chance to hit this place while security is reduced."
+                },
+                {
+                    "Actor": "PCP_Knight",
+                    "Text": "We have to make our own payday. But if the security gets to be too much, we can slip out the door."
+                }
+			]
+		},
+		{
+			"GroupId": "D_AhabSyndication_ScavRumor_M1_ExtractWin",
+			"Items": [
+				{
+					"Actor": "PCP_Knight",
+					"Text": "Quantum defenses up. Let's head home and count the loot."
+				}
+			]
+		},
+		{
+			"GroupId": "D_AhabSyndication_ScavRumor_M1_RoomVictory",
+			"Items": [
+				{
+					"Actor": "PCP_Knight",
+					"Text": "Good job, everyone. Let's see what we have picked up."
+				}
+			]
+		},
+		{
+			"GroupId": "D_AhabSyndication_ScavRumor_M1_RoomDefeat",
+			"Items": [
+				{
+					"Actor": "PCP_Knight",
+					"Text": "That was disappointing. Let's review what happened and make sure it doesn't happen again."
+				}
+			]
+		},
+		{
+			"#": "Mission description shown on the mission card. Referenced by the Mission row's MissionDesc.",
+			"GroupId": "M_PGenPower_AhabSyndication_ScavRumor_M1_Scav",
+			"Items": [
+				{
+					"Actor": "PCP_Face",
+					"Text": "A rumor overheard at the Boston Common Casino suggests there should be some good loot here, and security has been reduced. This is a chance to pick up some loot for ourselves."
+				}
+			]
+		}
+	],
+	"DialogQuip": [
+		{
+			"GroupId": "AhabSyndication_ScavRumor_Expire",
+			"Items": [
+				{"Text": "I had a bad feeling about it. Hearing that rumor seemed too easy."},
+				{"Text": "We just weren't prepared for the job."},
+				{"Text": "We will be better prepared next time."},
+				{"Text": "It's all right. We have other jobs coming up with guaranteed income."}
+			]
+		}
+	],
+	"Mission": [
+		{
+			"MissionTypeId": "M_PGenPower_AhabSyndication_ScavRumor_M1_Scav",
+			"NoPayment": "true",
+			"MissionDesc": "M_PGenPower_AhabSyndication_ScavRumor_M1_Scav",
+			"AgainstFaction": "Faction_Rook",
+			"Theme": "Corp",
+			"Title": "LUCKY STRIKE"
+		}
+	],
+	"MissionRoom": [
+		{
+            "JsonId": 781043101,
+			"Stage": 0,
+			"MissionTypeId": "M_PGenPower_AhabSyndication_ScavRumor_M1_Scav",
+			"ObjectiveKey": "Scav",
+			"ObjectiveDesc": "We have to make our own rewards by stealing what we can."
+		}
+	],
+	"MissionBlock": [
+		{
+            "MissionRoomId": 781043101,
+			"TriggerType": "MetaIntroTurn0",
+			"OverrideKey": "AhabSyndication_ScavRumor_M1"
+		},
+		{
+            "MissionRoomId": 781043101,
+			"TriggerType": "ExtractedWin",
+			"OverrideKey": "AhabSyndication_ScavRumor_M1"
+		},
+		{
+            "MissionRoomId": 781043101,
+			"TriggerType": "RoomVictory",
+			"OverrideKey": "AhabSyndication_ScavRumor_M1"
+		},
+		{
+            "MissionRoomId": 781043101,
+			"TriggerType": "RoomDefeat",
+			"OverrideKey": "AhabSyndication_ScavRumor_M1"
+		}
+	]
+}

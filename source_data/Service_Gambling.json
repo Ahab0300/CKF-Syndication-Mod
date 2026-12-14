@@ -32,7 +32,7 @@
 		{
 			"ServiceTypeId": 781042103,
 			"Class": 1,
-			"Group": 781043001,
+			"Group": 781042101,
 			"Level": 3,
 			"Display": 3,
 			"Option": 781042103,
@@ -443,6 +443,7 @@
 			"GroupId": "B_AhabSyndication_Gambling_EndGame",
 			"Items": [
 				{
+					"Dialog": "D_AhabSyndication_Gambling_EndGame",
 					"EventId": "B_AhabSyndication_Gambling_PostGame",
 					"EventType": "RandomOne"
 				}
@@ -497,8 +498,9 @@
 					"EventType": "TalkOn"
 				},
 				{
-					"Weight": 1,
-					"Dialog": "D_AhabSyndication_Gambling_NoPostGame",
+					"Weight": 10,
+					"StoryNode1": "ADD_SN_AhabSyndication_ScavRumor_PreM1",
+					"Dialog": "D_AhabSyndication_Gambling_OverheardScav",
 					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
 					"EventType": "TalkOn"
 				}
@@ -968,6 +970,10 @@
 			"GroupId": "D_AhabSyndication_Gambling_EndGame",
 			"Items": [
 				{
+					"Actor": "NAR_",
+					"Text": "As you leave the game ..."
+				},
+				{
 					"Actor": "NTG_Mem_AhabSyndication_CasinoOwner",
 					"Side": "R",
 					"Text": "I hope you enjoyed the game!"
@@ -1149,12 +1155,29 @@
 			]
 		},
 		{
-			"GroupId": "D_AhabSyndication_Gambling_NoPostGame",
+			"GroupId": "D_AhabSyndication_Gambling_OverheardScav",
 			"Items": [
 				{
 					"Actor": "PCP_Knight",
-					"Target": "NCT_AhabSyndication_Gambling_NewContact",
-					"Text": "You were right, there are a lot of interesting people here at your casino."
+					"Target": "PCP_Face",
+					"Text": "I'm still at the casino, {1}. I just heard a rumor."
+				},
+				{
+					"Actor": "PCP_Face",
+					"Target": "PCP_Knight",
+					"Side": "R",
+					"Text": "It's a good place to hear rumors."
+				},
+				{
+					"Actor": "PCP_Knight",
+					"Target": "PCP_Face",
+					"Text": "There may be a facilty which is vulnerable right now. See what you can find out."
+				},
+				{
+					"Actor": "PCP_Face",
+					"Target": "PCP_Knight",
+					"Side": "R",
+					"Text": "I'm on it, boss."
 				}
 			]
 		}
