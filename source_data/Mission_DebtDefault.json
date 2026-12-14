@@ -315,11 +315,15 @@
 				{
 					"Actor": "NCT_AhabSyndication_Moneylender",
 					"Side": "R",
-					"Text": "Last chance. Will you agree to the Obligations?"
+					"Text": "Last chance. Will you agree to the Obligation job?"
 				},
 				{
 					"Actor": "NAR_",
-					"Text": "Refusing the <style=DialogTerm>Obligations</style> will <style=DialogTerm>Burn</style> your contact and provoke retribution."
+					"Text": "This is a pure combat <style=DialogTerm>Entrenched Target</style> job."
+				},
+				{
+					"Actor": "NAR_",
+					"Text": "Refusing the <style=DialogTerm>Obligation</style> job will <style=DialogTerm>Burn</style> your contact and provoke retribution."
 				}
 			]
 		},

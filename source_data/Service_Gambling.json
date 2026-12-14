@@ -32,7 +32,7 @@
 		{
 			"ServiceTypeId": 781042103,
 			"Class": 1,
-			"Group": 781043001,
+			"Group": 781042101,
 			"Level": 3,
 			"Display": 3,
 			"Option": 781042103,
@@ -499,7 +499,7 @@
 				},
 				{
 					"Weight": 100,
-					"StoryNode1": "ADD_SN_AhabSyndication_LuckyScav_PreM1",
+					"StoryNode1": "ADD_SN_AhabSyndication_ScavRumor_PreM1",
 					"Dialog": "D_AhabSyndication_Gambling_OverheardScav",
 					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
 					"EventType": "TalkOn"
@@ -969,6 +969,10 @@
 		{
 			"GroupId": "D_AhabSyndication_Gambling_EndGame",
 			"Items": [
+				{
+					"Actor": "NAR_",
+					"Text": "As you leave the game ..."
+				},
 				{
 					"Actor": "NTG_Mem_AhabSyndication_CasinoOwner",
 					"Side": "R",
