@@ -453,7 +453,7 @@
 			"GroupId": "B_AhabSyndication_Gambling_PostGame",
 			"Items": [
 				{
-					"Weight": 2,
+					"Weight": 20,
 					"PreState1": "NOT_S_AhabSyndication_Gambling_MetDragonsSynBlade",
 					"PreDialogPostCondition": "Post_AhabSyndication_Gambling_MeetDragonsSynBlade",
 					"PostState1": "ADD_S_AhabSyndication_Gambling_MetDragonsSynBlade",
@@ -462,7 +462,7 @@
 					"EventType": "TalkOn"
 				},
 				{
-					"Weight": 2,
+					"Weight": 20,
 					"PreState1": "NOT_S_AhabSyndication_Gambling_MetDragonsSynFinance",
 					"PreDialogPostCondition": "Post_AhabSyndication_Gambling_MeetDragonsSynFinance",
 					"PostState1": "ADD_S_AhabSyndication_Gambling_MetDragonsSynFinance",
@@ -471,7 +471,7 @@
 					"EventType": "TalkOn"
 				},
 				{
-					"Weight": 1,
+					"Weight": 10,
 					"PreState1": "NOT_S_AhabSyndication_Gambling_MetRickshamSynBlade",
 					"PreDialogPostCondition": "Post_AhabSyndication_Gambling_MeetRickshamSynBlade",
 					"PostState1": "ADD_S_AhabSyndication_Gambling_MetRickshamSynBlade",
@@ -480,7 +480,7 @@
 					"EventType": "TalkOn"
 				},
 				{
-					"Weight": 1,
+					"Weight": 10,
 					"PreState1": "NOT_S_AhabSyndication_Gambling_MetYakuzaSynBlade",
 					"PreDialogPostCondition": "Post_AhabSyndication_Gambling_MeetYakuzaSynBlade",
 					"PostState1": "ADD_S_AhabSyndication_Gambling_MetYakuzaSynBlade",
@@ -489,7 +489,7 @@
 					"EventType": "TalkOn"
 				},
 				{
-					"Weight": 1,
+					"Weight": 10,
 					"PreState1": "NOT_S_AhabSyndication_Gambling_MetDYakuzaSynFinance",
 					"PreDialogPostCondition": "Post_AhabSyndication_Gambling_MeetDYakuzaSynFinance",
 					"PostState1": "ADD_S_AhabSyndication_Gambling_MetDYakuzaSynFinance",
@@ -498,7 +498,7 @@
 					"EventType": "TalkOn"
 				},
 				{
-					"Weight": 100,
+					"Weight": 10,
 					"StoryNode1": "ADD_SN_AhabSyndication_ScavRumor_PreM1",
 					"Dialog": "D_AhabSyndication_Gambling_OverheardScav",
 					"EventId": "B_AhabSyndication_Gambling_GameCleanup",
