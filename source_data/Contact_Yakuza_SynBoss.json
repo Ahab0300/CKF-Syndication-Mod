@@ -159,6 +159,16 @@
 				{
 					"Actor": "NAR_",
 					"Target": "NCP_AhabSyndication_Yakuza_SynBoss",
+					"Text": "Strongarm events will appear randomly on the Timeline."
+				},
+				{
+					"Actor": "NAR_",
+					"Target": "NCP_AhabSyndication_Yakuza_SynBoss",
+					"Text": "Each Strongarm event will give the opportunity give Influence or Exposure to a short randomly selected list of contacts."
+				},
+				{
+					"Actor": "NAR_",
+					"Target": "NCP_AhabSyndication_Yakuza_SynBoss",
 					"Text": "We can find {8} in our Contact list to check out what additional services and offerings they may be able to offer."
 				}
 			]
