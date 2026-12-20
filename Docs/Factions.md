@@ -35,8 +35,8 @@ game.
 ## Yakuza
 The **Yakuza** was a prominent faction in the **Cyber Knights Classic** game.
 All the other Factions in **Cyber Knights Classic** have appeared in
-**Cyber Knights:Flashpoint** as either Factions or important background lore
-- except for the **Yakuza**. **Syndication Mod** now brings the **Yakuza**
+**Cyber Knights:Flashpoint** as either Factions or important background lore,
+except for the **Yakuza**. **Syndication Mod** now brings the **Yakuza**
 into **CKF**. **Yakuza** is available as a target for proc-gen missions, and contacts
 in the Faction can offer jobs.
 

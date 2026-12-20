@@ -52,13 +52,9 @@ rate is 100% and is due in three months - the player must pay twice as much
 as they borrowed. Higher levels of Short Term Loan service enables larger
 loans. Refusal to pay will Burn the Contact and get two Head
 Hunters after the squad. If the Cyber Knight does not have enough money to
-pay back the loan, they are given the chance to accept two Obligations.
-Refusal will Burn the Contact and get two Head Hunters after the squad.
-
-### Future Development
-In a future update, if the Knight defaults on the loan, instead of two
-Obligations Mongrel will ask the Knight to immediately do an
-Obligation-level job.
+pay back the loan, Mongrel will ask the Knight to immediately do an
+Obligation-level job. Refusal will Burn the Contact and get two Head Hunters
+after the squad.
 
 ## Strongarm Enforcement
 A **Yakuza** Syndicate Boss is available in the Underworld Hub. The
