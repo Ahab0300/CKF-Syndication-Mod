@@ -130,9 +130,10 @@
 					"StoryNodeId": "SN_AhabSyndication_CasinoOwner_Intro",
 					"Actor": "NCT_AhabSyndication_CasinoOwner_Intro",
 					"Target": "NCT_AhabSyndication_CasinoOwner",
-					"OnAddedBlock": "B_AhabSyndication_CasinoOwner_Intro",
+					"ExpirationBlock": "B_AhabSyndication_CasinoOwner_Intro",
 					"DebugText": "Offer to join high-stakes games",
-					"ExpirationTurns": 1
+					"ExpirationTurns": 20,
+					"ExpirationRandom": 16
 				}
 			]
 		}

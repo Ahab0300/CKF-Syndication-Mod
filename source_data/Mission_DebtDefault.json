@@ -438,7 +438,6 @@
 			"NoPayment": "true",
 			"Desc": "M_PGenPower_AhabSyndication_DebtDefault_M1_KillBossBattle",
 			"AgainstFaction": "Faction_SevenDragons",
-			"Title": "DEBT DEFAULT",
 			"Theme": "Street"
 		}
 	],
