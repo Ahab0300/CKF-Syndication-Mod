@@ -9,7 +9,7 @@
 			"#": "Yakuza Syndicate Boss",
 			"ContactBackstoryId": 781041501,
 			"Group": 781041501,
-			"ContactType": 17,
+			"ContactType": "SyndicateBoss",
 			"Status": 1,
 			"InfluenceScore": 4,
 			"PowerLevel": 4,

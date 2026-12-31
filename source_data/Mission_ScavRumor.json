@@ -337,9 +337,8 @@
 			"MissionTypeId": "M_PGenPower_AhabSyndication_ScavRumor_M1_Scav",
 			"NoPayment": "true",
 			"MissionDesc": "M_PGenPower_AhabSyndication_ScavRumor_M1_Scav",
-			"AgainstFaction": "Faction_Rook",
-			"Theme": "Corp",
-			"Title": "LUCKY STRIKE"
+			"AgainstFaction": "#RND_FACTION",
+			"Theme": "Corp"
 		}
 	],
 	"MissionRoom": [
@@ -353,24 +352,29 @@
 	],
 	"MissionBlock": [
 		{
-            "MissionRoomId": 781043101,
-			"TriggerType": "MetaIntroTurn0",
-			"OverrideKey": "AhabSyndication_ScavRumor_M1"
+            "RoomId": 781043101,
+			"Trigger": "MetaIntroTurn0",
+			"Override": "AhabSyndication_ScavRumor_M1"
 		},
 		{
-            "MissionRoomId": 781043101,
-			"TriggerType": "ExtractedWin",
-			"OverrideKey": "AhabSyndication_ScavRumor_M1"
+			"RoomId": 781043101,
+			"Trigger": "ExtractedWin",
+			"Override": "AhabSyndication_ScavRumor_M1"
 		},
 		{
-            "MissionRoomId": 781043101,
-			"TriggerType": "RoomVictory",
-			"OverrideKey": "AhabSyndication_ScavRumor_M1"
+			"RoomId": 781043101,
+			"Trigger": "RoomVictory",
+			"Override": "AhabSyndication_ScavRumor_M1"
 		},
 		{
-            "MissionRoomId": 781043101,
-			"TriggerType": "RoomDefeat",
-			"OverrideKey": "AhabSyndication_ScavRumor_M1"
+			"RoomId": 781043101,
+			"Trigger": "RoomDefeat",
+			"Override": "AhabSyndication_ScavRumor_M1"
+		},
+		{
+			"RoomId": 781043101,
+			"Trigger": "RoomFlag",
+			"Override": 109 
 		}
 	]
 }

@@ -9,7 +9,7 @@
 			"#": "Yakuza Syndicate Financier",
 			"ContactBackstoryId": 781041701,
 			"Group": 781041701,
-			"ContactType": 19,
+			"ContactType": "SyndicateFinancier",
 			"Status": 1,
 			"InfluenceScore": 4,
 			"PowerLevel": 4,

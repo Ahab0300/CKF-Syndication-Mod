@@ -9,7 +9,7 @@
 			"#": "Yakuza Syndicate Blade",
 			"ContactBackstoryId": 781041601,
 			"Group": 781041601,
-			"ContactType": 18,
+			"ContactType": "SyndicateBlade",
 			"Status": 1,
 			"InfluenceScore": 4,
 			"PowerLevel": 4,

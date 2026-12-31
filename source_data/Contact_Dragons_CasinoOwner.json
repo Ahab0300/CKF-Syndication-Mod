@@ -54,7 +54,7 @@
 			"GroupId": "B_AhabSyndication_CasinoOwner_Match",
 			"Items": [
 				{
-					"Weight": 10,
+					"Weight": 20,
 					"PreState1": "NOT_TEMP_AhabSyndication_CasinoOwner_Intro",
 					"PreDialogPostCondition": "Post_AhabSyndication_CasinoOwner_Intro",
 					"PostState1": "ADD_TEMP_AhabSyndication_CasinoOwner_Intro",
@@ -144,10 +144,19 @@
 			"Items": [
 				{
 					"Status": 1,
+					"PairRule": "OneOfMany",
 					"TagReq1": "NPC_Meta_Entertainment",
 					"TagMatch": "Mem_AhabSyndication_CasinoOwner_Intro",
 					"Actor": "NCT_AhabSyndication_CasinoOwner_Intro",
-					"DebugName": "Casino Owner intro"
+					"DebugName": "Casino Owner intro entertainment"
+				},
+				{
+					"Status": 1,
+					"PairRule": "OneOfMany",
+					"TagReq1": "NPC_Meta_Finance",
+					"TagMatch": "Mem_AhabSyndication_CasinoOwner_Intro",
+					"Actor": "NCT_AhabSyndication_CasinoOwner_Intro",
+					"DebugName": "Casino Owner intro finance"
 				},
 				{
 					"Optional": "CreateOrFind",

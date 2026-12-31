@@ -9,7 +9,7 @@
 			"#": "a Seven Dragons Syndicate Financier",
 			"ContactBackstoryId": 781041301,
 			"Group": 781041301,
-			"ContactType": 19,
+			"ContactType": "SyndicateFinancier",
 			"Status": 1,
 			"InfluenceScore": 4,
 			"PowerLevel": 4,

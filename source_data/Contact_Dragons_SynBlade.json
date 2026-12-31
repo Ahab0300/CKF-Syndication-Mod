@@ -9,7 +9,7 @@
 			"#": "Seven Dragons Syndicate Blade",
 			"ContactBackstoryId": 781041201,
 			"Group": 781041201,
-			"ContactType": 18,
+			"ContactType": "SyndicateBlade",
 			"Status": 1,
 			"InfluenceScore": 4,
 			"PowerLevel": 4,

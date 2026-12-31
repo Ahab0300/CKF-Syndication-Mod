@@ -308,6 +308,51 @@
                 },
                 {
                     "Actor": "PCP_Knight",
+                    "PreState1": "EQL_100_TEMP_AhabSyndication_ShortTermLoan_Loan",
+                    "PreState2": "NOT_TEMP_AhabSyndication_ShortTermLoan_LoanDue",
+                    "PreConditionGroup": "Pre_AhabSyndication_ShortTermLoan_LessThan100",
+                    "Dialog": "D_AhabSyndication_ShortTermLoan_NoMoneyYet",
+                    "EventType": "TalkOn",
+                    "Text": "I don't have the money yet."
+                },
+                {
+                    "Actor": "PCP_Knight",
+                    "PreState1": "EQL_200_TEMP_AhabSyndication_ShortTermLoan_Loan",
+                    "PreState2": "NOT_TEMP_AhabSyndication_ShortTermLoan_LoanDue",
+                    "PreConditionGroup": "Pre_AhabSyndication_ShortTermLoan_LessThan200",
+                    "Dialog": "D_AhabSyndication_ShortTermLoan_NoMoneyYet",
+                    "EventType": "TalkOn",
+                    "Text": "I don't have the money yet."
+                },
+                {
+                    "Actor": "PCP_Knight",
+                    "PreState1": "EQL_400_TEMP_AhabSyndication_ShortTermLoan_Loan",
+                    "PreState2": "NOT_TEMP_AhabSyndication_ShortTermLoan_LoanDue",
+                    "PreConditionGroup": "Pre_AhabSyndication_ShortTermLoan_LessThan400",
+                    "Dialog": "D_AhabSyndication_ShortTermLoan_NoMoneyYet",
+                    "EventType": "TalkOn",
+                    "Text": "I don't have the money yet."
+                },
+                {
+                    "Actor": "PCP_Knight",
+                    "PreState1": "EQL_800_TEMP_AhabSyndication_ShortTermLoan_Loan",
+                    "PreState2": "NOT_TEMP_AhabSyndication_ShortTermLoan_LoanDue",
+                    "PreConditionGroup": "Pre_AhabSyndication_ShortTermLoan_LessThan800",
+                    "Dialog": "D_AhabSyndication_ShortTermLoan_NoMoneyYet",
+                    "EventType": "TalkOn",
+                    "Text": "I don't have the money yet."
+                },
+                {
+                    "Actor": "PCP_Knight",
+                    "PreState1": "EQL_1600_TEMP_AhabSyndication_ShortTermLoan_Loan",
+                    "PreState2": "NOT_TEMP_AhabSyndication_ShortTermLoan_LoanDue",
+                    "PreConditionGroup": "Pre_AhabSyndication_ShortTermLoan_LessThan1600",
+                    "Dialog": "D_AhabSyndication_ShortTermLoan_NoMoneyYet",
+                    "EventType": "TalkOn",
+                    "Text": "I don't have the money yet."
+                },
+                {
+                    "Actor": "PCP_Knight",
                     "ChoiceMeta": "No",
                     "PreState1": "NOT_TEMP_AhabSyndication_ShortTermLoan_LastChance",
                     "PreState2": "HAS_TEMP_AhabSyndication_ShortTermLoan_LoanDue",
@@ -785,6 +830,31 @@
                     "Side": "R",
                     "PreState1": "HAS_TEMP_AhabSyndication_ShortTermLoan_NotAvailable",
                     "Text": "I've given you an extension on the due date, but you still have to pay the loan back."
+                },
+                {
+                    "Actor": "NAR_",
+                    "PreState1": "EQL_100_TEMP_AhabSyndication_ShortTermLoan_Loan",
+                    "Text": "You owe $200k."
+                },
+                {
+                    "Actor": "NAR_",
+                    "PreState1": "EQL_200_TEMP_AhabSyndication_ShortTermLoan_Loan",
+                    "Text": "You owe $400k."
+                },
+                {
+                    "Actor": "NAR_",
+                    "PreState1": "EQL_400_TEMP_AhabSyndication_ShortTermLoan_Loan",
+                    "Text": "You owe $800k."
+                },
+                {
+                    "Actor": "NAR_",
+                    "PreState1": "EQL_800_TEMP_AhabSyndication_ShortTermLoan_Loan",
+                    "Text": "You owe $1600k."
+                },
+                {
+                    "Actor": "NAR_",
+                    "PreState1": "EQL_1600_TEMP_AhabSyndication_ShortTermLoan_Loan",
+                    "Text": "You owe $3200k."
                 }
             ]
         },
@@ -862,6 +932,22 @@
                 {
                     "Actor": "NAR_",
                     "Text": "Refusing to pay will <style=DialogTerm>Burn</style> your contact and provoke retribution."
+                }
+            ]
+        },
+        {
+            "GroupId": "D_AhabSyndication_ShortTermLoan_NoMoneyYet",
+            "Items": [
+                {
+                    "Actor": "PCP_Knight",
+                    "Target": "NTG_Mem_AhabSyndication_Moneylender",
+                    "Text": "I'll get the money soon. I'll have it before it is due, {1}."
+                },
+                {
+                    "Actor": "NTG_Mem_AhabSyndication_Moneylender",
+                    "Target": "PCP_Knight",
+                    "Side": "R",
+                    "Text": "All right. Don't forget the due date."
                 }
             ]
         },
